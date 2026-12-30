@@ -1,0 +1,359 @@
+## 1003b050 size=1939
+strings: []
+calls: ['FUN_1003acf0', 'FUN_1003b050', 'FUN_100474e0', 'FUN_100475a0', 'FUN_10047e50', 'FUN_10047e60', 'FUN_10051790', 'FUN_100517b0', 'FUN_100517d0', 'FUN_100517f0']
+head:
+
+undefined4 __thiscall
+FUN_1003b050(undefined4 *param_1,undefined4 param_2,uint param_3,uint param_4,uint param_5)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  undefined4 unaff_EBX;
+  int iVar7;
+  undefined4 unaff_retaddr;
+  int local_60;
+  int iStack_5c;
+  int iStack_58;
+  int iStack_54;
+  int iStack_48;
+  int iStack_44;
+  undefined1 local_40 [60];
+  undefined4 uStack_4;
+  
+  if (DAT_1012baae != '\0') {
+    uVar1 = (*DAT_1010031c)(param_2,param_3,param_4,param_5);
+
+## 1003ddc0 size=1829
+strings: []
+calls: ['FUN_10001b28', 'FUN_10001e54', 'FUN_10001fd0', 'FUN_100021fe', 'FUN_1000229a', 'FUN_1000322d', 'FUN_10004020', 'FUN_1001bcc0', 'FUN_1003ddc0', 'FUN_1003e4f0']
+head:
+
+char * FUN_1003ddc0(char *param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  uint uVar3;
+  char *pcVar4;
+  uint uVar5;
+  char *pcVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  char *pcVar9;
+  undefined4 *puVar10;
+  undefined4 uStack_200;
+  char *pcStack_1fc;
+  char *pcStack_1f8;
+  char *pcStack_1f4;
+  char local_1dd;
+  undefined1 local_1dc [4];
+  int iStack_1d8;
+  char *local_1d4;
+  undefined1 *local_1cc;
+  char acStack_1c8 [4];
+  char *pcStack_1c4;
+
+## 10038f30 size=1781
+strings: []
+calls: ['FUN_10001e54', 'FUN_10001fd0', 'FUN_100021fe', 'FUN_10007210', 'FUN_10008d30', 'FUN_1001b7a0', 'FUN_10038f30', 'FUN_10039630', 'FUN_10039650', 'FUN_100398b0']
+head:
+
+undefined4 FUN_10038f30(int param_1,uint param_2,uint param_3)
+
+{
+  code *pcVar1;
+  code *pcVar2;
+  code *pcVar3;
+  void **ppvVar4;
+  char cVar5;
+  uint uVar6;
+  undefined4 *puVar7;
+  void *pvVar8;
+  int iVar9;
+  undefined1 *puVar10;
+  undefined4 uVar11;
+  uint uVar12;
+  undefined4 unaff_EBX;
+  undefined1 *unaff_EBP;
+  char *pcVar13;
+  undefined4 **ppuVar14;
+  uint uStack_1f0;
+  undefined1 *puStack_1e4;
+  undefined4 *puStack_1dc;
+  undefined1 auStack_1d8 [4];
+  undefined4 *apuStack_1d4 [6];
+
+## 10033e10 size=1017
+strings: []
+calls: ['FUN_10033e10', 'FUN_100355c0', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_10033e10(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_100355c0();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b988) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 100344c0 size=1017
+strings: []
+calls: ['FUN_100344c0', 'FUN_10035670', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_100344c0(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_10035670();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b990) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 10034bd0 size=1017
+strings: []
+calls: ['FUN_10034bd0', 'FUN_100356f0', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_10034bd0(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_100356f0();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b998) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 10036c10 size=1017
+strings: []
+calls: ['FUN_10036c10', 'FUN_10037480', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_10036c10(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_10037480();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b9b4) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 1003c0c0 size=968
+strings: []
+calls: ['FUN_10001b28', 'FUN_10001e54', 'FUN_10001f22', 'FUN_10001fa4', 'FUN_10001fd0', 'FUN_1003c0c0', 'FUN_1008cc5c']
+head:
+
+bool FUN_1003c0c0(undefined1 *param_1)
+
+{
+  char cVar1;
+  code *pcVar2;
+  undefined1 *puVar3;
+  undefined4 uVar4;
+  int iVar5;
+  char *pcVar6;
+  int unaff_EDI;
+  int iVar7;
+  undefined1 *local_3c;
+  char *local_38;
+  uint local_34;
+  undefined1 *local_2c;
+  char *local_28;
+  int local_24;
+  undefined1 local_1c [16];
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puVar3 = param_1;
+  local_4 = 0xffffffff;
+
+## 10032450 size=889
+strings: []
+calls: ['FUN_10001fd0', 'FUN_10004050', 'FUN_10004180', 'FUN_100045d0', 'FUN_100047a0', 'FUN_10032450', 'FUN_10055ab0', 'FUN_1008cc5c']
+head:
+
+undefined4 FUN_10032450(uint param_1)
+
+{
+  char *pcVar1;
+  char cVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  bool bVar7;
+  undefined1 local_b0 [4];
+  int local_ac;
+  undefined4 local_a8;
+  undefined4 local_a4;
+  undefined1 local_a0 [4];
+  int local_9c;
+  undefined4 local_98;
+  undefined4 local_94;
+  int local_90;
+  undefined1 local_8c [16];
+  undefined1 local_7c [16];
+  undefined1 local_6c [16];
+  undefined1 local_5c [16];
+  undefined1 local_4c [16];
+
+## 1003a0c0 size=808
+strings: []
+calls: ['FUN_10001fd0', 'FUN_10008d30', 'FUN_10023780', 'FUN_1003a0c0', 'FUN_10060620', 'FUN_1008cc5c', 'FUN_100aa380']
+head:
+
+int ** FUN_1003a0c0(void)
+
+{
+  char cVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  uint uVar6;
+  int *unaff_EBX;
+  undefined1 *unaff_EBP;
+  undefined4 *unaff_ESI;
+  int **ppiVar7;
+  byte *pbVar8;
+  byte *pbVar9;
+  bool bVar10;
+  bool bVar11;
+  uint uVar12;
+  int *piVar13;
+  int **ppiVar14;
+  int *apiStack_198 [3];
+  undefined4 uStack_184;
+  undefined1 auStack_148 [28];
+  undefined1 auStack_12c [244];
+
+## 1003cf00 size=691
+strings: []
+calls: ['FUN_1003c970', 'FUN_1003cd70', 'FUN_1003cf00', 'FUN_10051850', 'FUN_100518a0']
+head:
+
+int __thiscall
+FUN_1003cf00(int *param_1,int param_2,int param_3,undefined4 param_4,int param_5,uint param_6)
+
+{
+  code *pcVar1;
+  code *pcVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  int unaff_EBP;
+  int unaff_ESI;
+  int unaff_EDI;
+  undefined1 *puVar9;
+  int iStack_78;
+  int *piStack_74;
+  int iStack_70;
+  undefined4 uStack_6c;
+  int iStack_68;
+  int iStack_64;
+  int iStack_60;
+  undefined4 uStack_5c;
+
+## 10039e30 size=653
+strings: []
+calls: ['FUN_10001fd0', 'FUN_1000229a', 'FUN_10008d30', 'FUN_10039e30', 'FUN_1008cc5c', 'FUN_100aa380']
+head:
+
+undefined * FUN_10039e30(void)
+
+{
+  char cVar1;
+  int iVar2;
+  uint uVar3;
+  undefined4 *puVar4;
+  undefined4 *unaff_ESI;
+  undefined *puVar5;
+  undefined4 *puVar6;
+  char *pcVar7;
+  undefined4 *puVar8;
+  int *piVar9;
+  undefined4 **ppuVar10;
+  int *piStack_1a8;
+  int *piStack_1a4;
+  undefined *puStack_1a0;
+  undefined4 *puStack_19c;
+  int aiStack_190 [4];
+  undefined4 uStack_180;
+  undefined4 uStack_17c;
+  undefined4 uStack_178;
+  undefined4 uStack_174;
+  int *piStack_168;

@@ -1,0 +1,359 @@
+## 10028e80 size=2850
+strings: []
+calls: ['FUN_10001b28', 'FUN_10001e54', 'FUN_10001fd0', 'FUN_1000229a', 'FUN_10004020', 'FUN_10004180', 'FUN_100045d0', 'FUN_10004660', 'FUN_100046a0', 'FUN_100047a0']
+head:
+
+undefined4 FUN_10028e80(undefined1 *param_1)
+
+{
+  bool bVar1;
+  bool bVar2;
+  char cVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 uVar7;
+  char *pcVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  undefined4 *puVar12;
+  undefined4 *puVar13;
+  undefined4 uVar14;
+  undefined4 uVar15;
+  undefined4 uVar16;
+  undefined4 uVar17;
+  undefined1 *puVar18;
+  undefined4 uVar19;
+  char local_12d;
+  undefined1 local_128 [4];
+
+## 10024340 size=1771
+strings: []
+calls: ['FUN_10024340', 'FUN_1003bd70', 'FUN_10044810', 'FUN_100449a0', 'FUN_10045a10', 'FUN_10045a20', 'FUN_10045ad0', 'FUN_100460a0', 'FUN_10046110', 'FUN_10046150']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_10024340(undefined4 param_1,float *param_2,int param_3,int param_4)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  char *pcVar5;
+  char *pcVar6;
+  char *pcVar7;
+  float fVar8;
+  char *pcVar9;
+  float fVar10;
+  float fVar11;
+  int iVar12;
+  int iVar13;
+  int iVar14;
+  int iVar15;
+  undefined4 uVar16;
+  undefined4 uVar17;
+  undefined4 uVar18;
+  uint uVar19;
+
+## 10029e60 size=1317
+strings: []
+calls: ['FUN_10029e60']
+head:
+
+void FUN_10029e60(code *param_1)
+
+{
+  (*param_1)(s__CountGfxDrivers_10110e40,&LAB_10023930);
+  (*param_1)(s__GfxDriverName_driver_10110e28,&LAB_10023940);
+  (*param_1)(s_SetGfxDriver_driver_10110e14,&LAB_10023a40);
+  (*param_1)(s__CountGfxModes_10110e04,&LAB_10023ae0);
+  (*param_1)(s__GfxModeExists_width_height_dept_10110de0,&LAB_10023cf0);
+  (*param_1)(s__GfxModeWidth_mode_10110dcc,&LAB_10023ba0);
+  (*param_1)(s__GfxModeHeight_mode_10110db8,&LAB_10023c10);
+  (*param_1)(s__GfxModeDepth_mode_10110da4,&LAB_10023c80);
+  (*param_1)(s__AvailVidMem_10110d94,&LAB_10024060);
+  (*param_1)(s__TotalVidMem_10110d84,&LAB_10024050);
+  (*param_1)(s__GfxDriver3D_driver_10110d70,&LAB_10023d80);
+  (*param_1)(s__CountGfxModes3D_10110d5c,&LAB_10023e60);
+  (*param_1)(s__GfxMode3DExists_width_height_de_10110d38,&LAB_10023f30);
+  (*param_1)(s__GfxMode3D_mode_10110d28,&LAB_10023fc0);
+  (*param_1)(s__Windowed3D_10110d1c,&LAB_10024030);
+  (*param_1)(s_Graphics_width_height_depth_0_mo_10110cf4,&LAB_10024ed0);
+  (*param_1)(s_Graphics3D_width_height_depth_0__10110ccc,FUN_10025110);
+  (*param_1)(s_EndGraphics_10110cc0,&LAB_10025380);
+  (*param_1)(s_SetGamma_src_red_src_green_src_b_10110c7c,&LAB_100255b0);
+  (*param_1)(s_UpdateGamma_calibrate_0_10110c64,&LAB_10025680);
+  (*param_1)(s__GammaRed_red_10110c54,&LAB_100256a0);
+
+## 10021a90 size=1017
+strings: []
+calls: ['FUN_10021a90', 'FUN_10022330', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_10021a90(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_10022330();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b6b8) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 1002bbd0 size=1017
+strings: []
+calls: ['FUN_1002bbd0', 'FUN_1002cd30', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_1002bbd0(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_1002cd30();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b75c) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 1002e620 size=1017
+strings: []
+calls: ['FUN_1002e620', 'FUN_1002ee90', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_1002e620(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_1002ee90();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b77c) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 100300f0 size=1017
+strings: []
+calls: ['FUN_100300f0', 'FUN_10030a20', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_100300f0(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_10030a20();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_1012b798) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 100267f0 size=906
+strings: []
+calls: ['FUN_10001e54', 'FUN_10001fd0', 'FUN_10004660', 'FUN_10004a20', 'FUN_100267f0', 'FUN_1002b460', 'FUN_1003bd70', 'FUN_100449a0', 'FUN_10045710', 'FUN_10045a10']
+head:
+
+undefined1 * FUN_100267f0(undefined1 *param_1,int param_2,int param_3,int param_4,char *param_5)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  undefined1 *puVar8;
+  void *pvVar9;
+  undefined4 uVar10;
+  undefined1 *local_38;
+  undefined1 local_34 [8];
+  undefined1 local_2c;
+  int local_28;
+  int local_24;
+  undefined4 local_20;
+  undefined1 local_1c [4];
+  int local_18;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+
+## 10024b20 size=901
+strings: []
+calls: ['FUN_10001b5b', 'FUN_10024b20', 'FUN_10025aa0', 'FUN_10027d40', 'FUN_1002a3a0', 'FUN_1002a560', 'FUN_1002a590', 'FUN_1002a9a0', 'FUN_1002b350', 'FUN_1002b930']
+head:
+
+/* WARNING: Type propagation algorithm not settling */
+
+bool FUN_10024b20(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  uint uVar5;
+  uint uVar6;
+  int iVar7;
+  undefined1 *puVar8;
+  undefined4 *puVar9;
+  bool bVar10;
+  undefined2 local_d0;
+  undefined4 uStack_ce;
+  undefined2 uStack_ca;
+  undefined2 local_c8;
+  undefined2 uStack_c6;
+  undefined2 local_c4;
+  undefined **local_c0 [18];
+  int iStack_78;
+  char cStack_74;
+
+## 10028a80 size=780
+strings: []
+calls: ['FUN_1001a830', 'FUN_10026b80', 'FUN_10028a80', 'FUN_1003b8a0', 'FUN_1003bd70', 'FUN_1003cf00', 'FUN_1003d1c0', 'FUN_10044800', 'FUN_10044880', 'FUN_10044900']
+head:
+
+int __fastcall FUN_10028a80(char *param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  int iVar6;
+  int iVar7;
+  char *local_4;
+  
+  local_4 = param_1;
+  if (DAT_1012b74a == '\0') {
+    FUN_1001a830();
+    while (DAT_1012b744 != 0) {
+      FUN_10026b80(*(undefined4 *)(*DAT_1012b73c + 0xc));
+    }
+    if (DAT_1012b72c != 0) {
+      FUN_10047dd0(DAT_1012b72c);
+      DAT_1012b72c = 0;
+    }
+    FUN_1003d1c0(DAT_1012b754);
+    DAT_1012b754 = FUN_1003cf00(400,300,0,DAT_1012b74c,1);
+
+## 1002c2e0 size=774
+strings: []
+calls: ['FUN_1002c2e0', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_1002c2e0(int param_1,undefined4 *param_2,uint param_3,undefined4 *param_4)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  uint uVar7;
+  undefined4 *puVar8;
+  
+  puVar6 = param_2;
+  puVar5 = *(undefined4 **)(param_1 + 8);
+  if (param_3 <= (uint)(*(int *)(param_1 + 0xc) - (int)puVar5 >> 4)) {
+    if (param_3 <= (uint)((int)puVar5 - (int)param_2 >> 4)) {
+      if (param_3 != 0) {
+        puVar6 = puVar5;
+        for (puVar8 = puVar5 + param_3 * -4; puVar8 != puVar5; puVar8 = puVar8 + 4) {
+          if (puVar6 != (undefined4 *)0x0) {
+            *puVar6 = *puVar8;
+            puVar6[1] = puVar8[1];
+            puVar6[2] = puVar8[2];
+            puVar6[3] = puVar8[3];
+
+## 10022a00 size=664
+strings: []
+calls: ['FUN_10022a00', 'FUN_10023780', 'FUN_1003a3f0', 'FUN_1003c750', 'FUN_1003c910', 'FUN_100519d0', 'FUN_100519e0', 'FUN_100519f0', 'FUN_10051a60', 'FUN_10069020']
+head:
+
+/* WARNING: Removing unreachable block (ram,0x10022a5e) */
+/* WARNING: Removing unreachable block (ram,0x10022a6c) */
+/* WARNING: Removing unreachable block (ram,0x10022bf8) */
+/* WARNING: Removing unreachable block (ram,0x10022c1a) */
+/* WARNING: Removing unreachable block (ram,0x10022c29) */
+/* WARNING: Removing unreachable block (ram,0x10022c32) */
+
+undefined4 FUN_10022a00(void)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  undefined4 local_8;
+  int local_4;
+  
+  DAT_1012b6e8 = FUN_1003c750(0);
+  if (DAT_1012b6e8 != 0) {
+    DAT_1012b6e0 = FUN_100519e0();
+    if ((DAT_1012b6e0 != 0) && (DAT_1012b6e4 = FUN_100519d0(), DAT_1012b6e4 != 0)) {
+      DAT_1012b6d8 = DAT_1012b6d4;
+      iVar4 = 0;
+      local_4 = 0;

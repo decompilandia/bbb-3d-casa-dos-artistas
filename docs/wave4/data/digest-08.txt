@@ -1,0 +1,359 @@
+## 1006ba50 size=1747
+strings: []
+calls: ['FUN_1000c180', 'FUN_1000c190', 'FUN_1000d150', 'FUN_10010400', 'FUN_10010520', 'FUN_10010960', 'FUN_10011150', 'FUN_1003a3f0', 'FUN_10058760', 'FUN_10060310']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void __thiscall FUN_1006ba50(int param_1,int param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  undefined4 *puVar6;
+  undefined4 uVar7;
+  int *piVar8;
+  float *pfVar9;
+  undefined4 uVar10;
+  uint uVar11;
+  int iVar12;
+  int iVar13;
+  undefined4 *puVar14;
+  float *pfVar15;
+  undefined1 *puVar16;
+  uint local_94;
+  uint local_90;
+  int local_8c;
+
+## 10070da0 size=1400
+strings: []
+calls: ['FUN_1000d0e0', 'FUN_1000d100', 'FUN_1000d150', 'FUN_1001ca70', 'FUN_1001cd00', 'FUN_1006b2d0', 'FUN_1006c210', 'FUN_10070c60', 'FUN_10070d00', 'FUN_10070da0']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_10070da0(undefined4 param_1,int param_2,char param_3)
+
+{
+  int *piVar1;
+  float fVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 *puVar7;
+  int iVar8;
+  short sVar9;
+  undefined4 *puVar10;
+  float10 fVar11;
+  undefined1 *puVar12;
+  short local_134;
+  short sStack_132;
+  short local_130;
+  int local_12c;
+  int local_128;
+  undefined4 local_124;
+  float local_120;
+
+## 10072b00 size=1348
+strings: []
+calls: ['FUN_1000d0e0', 'FUN_10010520', 'FUN_10010960', 'FUN_10019cf0', 'FUN_10049410', 'FUN_10049570', 'FUN_10053b90', 'FUN_10053bb0', 'FUN_10072b00', 'FUN_10073050']
+head:
+
+undefined4 __thiscall FUN_10072b00(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined2 *puVar2;
+  byte bVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined4 uVar6;
+  float *pfVar7;
+  float fVar8;
+  int iVar9;
+  float *pfVar10;
+  int iVar11;
+  float fVar12;
+  float10 fVar13;
+  float local_b0;
+  float local_ac;
+  float local_a8;
+  byte *local_a4;
+  float local_a0;
+  float local_9c;
+  float local_98;
+  float local_90;
+
+## 10070750 size=1287
+strings: []
+calls: ['FUN_1000d0e0', 'FUN_1000d100', 'FUN_1000d150', 'FUN_1001ca70', 'FUN_1001cd00', 'FUN_1006b2d0', 'FUN_1006c210', 'FUN_10070750', 'FUN_10070c60', 'FUN_10070d00']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_10070750(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  short sVar2;
+  int iVar3;
+  float fVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  undefined4 *puVar9;
+  int iVar10;
+  undefined4 *puVar11;
+  float10 fVar12;
+  undefined1 *puVar13;
+  short local_138;
+  short sStack_136;
+  short sStack_134;
+  int local_130;
+  float local_12c;
+  void *local_128;
+
+## 100713c0 size=1210
+strings: []
+calls: ['FUN_1000d0e0', 'FUN_1000d100', 'FUN_1001ca70', 'FUN_1001cd00', 'FUN_1006b2d0', 'FUN_1006c210', 'FUN_100713c0']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_100713c0(undefined4 param_1,int param_2,char param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  float10 fVar4;
+  float10 fVar5;
+  float *pfVar6;
+  float *pfVar7;
+  int local_bc;
+  undefined4 local_b0;
+  short local_a0;
+  short local_9e;
+  short local_9c;
+  void *local_98;
+  float local_94 [11];
+  undefined1 local_68;
+  float local_54 [12];
+  float local_24;
+  float local_1c;
+  void *local_c;
+
+## 10070320 size=1021
+strings: []
+calls: ['FUN_1001ca70', 'FUN_1006b2d0', 'FUN_1006c210', 'FUN_10070320', 'FUN_10071ae0', 'FUN_10099434']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_10070320(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  uint uVar3;
+  void *pvVar4;
+  int iVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  short sVar8;
+  undefined4 *puVar9;
+  undefined4 *puVar10;
+  uint *puVar11;
+  undefined4 local_74;
+  short local_6c;
+  short local_6a;
+  short local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+
+## 10073360 size=1017
+strings: []
+calls: ['FUN_10073360', 'FUN_10073b00', 'FUN_1008cbab', 'FUN_1008cc47', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_10073360(int param_1,undefined4 *param_2,int *param_3)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int *piVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  int *piVar8;
+  int *piVar9;
+  int *local_c;
+  
+  FUN_10073b00();
+  piVar9 = (int *)*param_3;
+  piVar5 = param_3 + 2;
+  local_c = param_3;
+  piVar8 = piVar5;
+  if (piVar9 == DAT_10131690) {
+    piVar9 = (int *)*piVar5;
+  }
+  else {
+    piVar2 = (int *)*piVar5;
+
+## 10072450 size=930
+strings: []
+calls: ['FUN_1000c180', 'FUN_1000d0e0', 'FUN_10019cf0', 'FUN_1005c310', 'FUN_10072450', 'FUN_10073090', 'FUN_100731b0', 'FUN_10073330']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void __fastcall FUN_10072450(int param_1)
+
+{
+  int iVar1;
+  float fVar2;
+  ushort *puVar3;
+  undefined4 *puVar4;
+  int *piVar5;
+  undefined4 *puVar6;
+  uint uVar7;
+  float *pfVar8;
+  float *pfVar9;
+  int iVar10;
+  float10 fVar11;
+  float local_d0;
+  float local_cc;
+  float local_c8;
+  uint local_c4;
+  int local_c0;
+  undefined1 local_ba;
+  undefined1 local_b9;
+  undefined4 local_b8;
+
+## 1006f6c0 size=877
+strings: []
+calls: ['FUN_1006f2a0', 'FUN_1006f2e0', 'FUN_1006f6c0', 'FUN_1006feb0', 'FUN_10070020', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_1006f6c0(int param_1,void *param_2,uint param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  void *pvVar3;
+  uint uVar4;
+  int iVar5;
+  void *pvVar6;
+  void *pvVar7;
+  int iVar8;
+  bool bVar9;
+  int local_8;
+  
+  uVar1 = param_3;
+  iVar5 = *(int *)(param_1 + 8);
+  if ((uint)((*(int *)(param_1 + 0xc) - iVar5) / 100) < param_3) {
+    iVar2 = *(int *)(param_1 + 4);
+    if ((iVar2 == 0) || (uVar4 = (iVar5 - iVar2) / 100, uVar4 <= param_3)) {
+      uVar4 = param_3;
+    }
+    if (iVar2 == 0) {
+      iVar5 = 0;
+    }
+
+## 10068570 size=824
+strings: []
+calls: ['FUN_1000d0e0', 'FUN_10011150', 'FUN_10068570', 'FUN_100688b0', 'FUN_100688e0', 'FUN_10068930', 'FUN_10068980', 'FUN_100689b0', 'FUN_10069780', 'FUN_1006ae70']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 __thiscall FUN_10068570(int param_1,float param_2)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  int *piVar4;
+  float fVar5;
+  float fVar6;
+  char cVar7;
+  int iVar8;
+  float *pfVar9;
+  undefined4 uVar10;
+  undefined4 *puVar11;
+  int iVar12;
+  uint uVar13;
+  undefined4 *puVar14;
+  float10 fVar15;
+  float10 fVar16;
+  float10 fVar17;
+  undefined1 *puVar18;
+  float local_88;
+
+## 1006d600 size=816
+strings: []
+calls: ['FUN_1006d600', 'FUN_1008cc5c']
+head:
+
+void __thiscall FUN_1006d600(int param_1,undefined4 *param_2,uint param_3,undefined4 *param_4)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  int iVar7;
+  uint uVar8;
+  
+  puVar5 = param_2;
+  puVar4 = *(undefined4 **)(param_1 + 8);
+  if (param_3 <= (uint)((*(int *)(param_1 + 0xc) - (int)puVar4) / 0xc)) {
+    if (param_3 <= (uint)(((int)puVar4 - (int)param_2) / 0xc)) {
+      if (param_3 != 0) {
+        puVar5 = puVar4;
+        for (puVar6 = puVar4 + param_3 * -3; puVar6 != puVar4; puVar6 = puVar6 + 3) {
+          if (puVar5 != (undefined4 *)0x0) {
+            *puVar5 = *puVar6;
+            puVar5[1] = puVar6[1];
+            puVar5[2] = puVar6[2];
+          }
+
+## 1006d2b0 size=784
+strings: []
+calls: ['FUN_1006d2b0', 'FUN_1008cc5c']
+head:
+
+undefined4 * __thiscall
+FUN_1006d2b0(int param_1,undefined4 *param_2,uint param_3,undefined4 *param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  undefined4 *puVar7;
+  undefined4 *puVar8;
+  
+  puVar2 = *(undefined4 **)(param_1 + 8);
+  if ((uint)((*(int *)(param_1 + 0xc) - (int)puVar2) / 0x54) < param_3) {
+    iVar5 = *(int *)(param_1 + 4);
+    if ((iVar5 == 0) || (uVar6 = ((int)puVar2 - iVar5) / 0x54, uVar6 <= param_3)) {
+      uVar6 = param_3;
+    }
+    if (iVar5 == 0) {
+      iVar5 = 0;
+    }
+    else {
+      iVar5 = ((int)puVar2 - iVar5) / 0x54;
