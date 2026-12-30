@@ -14,7 +14,8 @@ from dynamic_credentials import add_surrogate_to_request, read_json_response
 ROUTES = {"go": ("https://opencode.ai/inference/go", "custom.opencode-go", ["opencode.ai"]),
           "freeai": ("https://www.freeai.com/api", "custom.freeai", ["www.freeai.com"]),
           "nim": ("https://integrate.api.nvidia.com", "custom.nvidia-nim", ["integrate.api.nvidia.com"]),
-          "salgr": ("https://api.ai.salgr.top", "custom.salgr", ["api.ai.salgr.top"])}
+          "salgr": ("https://api.ai.salgr.top", "custom.salgr", ["api.ai.salgr.top"]),
+          "c00l": ("https://claude.c00l.site", "custom.c00l", ["claude.c00l.site"])}
 ROUTE = "go"
 USE_TOOLS = True
 ROOT = os.path.expanduser("~/workspace")
@@ -124,7 +125,7 @@ async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tasks"); ap.add_argument("--model", default="beam-contributor")
     ap.add_argument("--parallel", type=int, default=8)
-    ap.add_argument("--route", default="go", choices=["go", "freeai", "nim", "salgr"])
+    ap.add_argument("--route", default="go", choices=["go", "freeai", "nim", "salgr", "c00l"])
     a = ap.parse_args()
     global ROUTE, USE_TOOLS; ROUTE = a.route
     tasks0 = json.load(open(a.tasks))
