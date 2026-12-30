@@ -73,7 +73,7 @@ async def agent_embed(task, model, sem):
         for attempt in range(6):
             try:
                 payload_msgs = msgs
-                res = await asyncio.to_thread(call_sync, model, payload_msgs)
+                res = await asyncio.to_thread(call_sync, task.get("model", model), payload_msgs)
                 content = res["choices"][0]["message"].get("content") or ""
                 if len(content) > 800:
                     tool_write(task["outfile"], content)
