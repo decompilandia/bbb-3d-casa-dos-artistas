@@ -1,6 +1,6 @@
 #!/bin/bash
 cd ~/workspace/bbb-casa-3d
-for W in 18 19 20 21; do
+for W in 19 20 21 22; do
 python3 - <<EOF
 import json,os,re,glob
 done=set()
