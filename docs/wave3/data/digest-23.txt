@@ -1,0 +1,359 @@
+## 100cb19f size=2597
+strings: []
+calls: ['FUN_10076743', 'FUN_1007af3a', 'FUN_1008118a', 'FUN_100cb19f', 'FUN_100cbbc4', 'FUN_100cbbfb', 'FUN_100cbc15', 'FUN_100cbc2c']
+head:
+
+int FUN_100cb19f(undefined4 param_1,byte *param_2,undefined4 *param_3)
+
+{
+  byte bVar1;
+  undefined4 *puVar2;
+  byte bVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  int iVar6;
+  uint uVar7;
+  uint uVar8;
+  byte bVar9;
+  byte *pbVar10;
+  char *pcVar11;
+  char *pcVar12;
+  byte *pbVar13;
+  bool bVar14;
+  longlong lVar15;
+  char local_1c8;
+  char local_1c7 [351];
+  byte local_68 [32];
+  undefined4 *local_48;
+  undefined2 local_42;
+  uint local_40;
+
+## 100c39a0 size=2031
+strings: []
+calls: ['FUN_10076400', 'FUN_100c39a0', 'FUN_100c8b8b', 'FUN_100c8bbf', 'FUN_100c917d', 'FUN_100c918e', 'FUN_100c959c', 'FUN_100c969f', 'FUN_100c96ce']
+head:
+
+void FUN_100c39a0(uint *param_1,int *param_2,uint param_3)
+
+{
+  uint *puVar1;
+  byte bVar2;
+  uint uVar3;
+  uint *puVar4;
+  int *piVar5;
+  int iVar6;
+  undefined4 uVar7;
+  uint uVar8;
+  byte *pbVar9;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  uint local_18;
+  uint local_14;
+  uint local_10;
+  uint local_c;
+  uint local_8;
+  
+
+## 100c8bbf size=1430
+strings: []
+calls: ['FUN_100c8bbf', 'FUN_100c96ce', 'FUN_100ca060']
+head:
+
+void FUN_100c8bbf(uint param_1,int *param_2,int param_3)
+
+{
+  int *piVar1;
+  byte bVar2;
+  int *piVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  int *piVar6;
+  uint uVar7;
+  int iVar8;
+  undefined1 *puVar9;
+  undefined1 *puVar10;
+  byte *local_18;
+  undefined1 *local_10;
+  uint local_c;
+  byte *local_8;
+  
+  piVar6 = param_2;
+  iVar5 = param_1;
+  local_8 = (byte *)*param_2;
+  local_c = param_2[1];
+  puVar10 = *(undefined1 **)(param_1 + 0x34);
+  param_2 = *(int **)(param_1 + 0x20);
+
+## 100c5d2c size=1371
+strings: []
+calls: ['FUN_100c23e7', 'FUN_100c5d2c']
+head:
+
+int FUN_100c5d2c(int param_1,int *param_2)
+
+{
+  uint uVar1;
+  ushort *puVar2;
+  bool bVar3;
+  int iVar4;
+  uint uVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  uint uVar9;
+  undefined1 local_10c [2];
+  short local_10a;
+  short local_108;
+  short local_fc;
+  short local_fa;
+  short local_ec;
+  uint local_8c;
+  code *local_88;
+  uint local_84;
+  int local_80;
+  int local_7c;
+  int local_78;
+
+## 100c97ba size=1247
+strings: []
+calls: ['FUN_100c97ba']
+head:
+
+void FUN_100c97ba(int param_1,int param_2,short *param_3,int *param_4,int param_5)
+
+{
+  undefined1 uVar1;
+  int *piVar2;
+  int *piVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int local_134 [16];
+  int local_f4 [8];
+  int local_d4 [8];
+  int local_b4 [8];
+  int local_94 [8];
+  int local_74 [8];
+  int local_54 [8];
+  int local_34;
+  int local_30;
+  int local_2c;
+  int local_28;
+
+## 100c9c99 size=967
+strings: []
+calls: ['FUN_100c9c99']
+head:
+
+void FUN_100c9c99(int param_1,int param_2,short *param_3,int *param_4,int param_5)
+
+{
+  undefined1 uVar1;
+  int *piVar2;
+  int iVar3;
+  undefined1 *puVar4;
+  int *piVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int local_128 [16];
+  int local_e8 [8];
+  int local_c8 [8];
+  int local_a8 [8];
+  int local_88 [8];
+  int local_68 [8];
+  int local_48 [8];
+  int local_28;
+  int local_24;
+  int local_20;
+  int local_1c;
+
+## 100c6877 size=942
+strings: []
+calls: ['FUN_100c6524', 'FUN_100c6624', 'FUN_100c6877', 'FUN_100c6c25']
+head:
+
+undefined4 FUN_100c6877(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  char cVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  uint uVar7;
+  int iVar8;
+  undefined4 uVar9;
+  undefined4 local_44;
+  undefined4 local_40;
+  int local_3c;
+  int local_38;
+  int local_34;
+  int local_30 [4];
+  undefined2 *local_20;
+  int local_1c;
+  int *local_18;
+  int *local_14;
+  undefined4 *local_10;
+  int local_c;
+
+## 100c7487 size=913
+strings: []
+calls: ['FUN_100c6524', 'FUN_100c6624', 'FUN_100c712a', 'FUN_100c7487']
+head:
+
+undefined4 FUN_100c7487(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  char cVar4;
+  uint uVar5;
+  int *piVar6;
+  int iVar7;
+  undefined4 uVar8;
+  int local_148 [64];
+  uint local_48;
+  int *local_44;
+  uint local_40;
+  int *local_3c;
+  int local_38;
+  short *local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  int local_28;
+  int local_24;
+  int *local_20;
+  int local_1c;
+
+## 100c920d size=911
+strings: []
+calls: ['FUN_100c920d']
+head:
+
+undefined4
+FUN_100c920d(int *param_1,uint param_2,uint param_3,int param_4,int param_5,int *param_6,
+            uint *param_7,int param_8,uint *param_9,uint *param_10)
+
+{
+  undefined4 uVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  uint *puVar6;
+  int *piVar7;
+  int iVar8;
+  uint uVar9;
+  undefined4 *puVar10;
+  byte bVar11;
+  int iVar12;
+  uint uVar13;
+  uint *puVar14;
+  int local_f4 [15];
+  uint local_b8 [16];
+  uint local_78 [19];
+  undefined4 local_2c;
+  uint local_28;
+
+## 100ca060 size=715
+strings: []
+calls: ['FUN_100ca060']
+head:
+
+undefined4 FUN_100ca060(uint param_1,uint param_2,int param_3,int param_4,int param_5,byte *param_6)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int *piVar3;
+  byte *pbVar4;
+  int iVar5;
+  byte *pbVar6;
+  uint uVar7;
+  int iVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  byte *local_14;
+  uint local_10;
+  byte *local_c;
+  uint local_8;
+  
+  piVar3 = (int *)param_6;
+  local_c = *(byte **)param_6;
+  pbVar4 = *(byte **)(param_5 + 0x34);
+  uVar10 = *(uint *)(param_5 + 0x1c);
+  local_8 = *(uint *)((int)param_6 + 4);
+
+## 100c6287 size=669
+strings: []
+calls: ['FUN_100c6287']
+head:
+
+void FUN_100c6287(int *param_1,char param_2,int param_3,int *param_4)
+
+{
+  byte bVar1;
+  int iVar2;
+  int iVar3;
+  int *piVar4;
+  int iVar5;
+  int *piVar6;
+  uint uVar7;
+  undefined1 *puVar8;
+  uint uVar9;
+  int iVar10;
+  undefined1 *puVar11;
+  char *pcVar12;
+  int local_528 [257];
+  char local_124 [260];
+  byte *local_20;
+  int local_1c;
+  int local_18;
+  int *local_14;
+  int *local_10;
+  int local_c;
+  int local_8;
+
+## 100cc44d size=645
+strings: []
+calls: ['FUN_10077514', 'FUN_1007ea95', 'FUN_1007eb8d', 'FUN_1007f210', 'FUN_1007f239', 'FUN_1007f2a7', 'FUN_1007f385', 'FUN_100cc44d']
+head:
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float10 FUN_100cc44d(int param_1,uint param_2,int param_3,uint param_4,undefined4 param_5)
+
+{
+  double dVar1;
+  uint uVar2;
+  int iVar3;
+  float10 fVar4;
+  float10 fVar5;
+  undefined4 uVar6;
+  double dVar7;
+  double dVar8;
+  undefined4 uVar9;
+  int local_14;
+  int local_10;
+  undefined8 local_c;
+  
+  uVar2 = FUN_1007f385(0x133f,0xffff);
+  local_c = (double)CONCAT44(uVar2,(undefined4)local_c);
+  if (((param_2._2_2_ & 0x7ff0) == 0x7ff0) || ((param_4._2_2_ & 0x7ff0) == 0x7ff0)) {
+    if ((((param_2._2_2_ & 0x7ff8) != 0x7ff0) || (((param_2 & 0x7ffff) == 0 && (param_1 == 0)))) &&
+       (((param_4._2_2_ & 0x7ff8) != 0x7ff0 || (((param_4 & 0x7ffff) == 0 && (param_3 == 0)))))) {
+      if (((param_2._2_2_ & 0x7ff8) != 0x7ff8) && ((param_4._2_2_ & 0x7ff8) != 0x7ff8)) {

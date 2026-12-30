@@ -11,7 +11,9 @@ import argparse, asyncio, json, os, subprocess, sys, time, urllib.request, uuid
 sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
 from dynamic_credentials import add_surrogate_to_request, read_json_response
 
-BASE = "https://opencode.ai/inference/go"
+ROUTES = {"go": ("https://opencode.ai/inference/go", "custom.opencode-go", ["opencode.ai"]),
+          "freeai": ("https://www.freeai.com/api", "custom.freeai", ["www.freeai.com"])}
+ROUTE = "go"
 ROOT = os.path.expanduser("~/workspace")
 REPO = os.path.join(ROOT, "bbb-casa-3d")
 
@@ -42,12 +44,13 @@ def tool_write(path, content):
 
 def call_sync(model, messages):
     payload = {"model": model, "messages": messages, "tools": TOOLS, "max_tokens": 16384}
-    req = urllib.request.Request(BASE + "/v1/chat/completions",
+    base, conn, hosts = ROUTES[ROUTE]
+    req = urllib.request.Request(base + "/v1/chat/completions",
         data=json.dumps(payload).encode(), method="POST")
     req.add_header("User-Agent", "opencode/1.0 (linux; x86_64)")
     req.add_header("Content-Type", "application/json")
     req.add_header("x-opencode-session", str(uuid.uuid4()))
-    add_surrogate_to_request(req, "custom.opencode-go", allowed_hosts=["opencode.ai"])
+    add_surrogate_to_request(req, conn, allowed_hosts=hosts)
     with urllib.request.urlopen(req, timeout=300) as r:
         return read_json_response(r)
 
@@ -93,7 +96,9 @@ async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tasks"); ap.add_argument("--model", default="beam-contributor")
     ap.add_argument("--parallel", type=int, default=8)
+    ap.add_argument("--route", default="go", choices=["go", "freeai"])
     a = ap.parse_args()
+    global ROUTE; ROUTE = a.route
     tasks = json.load(open(a.tasks))
     sem = asyncio.Semaphore(a.parallel)
     print(f"swarm: {len(tasks)} agentes {a.model} paralelo={a.parallel}", flush=True)
