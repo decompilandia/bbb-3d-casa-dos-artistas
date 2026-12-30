@@ -1,6 +1,6 @@
 #!/bin/bash
 cd ~/workspace/bbb-casa-3d
-for W in 13 14 15 16; do
+for W in 18 19 20 21; do
 python3 - <<EOF
 import json,os,re,glob
 done=set()
@@ -24,6 +24,6 @@ os.makedirs('docs/wave$W',exist_ok=True)
 json.dump(out,open('tools/tasks-wave$W.json','w'),ensure_ascii=False)
 print('wave $W',len(out),'total',len(done))
 EOF
-python3 tools/beam-swarm.py tools/tasks-wave$W.json --parallel 16 --route freeai --model cheaperinference/beam-contributor > /tmp/wave$W.log 2>&1
-git add -A && git commit -q -m "onda $W beam embed" && echo "wave $W commitada $(ls docs/wave$W/*.md | wc -l)"
+python3 tools/beam-swarm.py tools/tasks-wave$W.json --parallel 16 --route c00l --model glm-5 > /tmp/wave$W.log 2>&1
+git add -A && git commit -q -m "onda $W glm-5 c00l" && echo "wave $W commitada $(ls docs/wave$W/*.md | wc -l)"
 done

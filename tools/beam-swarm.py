@@ -18,6 +18,18 @@ ROUTES = {"go": ("https://opencode.ai/inference/go", "custom.opencode-go", ["ope
           "c00l": ("https://claude.c00l.site", "custom.c00l", ["claude.c00l.site"])}
 ROUTE = "go"
 USE_TOOLS = True
+RATE = None  # (lock, [timestamps])
+async def rate_wait():
+    if not RATE: return
+    lock, ts = RATE
+    while True:
+        async with lock:
+            now = time.time()
+            ts[:] = [t for t in ts if now - t < 60]
+            if len(ts) < 38:
+                ts.append(now); return
+            wait = 60 - (now - ts[0]) + 0.5
+        await asyncio.sleep(wait)
 ROOT = os.path.expanduser("~/workspace")
 REPO = os.path.join(ROOT, "bbb-casa-3d")
 
@@ -74,6 +86,7 @@ async def agent_embed(task, model, sem):
         for attempt in range(6):
             try:
                 payload_msgs = msgs
+                await rate_wait()
                 res = await asyncio.to_thread(call_sync, task.get("model", model), payload_msgs)
                 content = res["choices"][0]["message"].get("content") or ""
                 if len(content) > 800:
@@ -127,7 +140,8 @@ async def main():
     ap.add_argument("--parallel", type=int, default=8)
     ap.add_argument("--route", default="go", choices=["go", "freeai", "nim", "salgr", "c00l"])
     a = ap.parse_args()
-    global ROUTE, USE_TOOLS; ROUTE = a.route
+    global ROUTE, USE_TOOLS, RATE; ROUTE = a.route
+    if a.route == "c00l": RATE = (asyncio.Lock(), [])
     tasks0 = json.load(open(a.tasks))
     USE_TOOLS = not (tasks0 and "input" in tasks0[0])
     tasks = json.load(open(a.tasks))
