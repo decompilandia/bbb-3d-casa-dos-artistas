@@ -68,8 +68,9 @@ async def agent(task, model, sem):
             try:
                 res = await asyncio.to_thread(call_sync, model, msgs)
             except Exception as e:
-                print(f"[{task['name']}] erro API passo {step}: {e}", flush=True)
-                await asyncio.sleep(5); continue
+                wait = min(60, 5 * (2 ** min(step, 4))) if '429' in str(e) else 5
+                print(f"[{task['name']}] erro API passo {step}: {e} (backoff {wait}s)", flush=True)
+                await asyncio.sleep(wait); continue
             msg = res["choices"][0]["message"]
             msgs.append(msg)
             calls = msg.get("tool_calls") or []
