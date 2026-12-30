@@ -12,7 +12,8 @@ sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
 from dynamic_credentials import add_surrogate_to_request, read_json_response
 
 ROUTES = {"go": ("https://opencode.ai/inference/go", "custom.opencode-go", ["opencode.ai"]),
-          "freeai": ("https://www.freeai.com/api", "custom.freeai", ["www.freeai.com"])}
+          "freeai": ("https://www.freeai.com/api", "custom.freeai", ["www.freeai.com"]),
+          "nim": ("https://integrate.api.nvidia.com", "custom.nvidia-nim", ["integrate.api.nvidia.com"])}
 ROUTE = "go"
 ROOT = os.path.expanduser("~/workspace")
 REPO = os.path.join(ROOT, "bbb-casa-3d")
@@ -98,7 +99,7 @@ async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tasks"); ap.add_argument("--model", default="beam-contributor")
     ap.add_argument("--parallel", type=int, default=8)
-    ap.add_argument("--route", default="go", choices=["go", "freeai"])
+    ap.add_argument("--route", default="go", choices=["go", "freeai", "nim"])
     a = ap.parse_args()
     global ROUTE; ROUTE = a.route
     tasks = json.load(open(a.tasks))
