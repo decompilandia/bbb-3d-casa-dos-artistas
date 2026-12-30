@@ -1,0 +1,16 @@
+_factivetextures
+_fcreateloginwindow
+_fcreatepopemailwindow
+_ffinalize_math
+_ffreeloginwindow
+_ffreepopemailwindow
+_fgfxmodeexists
+_finitialize_math
+_fiscd_inserted
+_flist_valuestring
+_floginwindowevent
+_fpopemailwindowevent
+_frunbbb
+_fruntimestats
+_fstop
+_fupdate_math

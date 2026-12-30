@@ -1,0 +1,533 @@
+strings-bbb.txt: has been kicked
+strings-bbb.txt:#JoyPitch%port=0
+strings-bbb.txt:#JoyRoll%port=0
+strings-bbb.txt:#JoyU%port=0
+strings-bbb.txt:#JoyV%port=0
+strings-bbb.txt:#JoyX%port=0
+strings-bbb.txt:#JoyY%port=0
+strings-bbb.txt:#JoyYaw%port=0
+strings-bbb.txt:#JoyZ%port=0
+strings-bbb.txt:#PeekFloat%bank%offset
+strings-bbb.txt:%AcceptTCPStream%tcp_server
+strings-bbb.txt:%BankSize%bank
+strings-bbb.txt:%CallDLL$dll_name$func_name%in_bank=0%out_bank=0
+strings-bbb.txt:%CameraPick%camera#viewport_x#viewport_y
+strings-bbb.txt:%CreateBank%size=0
+strings-bbb.txt:%CreatePlane%segments=1%parent=0
+strings-bbb.txt:%CreateTCPServer%port
+strings-bbb.txt:%CreateUDPStream%port=0
+strings-bbb.txt:%GetJoy%port=0
+strings-bbb.txt:%JoyDown%button%port=0
+strings-bbb.txt:%JoyHat%port=0
+strings-bbb.txt:%JoyHit%button%port=0
+strings-bbb.txt:%JoyType%port=0
+strings-bbb.txt:%JoyUDir%port=0
+strings-bbb.txt:%JoyVDir%port=0
+strings-bbb.txt:%JoyWait%port=0
+strings-bbb.txt:%JoyXDir%port=0
+strings-bbb.txt:%JoyYDir%port=0
+strings-bbb.txt:%JoyZDir%port=0
+strings-bbb.txt:%OpenTCPStream$server%server_port%local_port=0
+strings-bbb.txt:%PeekByte%bank%offset
+strings-bbb.txt:%PeekInt%bank%offset
+strings-bbb.txt:%PeekShort%bank%offset
+strings-bbb.txt:%ReadBytes%bank%file%offset%count
+strings-bbb.txt:%TCPStreamPort%tcp_stream
+strings-bbb.txt:%UDPMsgPort%udp_stream
+strings-bbb.txt:%UDPStreamPort%udp_stream
+strings-bbb.txt:%WaitJoy%port=0
+strings-bbb.txt:%WriteBytes%bank%file%offset%count
+strings-bbb.txt:*** GREEN LAND STUDIOS ***
+strings-bbb.txt:*** GREEN LAND STUDIOS AGRADECE ***
+strings-bbb.txt:*** SUPORTE GR
+strings-bbb.txt:= GREEN LAND STUDIOS =
+strings-bbb.txt:Backing store not supported
+strings-bbb.txt:Big Brother 3D - www.greenlandstudios.com
+strings-bbb.txt:CameraViewport%camera%x%y%width%height
+strings-bbb.txt:CloseTCPServer%tcp_server
+strings-bbb.txt:CopyBank%src_bank%src_offset%dest_bank%dest_offset%count
+strings-bbb.txt:Copyright (C) 1998, Thomas G. Lane
+strings-bbb.txt:Empty JPEG image (DNL not supported)
+strings-bbb.txt:Finland
+strings-bbb.txt:FreeBank%bank
+strings-bbb.txt:IDCT output block size %d not supported
+strings-bbb.txt:Iceland
+strings-bbb.txt:Icelandic
+strings-bbb.txt:InprocServer32
+strings-bbb.txt:Manual / Suporte
+strings-bbb.txt:Maximum supported image dimension is %u pixels
+strings-bbb.txt:Miscellaneous marker 0x%02x, length %u
+strings-bbb.txt:PNG format not supported
+strings-bbb.txt:PokeByte%bank%offset%value
+strings-bbb.txt:PokeFloat%bank%offset#value
+strings-bbb.txt:PokeInt%bank%offset%value
+strings-bbb.txt:PokeShort%bank%offset%value
+strings-bbb.txt:Portable Network Graphics
+strings-bbb.txt:ResizeBank%bank%size
+strings-bbb.txt:SendUDPMsg%udp_stream%dest_ip%dest_port=0
+strings-bbb.txt:Server not responding!
+strings-bbb.txt:Smoothing not supported with nonstandard sampling ratios
+strings-bbb.txt:Switzerland
+strings-bbb.txt:TCP Server does not exist
+strings-bbb.txt:This program uses FreeImage, an open source image library supporting all common bitmap formats. Get your free copy now from http://www.6ixsoft.com.
+strings-bbb.txt:Todo pessoal da Globo Marcas/Globo.com
+strings-bbb.txt:Unsupported JPEG data precision %d
+strings-bbb.txt:Unsupported JPEG process: SOF type 0x%02x
+strings-bbb.txt:Unsupported color conversion request
+strings-bbb.txt:Unsupported marker type 0x%02x
+strings-bbb.txt:Viewport%x%y%width%height
+strings-bbb.txt:_favatarmodelanim
+strings-bbb.txt:_favatarmodelanimate
+strings-bbb.txt:_favatarmodelanimating
+strings-bbb.txt:_favatarmodelanimation
+strings-bbb.txt:_fbanksize
+strings-bbb.txt:_fcameraviewport
+strings-bbb.txt:_fclientdrawreport
+strings-bbb.txt:_fclientkickplayer
+strings-bbb.txt:_fclientplaneanim
+strings-bbb.txt:_fclientreport
+strings-bbb.txt:_fclientsendkick
+strings-bbb.txt:_fclientupdatereport
+strings-bbb.txt:_fclosetcpserver
+strings-bbb.txt:_fcopybank
+strings-bbb.txt:_fcreatebank
+strings-bbb.txt:_fcreategame
+strings-bbb.txt:_fcreategameconsole
+strings-bbb.txt:_fcreategameconsolewindow
+strings-bbb.txt:_fcreateinfoserver
+strings-bbb.txt:_fcreatelanwindow
+strings-bbb.txt:_fcreateloginwindow
+strings-bbb.txt:_fcreatenetserver
+strings-bbb.txt:_fcreateplane
+strings-bbb.txt:_fcreateserver
+strings-bbb.txt:_fcreatetcpserver
+strings-bbb.txt:_fdllcrc32bank
+strings-bbb.txt:_fdllcreatecolorbank
+strings-bbb.txt:_fdllcreatefontbank
+strings-bbb.txt:_fdllfreecolorbank
+strings-bbb.txt:_fdllfreefontbank
+strings-bbb.txt:_fdllgetbankcolor
+strings-bbb.txt:_fdllsetbankcolor
+strings-bbb.txt:_ffreebank
+strings-bbb.txt:_ffreeinfoserver
+strings-bbb.txt:_ffreelanguagefile
+strings-bbb.txt:_ffreelanwindow
+strings-bbb.txt:_ffreeloginwindow
+strings-bbb.txt:_ffreenetserver
+strings-bbb.txt:_ffreeserver
+strings-bbb.txt:_fgameonkick
+strings-bbb.txt:_fgc_banhelp
+strings-bbb.txt:_fgc_creategamehelp
+strings-bbb.txt:_fgc_joingamehelp
+strings-bbb.txt:_fgc_kickhelp
+strings-bbb.txt:_fgenmaselogin
+strings-bbb.txt:_fgetbitstreambank
+strings-bbb.txt:_finfoclientfindserver
+strings-bbb.txt:_finfoclientquerylan
+strings-bbb.txt:_finfoclientsendquerylan
+strings-bbb.txt:_fjoingame
+strings-bbb.txt:_flanwindowevent
+strings-bbb.txt:_floadlanguagefile
+strings-bbb.txt:_floginwindowevent
+strings-bbb.txt:_flogsetreportmask
+strings-bbb.txt:_fmase_clientserver_common
+strings-bbb.txt:_fmase_connectasserver
+strings-bbb.txt:_fmase_servercommand
+strings-bbb.txt:_fmase_serverlistcreate
+strings-bbb.txt:_fmase_serverlistfree
+strings-bbb.txt:_fmase_serverlistprepare
+strings-bbb.txt:_fmase_serverlistupdate
+strings-bbb.txt:_fnetconnectiongetrcvdbank
+strings-bbb.txt:_fnetserveravgrecvspeed
+strings-bbb.txt:_fnetserveravgsendspeed
+strings-bbb.txt:_fnetserverbanip
+strings-bbb.txt:_fnetserverisipbanned
+strings-bbb.txt:_fnetserverremoveconnection
+strings-bbb.txt:_fnetserverunbanip
+strings-bbb.txt:_fnetserverupdate
+strings-bbb.txt:_foutbank
+strings-bbb.txt:_fresizebank
+strings-bbb.txt:_fserveraddplayer
+strings-bbb.txt:_fserveradjustclock
+strings-bbb.txt:_fserveravataractioninteract
+strings-bbb.txt:_fserveravataractionnone
+strings-bbb.txt:_fserveravataractionuse
+strings-bbb.txt:_fserveravatarinteracting
+strings-bbb.txt:_fserveravatarongridpos
+strings-bbb.txt:_fserveravatarsendinteractaction
+strings-bbb.txt:_fserveravatarsenduseaction
+strings-bbb.txt:_fserveravatarusing
+strings-bbb.txt:_fserveravatarwalk
+strings-bbb.txt:_fserveravatarwalkaction
+strings-bbb.txt:_fserveravatarwalkstate
+strings-bbb.txt:_fserverbotfindwill
+strings-bbb.txt:_fserverbotinteraction
+strings-bbb.txt:_fserverbotperformwill
+strings-bbb.txt:_fserverbotrandomwill
+strings-bbb.txt:_fserverbotsgamestart
+strings-bbb.txt:_fserverbotstaskstart
+strings-bbb.txt:_fserverbottryexecutewill
+strings-bbb.txt:_fservercheckready
+strings-bbb.txt:_fservercreatebot
+strings-bbb.txt:_fservercreatebots
+strings-bbb.txt:_fserverdelplayer
+strings-bbb.txt:_fserverfindnearestavatar
+strings-bbb.txt:_fserverfindnearestobject
+strings-bbb.txt:_fservermodifyavatarneed
+strings-bbb.txt:_fservermodifyavatarrelation
+strings-bbb.txt:_fserverparsemsg
+strings-bbb.txt:_fserverplayergamestart
+strings-bbb.txt:_fserverplayerlobbydone
+strings-bbb.txt:_fserverplayerselmodel
+strings-bbb.txt:_fserverplayertaskdone
+strings-bbb.txt:_fserverplayertaskstart
+strings-bbb.txt:_fserverprocessbot
+strings-bbb.txt:_fserverprocessbots
+strings-bbb.txt:_fserverreportclient
+strings-bbb.txt:_fserversendamountmodify
+strings-bbb.txt:_fserversendmodifyneed
+strings-bbb.txt:_fserversendmodifyrelation
+strings-bbb.txt:_fserversendwinner
+strings-bbb.txt:_fserverstarttask
+strings-bbb.txt:_fserverstartwall
+strings-bbb.txt:_fsrvmsg_onkick
+strings-bbb.txt:_ftcpstreamport
+strings-bbb.txt:_fudpmsgport
+strings-bbb.txt:_fupdateinfoserver
+strings-bbb.txt:_fupdateserver
+strings-bbb.txt:_fviewport
+strings-bbb.txt:_fwindowapplyviewport
+strings-bbb.txt:_tnetserver
+strings-bbb.txt:_ttackedserverinfo
+strings-bbb.txt:_ttinfoserver
+strings-bbb.txt:_ttlangfile
+strings-bbb.txt:_ttlanmenu
+strings-bbb.txt:_ttloginmulti
+strings-bbb.txt:_ttreportline
+strings-bbb.txt:_ttserver
+strings-bbb.txt:_ttserverinfo
+strings-bbb.txt:_vg_clientlogin
+strings-bbb.txt:_vg_infoserver
+strings-bbb.txt:_vg_langfile
+strings-bbb.txt:bank_create failed
+strings-bbb.txt:bbBank does not exist
+strings-bbb.txt:bitfields in 32-bit BMPs are currently unsupported
+strings-bbb.txt:compression type not supported
+strings-bbb.txt:consolebanhelp
+strings-bbb.txt:consolecreategamehelp
+strings-bbb.txt:consolejoingamehelp
+strings-bbb.txt:consolejoingamestart
+strings-bbb.txt:consolekickhelp
+strings-bbb.txt:consolekicking
+strings-bbb.txt:creategame
+strings-bbb.txt:england
+strings-bbb.txt:gameplayerkicked
+strings-bbb.txt:gfx\menu\multiplayer\join\list\servername.png
+strings-bbb.txt:gfx\menu\multiplayer\lan\b01.png
+strings-bbb.txt:gfx\menu\multiplayer\lan\b02.png
+strings-bbb.txt:gfx\menu\multiplayer\login\b01.png
+strings-bbb.txt:gfx\menu\multiplayer\login\b02.png
+strings-bbb.txt:gfx\menu\multiplayer\login\b03.png
+strings-bbb.txt:gfx\menu\multiplayer\login\b04.png
+strings-bbb.txt:gfx\menu\multiplayer\login\b05.png
+strings-bbb.txt:gfx\menu\multiplayer\login\b06.png
+strings-bbb.txt:gfx\menu\multiplayer\login\bg_menu_login.jpg
+strings-bbb.txt:gfx\menu\multiplayer\login\t01.png
+strings-bbb.txt:gfx\movies\green_land_studios.avi
+strings-bbb.txt:gfx\popup\slot_password_server.png
+strings-bbb.txt:greenland
+strings-bbb.txt:groundplane
+strings-bbb.txt:holland
+strings-bbb.txt:http://
+strings-bbb.txt:http:\\
+strings-bbb.txt:iTXt chunk not supported.
+strings-bbb.txt:joingame
+strings-bbb.txt:menuemaillogintip
+strings-bbb.txt:menuerrloginalexmsg
+strings-bbb.txt:menugennoservermsg
+strings-bbb.txt:menuloginacremmsg
+strings-bbb.txt:menulogindelacmsg
+strings-bbb.txt:menulogindelactip
+strings-bbb.txt:menuloginemailtip
+strings-bbb.txt:menuloginhosttip
+strings-bbb.txt:menuloginjointip
+strings-bbb.txt:menuloginlogintip
+strings-bbb.txt:menuloginnewactip
+strings-bbb.txt:menuloginremetip
+strings-bbb.txt:menumultilantip
+strings-bbb.txt:menureglogintip
+strings-bbb.txt:new-zealand
+strings-bbb.txt:poolchair2,bancade,chair,extchair1,extchair2,couch1,couch2,couch3,couch4,couchcorner,seat1,confchair
+strings-bbb.txt:portuguese-brazilian
+strings-bbb.txt:server
+strings-bbb.txt:swedish-finland
+strings-bbb.txt:youhasbeenkicked
+strings-casa.txt: has been kicked
+strings-casa.txt:#JoyPitch%port=0
+strings-casa.txt:#JoyRoll%port=0
+strings-casa.txt:#JoyU%port=0
+strings-casa.txt:#JoyV%port=0
+strings-casa.txt:#JoyX%port=0
+strings-casa.txt:#JoyY%port=0
+strings-casa.txt:#JoyYaw%port=0
+strings-casa.txt:#JoyZ%port=0
+strings-casa.txt:#PeekFloat%bank%offset
+strings-casa.txt:%AcceptTCPStream%tcp_server
+strings-casa.txt:%BankSize%bank
+strings-casa.txt:%CallDLL$dll_name$func_name%in_bank=0%out_bank=0
+strings-casa.txt:%CameraPick%camera#viewport_x#viewport_y
+strings-casa.txt:%CreateBank%size=0
+strings-casa.txt:%CreatePlane%segments=1%parent=0
+strings-casa.txt:%CreateTCPServer%port
+strings-casa.txt:%CreateUDPStream%port=0
+strings-casa.txt:%GetJoy%port=0
+strings-casa.txt:%JoyDown%button%port=0
+strings-casa.txt:%JoyHat%port=0
+strings-casa.txt:%JoyHit%button%port=0
+strings-casa.txt:%JoyType%port=0
+strings-casa.txt:%JoyUDir%port=0
+strings-casa.txt:%JoyVDir%port=0
+strings-casa.txt:%JoyWait%port=0
+strings-casa.txt:%JoyXDir%port=0
+strings-casa.txt:%JoyYDir%port=0
+strings-casa.txt:%JoyZDir%port=0
+strings-casa.txt:%OpenTCPStream$server%server_port%local_port=0
+strings-casa.txt:%PeekByte%bank%offset
+strings-casa.txt:%PeekInt%bank%offset
+strings-casa.txt:%PeekShort%bank%offset
+strings-casa.txt:%ReadBytes%bank%file%offset%count
+strings-casa.txt:%TCPStreamPort%tcp_stream
+strings-casa.txt:%UDPMsgPort%udp_stream
+strings-casa.txt:%UDPStreamPort%udp_stream
+strings-casa.txt:%WaitJoy%port=0
+strings-casa.txt:%WriteBytes%bank%file%offset%count
+strings-casa.txt:*** GREEN LAND STUDIOS ***
+strings-casa.txt:*** GREEN LAND STUDIOS AGRADECE ***
+strings-casa.txt:= GREEN LAND STUDIOS =
+strings-casa.txt:ASPI manager doesn't support Windows
+strings-casa.txt:Backing store not supported
+strings-casa.txt:CameraViewport%camera%x%y%width%height
+strings-casa.txt:Casa dos Artistas 4 3D - www.greenlandstudios.com
+strings-casa.txt:CloseTCPServer%tcp_server
+strings-casa.txt:CopyBank%src_bank%src_offset%dest_bank%dest_offset%count
+strings-casa.txt:Copyright (C) 1998, Thomas G. Lane
+strings-casa.txt:Empty JPEG image (DNL not supported)
+strings-casa.txt:FMOD Sample Bank
+strings-casa.txt:Finland
+strings-casa.txt:FreeBank%bank
+strings-casa.txt:GET %s HTTP/1.1
+strings-casa.txt:GetASPI32SupportInfo
+strings-casa.txt:HTTP/1.0
+strings-casa.txt:HTTP/1.1
+strings-casa.txt:IDCT output block size %d not supported
+strings-casa.txt:Iceland
+strings-casa.txt:Icelandic
+strings-casa.txt:InprocServer32
+strings-casa.txt:Maximum supported image dimension is %u pixels
+strings-casa.txt:Miscellaneous marker 0x%02x, length %u
+strings-casa.txt:PNG format not supported
+strings-casa.txt:Plane
+strings-casa.txt:PokeByte%bank%offset%value
+strings-casa.txt:PokeFloat%bank%offset#value
+strings-casa.txt:PokeInt%bank%offset%value
+strings-casa.txt:PokeShort%bank%offset%value
+strings-casa.txt:Portable Network Graphics
+strings-casa.txt:ResizeBank%bank%size
+strings-casa.txt:SendUDPMsg%udp_stream%dest_ip%dest_port=0
+strings-casa.txt:Server not responding!
+strings-casa.txt:Smoothing not supported with nonstandard sampling ratios
+strings-casa.txt:Switzerland
+strings-casa.txt:TCP Server does not exist
+strings-casa.txt:This program uses FreeImage, an open source image library supporting all common bitmap formats. Get your free copy now from http://www.6ixsoft.com.
+strings-casa.txt:Unsupported JPEG data precision %d
+strings-casa.txt:Unsupported JPEG process: SOF type 0x%02x
+strings-casa.txt:Unsupported Windows mode
+strings-casa.txt:Unsupported color conversion request
+strings-casa.txt:Unsupported marker type 0x%02x
+strings-casa.txt:Viewport%x%y%width%height
+strings-casa.txt:_favatarmodelanim
+strings-casa.txt:_favatarmodelanimate
+strings-casa.txt:_favatarmodelanimating
+strings-casa.txt:_favatarmodelanimation
+strings-casa.txt:_fbanksize
+strings-casa.txt:_fcameraviewport
+strings-casa.txt:_fclientdrawreport
+strings-casa.txt:_fclientkickplayer
+strings-casa.txt:_fclientplaneanim
+strings-casa.txt:_fclientreport
+strings-casa.txt:_fclientsendkick
+strings-casa.txt:_fclientupdatereport
+strings-casa.txt:_fclosetcpserver
+strings-casa.txt:_fcopybank
+strings-casa.txt:_fcreatebank
+strings-casa.txt:_fcreategame
+strings-casa.txt:_fcreategameconsole
+strings-casa.txt:_fcreategameconsolewindow
+strings-casa.txt:_fcreategamewon
+strings-casa.txt:_fcreateinfoserver
+strings-casa.txt:_fcreatelanwindow
+strings-casa.txt:_fcreatenetserver
+strings-casa.txt:_fcreateplane
+strings-casa.txt:_fcreateserver
+strings-casa.txt:_fcreatetcpserver
+strings-casa.txt:_fdllcrc32bank
+strings-casa.txt:_fdllcreatecolorbank
+strings-casa.txt:_fdllcreatefontbank
+strings-casa.txt:_fdllfreecolorbank
+strings-casa.txt:_fdllfreefontbank
+strings-casa.txt:_fdllgetbankcolor
+strings-casa.txt:_fdllsetbankcolor
+strings-casa.txt:_ffreebank
+strings-casa.txt:_ffreeinfoserver
+strings-casa.txt:_ffreelanguagefile
+strings-casa.txt:_ffreelanwindow
+strings-casa.txt:_ffreenetserver
+strings-casa.txt:_ffreeserver
+strings-casa.txt:_fgameonkick
+strings-casa.txt:_fgc_banhelp
+strings-casa.txt:_fgc_creategamehelp
+strings-casa.txt:_fgc_joingamehelp
+strings-casa.txt:_fgc_kickhelp
+strings-casa.txt:_fgenmaselogin
+strings-casa.txt:_fgetbitstreambank
+strings-casa.txt:_finfoclientfindserver
+strings-casa.txt:_finfoclientquerylan
+strings-casa.txt:_finfoclientsendquerylan
+strings-casa.txt:_fjoingame
+strings-casa.txt:_flanwindowevent
+strings-casa.txt:_floadlanguagefile
+strings-casa.txt:_flogsetreportmask
+strings-casa.txt:_fmase_clientserver_common
+strings-casa.txt:_fmase_connectasserver
+strings-casa.txt:_fmase_servercommand
+strings-casa.txt:_fmase_serverlistcreate
+strings-casa.txt:_fmase_serverlistfree
+strings-casa.txt:_fmase_serverlistprepare
+strings-casa.txt:_fmase_serverlistupdate
+strings-casa.txt:_fmase_serverresetcdkey
+strings-casa.txt:_fnetconnectiongetrcvdbank
+strings-casa.txt:_fnetserveravgrecvspeed
+strings-casa.txt:_fnetserveravgsendspeed
+strings-casa.txt:_fnetserverbanip
+strings-casa.txt:_fnetserverisipbanned
+strings-casa.txt:_fnetserverremoveconnection
+strings-casa.txt:_fnetserverunbanip
+strings-casa.txt:_fnetserverupdate
+strings-casa.txt:_foutbank
+strings-casa.txt:_fresizebank
+strings-casa.txt:_fserveraddplayer
+strings-casa.txt:_fserveradjustclock
+strings-casa.txt:_fserveravataractioninteract
+strings-casa.txt:_fserveravataractionnone
+strings-casa.txt:_fserveravataractionuse
+strings-casa.txt:_fserveravatarinteracting
+strings-casa.txt:_fserveravatarongridpos
+strings-casa.txt:_fserveravatarsendinteractaction
+strings-casa.txt:_fserveravatarsenduseaction
+strings-casa.txt:_fserveravatarusing
+strings-casa.txt:_fserveravatarwalk
+strings-casa.txt:_fserveravatarwalkaction
+strings-casa.txt:_fserveravatarwalkstate
+strings-casa.txt:_fserverbotfindwill
+strings-casa.txt:_fserverbotinteraction
+strings-casa.txt:_fserverbotperformwill
+strings-casa.txt:_fserverbotrandomwill
+strings-casa.txt:_fserverbotsgamestart
+strings-casa.txt:_fserverbotstaskstart
+strings-casa.txt:_fserverbottryexecutewill
+strings-casa.txt:_fservercheckready
+strings-casa.txt:_fservercreatebot
+strings-casa.txt:_fservercreatebots
+strings-casa.txt:_fserverdelplayer
+strings-casa.txt:_fserverfindnearestavatar
+strings-casa.txt:_fserverfindnearestobject
+strings-casa.txt:_fservermodifyavatarneed
+strings-casa.txt:_fservermodifyavatarrelation
+strings-casa.txt:_fserverparsemsg
+strings-casa.txt:_fserverplayergamestart
+strings-casa.txt:_fserverplayerlobbydone
+strings-casa.txt:_fserverplayermakebot
+strings-casa.txt:_fserverplayermakespectator
+strings-casa.txt:_fserverplayerselmodel
+strings-casa.txt:_fserverplayertaskdone
+strings-casa.txt:_fserverplayertaskstart
+strings-casa.txt:_fserverprocessbot
+strings-casa.txt:_fserverprocessbots
+strings-casa.txt:_fserverreportclient
+strings-casa.txt:_fserversendamountmodify
+strings-casa.txt:_fserversendloser
+strings-casa.txt:_fserversendmodifyneed
+strings-casa.txt:_fserversendmodifyrelation
+strings-casa.txt:_fserversendwinner
+strings-casa.txt:_fserverstarttask
+strings-casa.txt:_fserverstartwall
+strings-casa.txt:_fservervoteinternet
+strings-casa.txt:_fsrvmsg_onkick
+strings-casa.txt:_ftcpstreamport
+strings-casa.txt:_fudpmsgport
+strings-casa.txt:_fupdateinfoserver
+strings-casa.txt:_fupdateserver
+strings-casa.txt:_fviewport
+strings-casa.txt:_fwindowapplyviewport
+strings-casa.txt:_tnetserver
+strings-casa.txt:_ttackedserverinfo
+strings-casa.txt:_ttinfoserver
+strings-casa.txt:_ttlangfile
+strings-casa.txt:_ttlanmenu
+strings-casa.txt:_ttreportline
+strings-casa.txt:_ttserver
+strings-casa.txt:_ttserverinfo
+strings-casa.txt:_vg_clientlogin
+strings-casa.txt:_vg_infoserver
+strings-casa.txt:_vg_langfile
+strings-casa.txt:bank_create failed
+strings-casa.txt:bbBank does not exist
+strings-casa.txt:bitfields in 32-bit BMPs are currently unsupported
+strings-casa.txt:cannotkickbot
+strings-casa.txt:compression type not supported
+strings-casa.txt:consolebanhelp
+strings-casa.txt:consolecreategamehelp
+strings-casa.txt:consolejoingamehelp
+strings-casa.txt:consolejoingamestart
+strings-casa.txt:consolekickhelp
+strings-casa.txt:consolekicking
+strings-casa.txt:creategame
+strings-casa.txt:england
+strings-casa.txt:gameplayerkicked
+strings-casa.txt:gfx\menu\multiplayer\join\list\servername.png
+strings-casa.txt:gfx\movies\green_land_studios.avi
+strings-casa.txt:greenland.homeip.net
+strings-casa.txt:groundplane
+strings-casa.txt:holland
+strings-casa.txt:http://
+strings-casa.txt:http://www.ciadosoftware.com.br/casa
+strings-casa.txt:http:\\
+strings-casa.txt:iTXt chunk not supported.
+strings-casa.txt:joingame
+strings-casa.txt:menubrlanb01file
+strings-casa.txt:menubrlanb01height
+strings-casa.txt:menubrlanb01width
+strings-casa.txt:menubrlanb01x
+strings-casa.txt:menubrlanb01y
+strings-casa.txt:menubrlanb02file
+strings-casa.txt:menubrlanb02height
+strings-casa.txt:menubrlanb02width
+strings-casa.txt:menubrlanb02x
+strings-casa.txt:menubrlanb02y
+strings-casa.txt:menubrlanb03file
+strings-casa.txt:menubrlanb03height
+strings-casa.txt:menubrlanb03width
+strings-casa.txt:menubrlanb03x
+strings-casa.txt:menubrlanb03y
+strings-casa.txt:menubrlanbgfile
+strings-casa.txt:menugennoservermsg
+strings-casa.txt:menuloginhosttip
+strings-casa.txt:menuloginjointip
+strings-casa.txt:menumultilantip
+strings-casa.txt:new-zealand
+strings-casa.txt:poolchair2,bancade,chair,extchair1,extchair2,couch1,couch2,couch3,couch4,couch5,couch6,couchcorner,seat1,confchair
+strings-casa.txt:portuguese-brazilian
+strings-casa.txt:server
+strings-casa.txt:swedish-finland
+strings-casa.txt:www.ciadosoftware.com.br/casa4
+strings-casa.txt:youhasbeenkicked
