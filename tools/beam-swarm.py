@@ -57,7 +57,8 @@ def call_sync(model, messages):
 SYSTEM = ("Você é um agente de análise de preservação de jogos. Trabalhe só no item "
           "pedido, use as ferramentas, grave o relatório final com write no arquivo "
           "indicado e responda com um resumo curto. Português. Sem inventar: "
-          "só afirme o que verificou com comandos.")
+          "só afirme o que verificou com comandos. Buscas sempre escopadas "
+          "na pasta do projeto, nunca em / nem no disco inteiro.")
 
 async def agent(task, model, sem):
     async with sem:
