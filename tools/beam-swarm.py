@@ -15,6 +15,7 @@ ROUTES = {"go": ("https://opencode.ai/inference/go", "custom.opencode-go", ["ope
           "freeai": ("https://www.freeai.com/api", "custom.freeai", ["www.freeai.com"]),
           "nim": ("https://integrate.api.nvidia.com", "custom.nvidia-nim", ["integrate.api.nvidia.com"])}
 ROUTE = "go"
+USE_TOOLS = True
 ROOT = os.path.expanduser("~/workspace")
 REPO = os.path.join(ROOT, "bbb-casa-3d")
 
@@ -44,7 +45,8 @@ def tool_write(path, content):
     return f"wrote {path} ({len(content)} bytes)"
 
 def call_sync(model, messages):
-    payload = {"model": model, "messages": messages, "tools": TOOLS, "max_tokens": 16384}
+    payload = {"model": model, "messages": messages, "max_tokens": 16384}
+    if USE_TOOLS: payload["tools"] = TOOLS
     base, conn, hosts = ROUTES[ROUTE]
     req = urllib.request.Request(base + "/v1/chat/completions",
         data=json.dumps(payload).encode(), method="POST")
@@ -60,6 +62,28 @@ SYSTEM = ("Você é um agente de análise de preservação de jogos. Trabalhe s�
           "indicado e responda com um resumo curto. Português. Sem inventar: "
           "só afirme o que verificou com comandos. Buscas sempre escopadas "
           "na pasta do projeto, nunca em / nem no disco inteiro.")
+
+async def agent_embed(task, model, sem):
+    async with sem:
+        t0 = time.time()
+        code = open(os.path.expanduser(task["input"])).read()[:11000]
+        msgs = [{"role": "system", "content": "Você traduz código decompilado. Responda SOMENTE com o relatório markdown final, sem preâmbulo, sem pedir ferramentas."},
+                {"role": "user", "content": task["brief"] + "\n\n```c\n" + code + "\n```"}]
+        for attempt in range(6):
+            try:
+                payload_msgs = msgs
+                res = await asyncio.to_thread(call_sync, model, payload_msgs)
+                content = res["choices"][0]["message"].get("content") or ""
+                if len(content) > 800:
+                    tool_write(task["outfile"], content)
+                    print(f"[{task['name']}] done {time.time()-t0:.0f}s tentativas={attempt+1} bytes={len(content)}", flush=True)
+                    return task["name"], content[:200]
+                print(f"[{task['name']}] resposta curta ({len(content)}B), retry", flush=True)
+            except Exception as e:
+                wait = min(60, 5 * (2 ** attempt)) if '429' in str(e) else 5
+                print(f"[{task['name']}] erro {e} backoff {wait}s", flush=True)
+                await asyncio.sleep(wait)
+        return task["name"], "SEM CONCLUSÃO"
 
 async def agent(task, model, sem):
     async with sem:
@@ -101,11 +125,14 @@ async def main():
     ap.add_argument("--parallel", type=int, default=8)
     ap.add_argument("--route", default="go", choices=["go", "freeai", "nim"])
     a = ap.parse_args()
-    global ROUTE; ROUTE = a.route
+    global ROUTE, USE_TOOLS; ROUTE = a.route
+    tasks0 = json.load(open(a.tasks))
+    USE_TOOLS = not (tasks0 and "input" in tasks0[0])
     tasks = json.load(open(a.tasks))
     sem = asyncio.Semaphore(a.parallel)
     print(f"swarm: {len(tasks)} agentes {a.model} paralelo={a.parallel}", flush=True)
-    results = await asyncio.gather(*[agent(t, a.model, sem) for t in tasks])
+    fn = agent_embed if tasks and "input" in tasks[0] else agent
+    results = await asyncio.gather(*[fn(t, a.model, sem) for t in tasks])
     for name, summary in results:
         print(f"== {name}: {summary}")
 
