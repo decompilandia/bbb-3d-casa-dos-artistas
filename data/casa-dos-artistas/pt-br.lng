@@ -1,0 +1,1150 @@
+	;	Arquivo de strings Casa3D
+;	Ultima Revisão: 01/08/2004 15:54
+
+apptitle=Casa dos Artistas 3d
+
+; Startup
+ip_failed=Seu computador precisa ter o protocolo TCP/IP instalado, consulte o manual.
+outofmemory=Seu computador não possui memória suficiente livre, consulte o manual.
+hostnotfound=Servidor não encontrado
+sessionok=Sessão criada
+
+
+; Console Msgs
+consolestartmsg=%1 - Versão: %2 (%3)
+consolewaitcmd=Aguardando comando... (digite 'help' para lista)
+consoleinvalidargnum=Número inválido de argumentos
+consoleinvalidcmd=Comando inválido (digite 'help' para lista)
+consolehelp=Lista de comandos:^n help                   - Lista de comandos^n help %1                - Ajuda sobre comando %1^n^n creategame             - Cria um jogo^n joingame               - Entra em um jogo existente^n quit                   - Abandona o jogo^n disconnect             - Desconecta do servidor atual^n name                   - Muda o nickname^n exec                   - Executa arquivo^n players                - Lista jogadores^n kick                   - Chuta jogador^n ban                    - Chuta e bane jogador
+consolecreategamehelp=Cria uma nova sala:^n creategame %1 [%2]^n  %1 - Nome da sala^n  %2 - Senha (opcional)
+consolejoingamehelp=Entra em uma sala existente:^n joingame %1 [%2]^n  %1 - IP do servidor^n  %2 - Senha (opcional)
+consolequithelp=Sai do jogo:^n quit
+consoledisconnecthelp=Desconecta da sala:^n disconnect
+consolenamehelp=Muda o nickname:^n name %1^n  %1 - Novo nickname
+consoleexechelp=Executa um arquivo de comandos:^n exec %1^n  %1 - Nome do arquivo
+consoleplayershelp=Mostra ID's dos jogadores atuais^n players^n
+consolekickhelp=Expulsa um jogador da sala^n kick %1^n  %1 - ID do jogador a ser kickado
+consolebanhelp=Expulsa e bane um jogador da sala^n ban %1^n  %1 - ID do jogador a ser kickado
+
+consolejoingamestart=Conectando...
+consolenameset=Seu nick agora é %1
+consoleexecstart=Executando arquivo %1
+consoleexecnotfound=Arquivo %1 não encontrado
+consolehostlost=O servidor foi fechado ou a conexão foi perdida!
+consoleconnected=Conectado !
+consoledisconnected=Desconectado do servidor
+consolewrongpass=Senha inválida!
+consolealreadyrunning=Este jogo já esta rodando e está fechado!
+consolegamefull=Este jogo está cheio!
+consolekicking=Expulsando jogador %1 (%2)...
+consolenoplid=Não há jogadores com esse ID!
+youhasbeenkicked=Você foi expulso da casa!
+youhasbeeneliminated=Você foi eliminado da casa!
+wrongnick=O nickname selecionado é inválido ou já está em uso, e foi modificado.
+
+; Chat msg
+gameplayerjoin=%1 entrou na casa
+gameplayerquit=%1 saiu da casa
+gameplayertimeout=%1 perdeu a conexão
+gameplayerkicked=%1 foi expulso da casa
+gameplayerrename=%1 mudou seu nome para %2
+
+modelinuse=Este modelo já foi selecionado por %1
+modelselect=%1 selecionou o modelo %2
+modelunselect=%1 deselecionou seu modelo
+reallyquit=Deseja realmente sair?
+
+
+; Lobby tooltips
+lobbymsgtip=Digite uma mensagem^ne pressione enter
+lobbychangemodeltip=Use as setas para^nescolher outro modelo
+lobbyselectmodeltip=Clique em selecionar para^njogar com esse modelo
+lobbydonetip=Selecione este botão somente quando^nestiver satisfeito com todas as^ncaracterísticas do seu personagem
+lobbydone2tip=Você já confirmou os dados^ne está pronto pra jogar !
+lobbystarttip=Espere todos jogadores ficarem prontos! 
+lobbystarttip2=Clique aqui para iniciar o jogo!
+lobbybacktip=Clique aqui para sair desta sala
+lobbyclocktip=Tempo restante para^nseleção do personagem
+lobbyadmintip=Expulsar ou banir jogadores
+
+lobbychartip=Clique para alterar o^n nome de sua personagem
+lobbyagetip=Idade do personagem
+lobbyroletip=Profissão do personagem
+
+lobbytotaltip=Pontos não usados: Total de pontos que^nainda podem ser distribuidos pelos atributos.
+lobbycharismatip=Carisma: Quanto mais carismático,^nmelhor se relaciona com os outros
+lobbycharactertip=Caráter: Mais alto caráter, melhor aceitação com o público.^nPorém um baixo caráter permite ter acesso mais^nrápido a algumas opções.
+lobbyresistencetip=Resistência: Quanto mais resistente, mais^ndificilmente o personagem se cansará.
+lobbysexappealtip=Libido: Facilidade de se relacionar^n com o sexo oposto.
+lobbyhygienetip=Higiene: Faz o personagem necessitar de mais banhos ao dia.^nUma baixa higiene porém acarreta em uma baixa aceitação do público.
+lobbymoraltip=Animo: Motivação geral
+
+nomodelsel=É obrigatório selecionar um modelo.
+timenomodelsel=Você tem que no minímo selecionar um modelo da lista^nVocê terá mais %1 segundos para fazer isso.^nCaso contrário sairá da sala.
+quitnomodelsel=Você saiu da casa por não ter selecionado um modelo a tempo.
+
+lobbyplayerready1=%1 está pronto para jogar, faltando %2 jogador%3 (%4).
+lobbyplayerready2=%1 está pronto para jogar, todos jogadores estão prontos.
+
+clientpaused=^f3Aguardando jogadores...
+gamepaused=^f3Jogo pausado...
+
+; Game 
+remainingfood=Comida restante: %1
+remainingplates=Número de pratos: %1
+numdirtyplates=%1 pratos sujos
+
+needenergy=Você não tem energia para isso
+needfood=Sua fome está alta, sua energia será debilitada
+needmotivation=Você não tem motivação para isso
+nopath=Não há caminhos livres.
+setwinner=%1 vence e fica imune.^n%2 fica ameaçado(a).
+taskwillstart=Uma prova irá começar em breve.
+wallwillstart=O jogador ameaçado será escolhido em breve.
+wallwillstart1=Em breve os jogadores irão salvar 1 ameaçado(a).
+wallwillstart2=Em breve o público decidirá quem sairá da casa.
+wallwillstart3=Em breve o público decidirá quem é o vencedor.
+wallchooseninet=O(A) escolhido(a) pela maioria na internet foi: %1
+wallsaved=O(A) salvo(a) pela maioria dos participantes foi: %1
+
+;Menus tooltips
+
+menumainsingletip=Clique para jogar^n contra o computador.
+menumainmultip=Clique para jogar^n On-line.
+menumainoptionstip=Clique para alterar^n as configurações do jogo.
+menumaincreditstip=Clique para ver os^n créditos do jogo.
+menumainexittip=Clique para^n sair do jogo.
+menusingleplaytip=Clique para jogar^n com o savegame selecionado.
+menusingledeltip=Clique para apagar^n o savegame selecionado.
+menusingleseltip=Clique para selecionar^n esse savegame.
+menusingledelmsg=Deseja mesmo excluir este SaveGame?
+menumultilantip=Clique para jogar^n em sua rede local.
+menumultiinternettip=Clique para^n jogar na internet.
+menuloginhosttip=Clique para hospedar^n um novo jogo.
+menuloginjointip=Clique para escolher^n um servidor e jogar.
+menuloginnewactip=Clique para criar^n uma conta nova.
+menulogindelactip=Clique para remover^n uma conta.
+menuloginemailtip=Clique para receber dados^n de uma conta por email.
+menuloginremetip=Clique para salvar os dados de^n sua conta. Eles serão preenchidos^n automáticamente ao entrar no jogo.
+menuloginlogintip=Digite o Login^n de sua conta.
+menulogindelacmsg=Ao clicar em OK sua conta será removida do servidor. Deseja prosseguir?
+menuloginacremmsg=Conta Removida!
+menuhostoktip=Clique para^n criar o jogo.
+menuhostcanceltip=Clique para^n cancelar.
+menuhostdectip=Clique para diminuir^n o número de jogadores.
+menuhostinctip=Clique para aumentar^n o número de jogadores.
+menuhostnametip=Digite o nome do seu novo jogo.^n (Utilize "_" para separar as palavras)
+menuhostpasstip=Digite a senha^n de seu novo jogo.
+menuhostmaxtip=Digite o número de jogadores.^nMínimo 2, Máximo 12.
+menuhostplacetip=Digite o nome do^n País/Local do jogo.
+menuhostnumpmsg=O Número de jogadores deve estar entre 0 e 12
+menuhostreqfieldsmsg=O campo Nome do Servidor deve ser preenchido para poder criar um jogo.
+menuemailoktip=Clique para^n solicitar o e-mail.
+menuopoktip=Clique para^n conectar ao servidor.
+menuemailcanceltip=Clique para cancelar^n o pedido de e-mail.
+menuipcanceltip=Clique para voltar.
+menuemaillogintip=Digite o Login da^n conta desejada.
+menuipiniptip=Digite o IP do^n servidor.
+menuipinnicktip=Digite o seu^n apelido.
+menuipinpasstip=Digite a senha^n do servidor.
+menuemailemailtip=Digite o endereço de^n e-mail da conta desejada.
+menuemailsentmsg=Email enviado.
+menujoinstoptip=Clique para interromper^n a listagem de servidores.
+menujoinreflisttip=Clique para solicitar nova^n listagem de servidores.
+menujoinresservtip=Clique para solicitar novas^n informações dos servidores listados.
+menujoinservdatatip=Clique para solicitar^n informações do servidor selecionado.
+menujoinentertip=Clique para jogar^n no servidor selecionado.
+menujoinpbartip=Andamento da^n listagem de servidores.
+menujointbltip=Clique para^n selecionar um servidor.
+menujoingetlistmsg=Recebendo Lista de Servidores...
+menujoingetinfomsg=Solicitando informações...
+menujoinstoplistmsg=Listagem interrompida pelo usuário...
+menujoinpassmsg=Digite a senha do servidor
+menuregsendtip=Clique para enviar os^n dados e registrar a nova conta.
+menuregsendinfotip=Clique para receber um e-mail^n de confirmação de criação da conta.
+menureglogintip=Digite o nome que deseja^n usar para se conectar.
+menuregnicktip=Digite o^n seu apelido.
+menuregrepasstip=Digite novamente^n a senha de sua conta.
+menuregcdkeytip=Digite o número de registro^n contido na embalagem do jogo.
+menuregemailtip=Digite um endereço^n de e-mail pessoal válido.
+menuregnewusermsg=Novo Usuário Registrado!
+menuregnewemailokmsg=Novo Usuário Registrado! Email de confirmação enviado.
+menuregnewemailflmsg=Novo Usuário Registrado! Email de confirmação não pode ser enviado.
+
+menuerrsamepassmsg=Erro ao registrar. As senhas devem ser idênticas e ter mais de 5 letras, o nome e o apelido devem ter mais de 3 letras e o e-mail e a chave do CD devem ser válidos.
+menuerrmanualcdkey=Erro ao registrar!!! A chave e a contra-chave devem ser válidas!
+menuerracnotremmsg=Sua conta não pode ser removida! Tente novamente. Se o problema persistir procure o suporte técnico.
+menuerrcreatmsg=Erro ao criar jogo. Tente novamente. Se o erro persistir entre em contato com o suporte técnico"
+menuerrcdkeynmsg=CDKEY não encontrado!
+menuerrloginalexmsg=Login ou Apelido já existe!
+menuerrhijackmsg=Houve uma alteração inválida em seu cadastro! Entre em contato com a Green Land Studios informando esta ocorrência!
+menuerrcdkeyamsg=CDKEY já registrado!
+menuerrunknmsg=Sua conta não foi criada! Se o problema persistir entre em contato com o suporte técnico.
+menuerrdescmsg=Desconectado do Servidor. Tente novamente!
+menuerrdesamsg=Esta versão está desatualizada!^n O jogo será atualizado automáticamente.^n Ao final da atualização, rode o jogo^n novamente. Obrigado!
+menuerrintmsg=Erro interno ao conectar. Favor entrar em contato com o suporte técnico.
+menuerrunkretmsg=Houveram problemas para conectar ao Servidor. Tente novamente!
+menuerrinvlogmsg=Login ou senha Inválida!
+menuerroffonlmsg=Só são permitidos servidores oficiais.
+menuerrlogusemsg=Esse Login já está em uso.
+menuerrexpmsg=A data de validade de seu Login expirou.
+menuerremnotsentmsg=ERRO! Email não enviado! Tente novamente.
+menuerrlognotfdmsg=ERRO! Login ou Email não encontrado!
+menuerrnotcon=Não foi possível conectar ao Servidor Mestre. Verifique a sua conexão.
+menuerrseralconmsg=Você já está na lista de servidores do Servidor Mestre.
+menuerrservnotfoundmsg=Servidor não encontrado. O servidor pode estar Offline. Solicite uma nova lista de servidores.
+menuerrinvfilemsg=Arquivo de configuração inválido ou danificado!
+
+menuoptvdectip=Clique para alterar^n o driver de vídeo.
+menuoptgdectip=Clique para decrementar^n o nível de brilho.
+menuoptginctip=Clique para incrementar^n o nível de brilho.
+menuoptmdectip=Clique para decrementar^n o volúme da música.
+menuoptminctip=Clique para incrementar^n o volúme da música.
+menuoptedectip=Clique para decrementar^n o volúme dos efeitos.
+menuopteinctip=Clique para incrementar^n o volúme dos efeitos.
+menuoptsavetip=Clique para salvar^n as configurações.
+menuopresttip=Clique para restaurar^n a última configuração salva.
+menuoptcanctip=Clique para cancelar^n as alterações e retornar.
+menuoptcol16tip=Clique para selecionar^n gráficos 16 bits.
+menuoptcol32tip=Clique para selecionar^n gráficos 32 bits.
+menuoptlmaptip=Clique para usar^n mapas de luz.
+menuoptcam1tip=Clique para selecionar^n o modo 1 da câmera.
+menuoptcam2tip=Clique para selecionar^n o modo 2 da câmera.
+menuoptcam3tip=Clique para selecionar^n o modo 3 da câmera.
+menuoptsoundtip=Clique para habilitar/desabilitar^n o uso de sons e músicas.
+menuoptprggbartip=Nível de Brilho.
+menuoptprgmbartip=Volúme das Músicas.
+menuoptprgebartip=Volúme dos^n Efeitos Sonoros.
+menugenbackmtip=Clique para voltar^n ao menu principal.
+menugenpasstip=Digite a Senha^n de sua conta.
+menugenbacktip=Clique para voltar^n ao menu anterior.
+menugenneededmsg=Os campos Login e Senha devem ser preenchidos para que possa prosseguir.
+menugennoservermsg=Nenhum servidor encontrado.
+
+
+
+;Interface
+
+interfaceweekdays=Domingo,Segunda,Terça,Quarta,Quinta,Sexta,Sábado
+interfaceday=Dia %1
+intarfacespeeds=3 min/dia,5 min/dia,10 min/dia
+interfacequithostmsg=Você deseja realmente sair do jogo? Caso você saia, você estará encerrando a partida dos outros jogadores.
+interfacequitgamemsg=Você deseja voltar ao Windows?
+interfacequithousemsg=Você deseja sair da casa?
+interfacedocktip=Clique para fechar a janela.
+interfaceneedstip=Clique para ver o seu estado.
+interfacerelationstip=Clique para ver seu nível de^n relacionamento com as outras personagens.
+interfaceoptionstip=Clique para ver o^n menu de configurações.
+interfacepopularitytip=Popularidade
+interfaceacceptancetip=Talento
+interfacemotivationtip=Motivação
+interfaceenergytip=Energia
+interfacehungrytip=Fome
+interfacehygienetip=Higiene
+interfacespeedtip=Velocidade da^n passagem do dia.
+interfaceadmintip=Clique para acessar o menu de administração.
+interfacedecspeedtip=Clique para diminuir a^n velocidade da passagem do dia.
+interfaceincspeedtip=Clique para aumentar a^n velocidade da passagem do dia.
+interfaceoptmenutip=Clique para alterar as^n configurações do jogo.
+interfacequithousetip=Clique para sair da casa.
+interfacequitgametip=Clique para sair do jogo.
+
+;Tasks
+
+;Duck Shooter
+
+tasksgengamestartmsg=A Prova Começará em:
+tasksgenlosemsg=Você Acertou:
+tasksduckhitduckmsg=Acerte o Pato
+tasksduckhitsmsg=Acertou %1 vez(es) e errou %2 vez(es)
+tasksduckshotsmsg=Disparou %1 vez(es)
+tasksduckmanyhitsmsg=Você Acertou: %1 vez(es).
+taskshanginitmsg=Palavra Default
+taskshangwinmsg=Parabéns! Seu Tempo:
+taskshangheadmsg=Descubra a Palavra
+taskshangtypemsg=digite uma letra:
+taskshangerrorsmsg=erros: (%1/6)
+taskshangtimeleftmsg=Tempo restante para escolher a palavra:
+tasksguesstypemsg=Digite um valor entre %1 e %2.
+tasksguessheadmsg=Adivinhe o Número
+tasksguesschacesmsg=chances: (%1/%2)
+tasksguesssmallmsg=A Resposta Correta é Menor do que %1.
+tasksguessbigmsg=A Resposta Correta é Maior do que %1.
+tasksguessanswermsg=A Resposta era: %1. Você respondeu em:
+tasksmathheadmsg=Matemática
+tasksmathquestmsg=Qual o valor de: %1?
+tasksmathrespmsg=Acertos: %1, Erros: %2
+tasksmathtypemsg=Digite o número da resposta certa:
+tasksmathresp2msg=Você Acertou: %1 vez(es) e errou: %2
+tasksmemoheadmsg=Jogo da Memória
+tasksmemowinmsg=Parabéns! Seu Tempo:
+taskspuzzheadmsg=Quebra Cabeças
+taskspuzzwinmsg=Você Demorou: 
+tasksboxheadmsg=Caixa Surpresa
+tasksboxendmsg=Fim da Prova.
+tasksgenletmsg= letra(s)
+tasksgenfigmsg= figura(s)	
+tasksgensecmsg= segundo(s)
+
+walltopst=Escolha quem será ameaçado essa semana:
+wallchosen2=Os ameaçados foram:^n
+wallchosen3=O escolhido pela maioria^ndo público foi:
+playerjoinwall=%1 está ameaçado.
+playerhouseleave=%1 foi eliminado(a) da casa.
+gamewon=%1 é o grande vencedor do Casa dos artistas 3D!
+cannotkickbot=Você não pode expulsar um participante controlado pelo computador.
+wallsavedst=Escolha quem será salvo essa semana:
+
+;mainmenu
+menubrmainbgfile=gfx\menu\main_menu\bg_main_menu.png
+menubrmainb01file=gfx\menu\main_menu\b01.png
+menubrmainb01x=263
+menubrmainb01y=64
+menubrmainb01width=242
+menubrmainb01height=75
+menubrmainb02file=gfx\menu\main_menu\b02.png
+menubrmainb02x=263
+menubrmainb02y=164
+menubrmainb02width=242
+menubrmainb02height=73
+menubrmainb03file=gfx\menu\main_menu\b03.png
+menubrmainb03x=263
+menubrmainb03y=265
+menubrmainb03width=242
+menubrmainb03height=71
+menubrmainb04file=gfx\menu\main_menu\b04.png
+menubrmainb04x=263
+menubrmainb04y=364
+menubrmainb04width=242
+menubrmainb04height=72
+menubrmainb05file=gfx\menu\main_menu\b05.png
+menubrmainb05x=263
+menubrmainb05y=461
+menubrmainb05width=242
+menubrmainb05height=76
+
+;singleplayermenu
+menubrsinglebgfile=gfx\menu\main_menu\iniciar\bg_menu_iniciar.png
+menubrsingleb01file=gfx\menu\main_menu\iniciar\b01.png
+menubrsingleb01x=541
+menubrsingleb01y=186
+menubrsingleb01width=232
+menubrsingleb01height=67
+menubrsingleb02file=gfx\menu\main_menu\iniciar\b02.png
+menubrsingleb02x=541
+menubrsingleb02y=265
+menubrsingleb02width=232
+menubrsingleb02height=66
+menubrsingleb03file=gfx\menu\main_menu\iniciar\b03.png
+menubrsingleb03x=541
+menubrsingleb03y=342
+menubrsingleb03width=232
+menubrsingleb03height=66
+menubrsingleselsavefile=gfx\menu\main_menu\iniciar\slot.png
+menubrsingleselsavex=192
+menubrsingleselsavey=80
+menubrsingleselsavewidth=281
+menubrsingleselsaveheight=30
+
+menubrsingleinsave01x=192
+menubrsingleinsave01y=80
+menubrsingleinsave01width=281
+menubrsingleinsave01height=30
+menubrsingleinsave02x=192
+menubrsingleinsave02y=134
+menubrsingleinsave02width=281
+menubrsingleinsave02height=30
+menubrsingleinsave03x=192
+menubrsingleinsave03y=184
+menubrsingleinsave03width=281
+menubrsingleinsave03height=30
+menubrsingleinsave04x=192
+menubrsingleinsave04y=237
+menubrsingleinsave04width=281
+menubrsingleinsave04height=30
+menubrsingleinsave05x=192
+menubrsingleinsave05y=289
+menubrsingleinsave05width=281
+menubrsingleinsave05height=30
+menubrsingleinsave06x=192
+menubrsingleinsave06y=340
+menubrsingleinsave06width=281
+menubrsingleinsave06height=30
+menubrsingleinsave07x=192
+menubrsingleinsave07y=392
+menubrsingleinsave07width=281
+menubrsingleinsave07height=30
+menubrsingleinsave08x=192
+menubrsingleinsave08y=444
+menubrsingleinsave08width=281
+menubrsingleinsave08height=30
+menubrsingleinsave09x=192
+menubrsingleinsave09y=497
+menubrsingleinsave09width=281
+menubrsingleinsave09height=30
+menubrsingleinsave10x=192
+menubrsingleinsave10y=549
+menubrsingleinsave10width=281
+menubrsingleinsave10height=30
+
+menubrsinglestsave01x=50
+menubrsinglestsave01y=80
+menubrsinglestsave01width=116
+menubrsinglestsave01height=30
+menubrsinglestsave02x=50
+menubrsinglestsave02y=134
+menubrsinglestsave02width=116
+menubrsinglestsave02height=30
+menubrsinglestsave03x=50
+menubrsinglestsave03y=184
+menubrsinglestsave03width=116
+menubrsinglestsave03height=30
+menubrsinglestsave04x=50
+menubrsinglestsave04y=237
+menubrsinglestsave04width=116
+menubrsinglestsave04height=30
+menubrsinglestsave05x=50
+menubrsinglestsave05y=289
+menubrsinglestsave05width=126
+menubrsinglestsave05height=30
+menubrsinglestsave06x=50
+menubrsinglestsave06y=344
+menubrsinglestsave06width=116
+menubrsinglestsave06height=30
+menubrsinglestsave07x=50
+menubrsinglestsave07y=392
+menubrsinglestsave07width=116
+menubrsinglestsave07height=30
+menubrsinglestsave08x=50
+menubrsinglestsave08y=444
+menubrsinglestsave08width=116
+menubrsinglestsave08height=30
+menubrsinglestsave09x=50
+menubrsinglestsave09y=497
+menubrsinglestsave09width=116
+menubrsinglestsave09height=30
+menubrsinglestsave10x=50
+menubrsinglestsave10y=549
+menubrsinglestsave10width=116
+menubrsinglestsave10height=30
+
+;multiplayermenu
+menubrmpbgfile=gfx\menu\main_menu\bg_main_menu.png
+menubrmpb01file=gfx\menu\multiplayer\multi\b01.png
+menubrmpb01x=271
+menubrmpb01y=172
+menubrmpb01width=228
+menubrmpb01height=69
+menubrmpb02file=gfx\menu\multiplayer\multi\b02.png
+menubrmpb02x=271
+menubrmpb02y=267
+menubrmpb02width=228
+menubrmpb02height=67
+menubrmpb03file=gfx\menu\multiplayer\multi\b03.png
+menubrmpb03x=271
+menubrmpb03y=359
+menubrmpb03width=228
+menubrmpb03height=69
+
+;lanmenu
+menubrlanbgfile=gfx\menu\main_menu\bg_main_menu.png
+menubrlanb01file=gfx\menu\multiplayer\lan\b01.png
+menubrlanb01x=271
+menubrlanb01y=172
+menubrlanb01width=228
+menubrlanb01height=69
+menubrlanb02file=gfx\menu\multiplayer\lan\b02.png
+menubrlanb02x=271
+menubrlanb02y=267
+menubrlanb02width=228
+menubrlanb02height=67
+menubrlanb03file=gfx\menu\multiplayer\multi\b03.png
+menubrlanb03x=271
+menubrlanb03y=359
+menubrlanb03width=228
+menubrlanb03height=69
+
+;loginmenu
+menubrloginbgfile=gfx\menu\multiplayer\login\bg_menu_login.png
+menubrloginb01file=gfx\menu\multiplayer\login\b01.png
+menubrloginb01x=75
+menubrloginb01y=335
+menubrloginb01width=209
+menubrloginb01height=49
+menubrloginb02file=gfx\menu\multiplayer\login\b02.png
+menubrloginb02x=297
+menubrloginb02y=335
+menubrloginb02width=206
+menubrloginb02height=49
+menubrloginb03file=gfx\menu\multiplayer\login\b03.png
+menubrloginb03x=516
+menubrloginb03y=335
+menubrloginb03width=209
+menubrloginb03height=49
+menubrloginb04file=gfx\menu\multiplayer\login\b04.png
+menubrloginb04x=75
+menubrloginb04y=400
+menubrloginb04width=209
+menubrloginb04height=50
+menubrloginb05file=gfx\menu\multiplayer\login\b05.png
+menubrloginb05x=297
+menubrloginb05y=400
+menubrloginb05width=206
+menubrloginb05height=50
+menubrloginb06file=gfx\menu\multiplayer\login\b06.png
+menubrloginb06x=516
+menubrloginb06y=400
+menubrloginb06width=209
+menubrloginb06height=50
+menubrlogint01file=gfx\menu\multiplayer\login\t01.png
+menubrlogint01x=90
+menubrlogint01y=268
+menubrlogint01width=175
+menubrlogint01height=32
+;login
+menubrlogininloginx=297
+menubrlogininloginy=166
+menubrlogininloginwidth=364
+menubrlogininloginheight=23
+;password
+menubrlogininpassx=297
+menubrlogininpassy=217
+menubrlogininpasswidth=364
+menubrlogininpassheight=23
+
+;hostmenu (popup)
+menubrhostbgfile=gfx\hostoptions\popup_host_options.png
+menubrhostbgx=240
+menubrhostbgy=180
+menubrhostbgwidth=320
+menubrhostbgheight=240
+menubrhostb01file=gfx\hostoptions\b01.png
+menubrhostb01x=71
+menubrhostb01y=201
+menubrhostb01width=81
+menubrhostb01height=26
+menubrhostb02file=gfx\hostoptions\b02.png
+menubrhostb02x=168
+menubrhostb02y=201
+menubrhostb02width=81
+menubrhostb02height=26
+menubrhostb03file=gfx\hostoptions\b03.png
+menubrhostb03x=207
+menubrhostb03y=129
+menubrhostb03width=29
+menubrhostb03height=13
+menubrhostb04file=gfx\hostoptions\b04.png
+menubrhostb04x=250
+menubrhostb04y=129
+menubrhostb04width=29
+menubrhostb04height=13
+;server name
+menubrhostinnamex=137
+menubrhostinnamey=38
+menubrhostinnamewidth=144
+menubrhostinnameheight=15
+;password
+menubrhostinpassx=137
+menubrhostinpassy=83
+menubrhostinpasswidth=144
+menubrhostinpassheight=15
+;player number
+menubrhostinmaxx=137
+menubrhostinmaxy=129
+menubrhostinmaxwidth=54
+menubrhostinmaxheight=15
+;place (não tem mias esse campo)
+;menubrhostinplacex=137
+;menubrhostinplacey=155
+;menubrhostinplacewidth=144
+;menubrhostinplaceheight=15
+
+;popip(popup)
+menubripbgfile=gfx\popup\popup_ip.png
+menubripbgx=240
+menubripbgy=180
+menubripbgwidth=320
+menubripbgheight=240
+menubripb01file=gfx\hostoptions\b01.png
+menubripb01x=71
+menubripb01y=201
+menubripb01width=81
+menubripb01height=26
+menubripb02file=gfx\hostoptions\b02.png
+menubripb02x=168
+menubripb02y=201
+menubripb02width=81
+menubripb02height=26
+;ip
+menubripinipx=88
+menubripinipy=40
+menubripinipwidth=203
+menubripinipheight=15
+menubripinnickx=88
+menubripinnicky=87
+menubripinnickwidth=203
+menubripinnickheight=15
+menubripinpassx=88
+menubripinpassy=133
+menubripinpasswidth=203
+menubripinpassheight=15
+
+;joinmenu
+menubrjoinbgfile=gfx\menu\multiplayer\join\bg_menu_join.png
+menubrjoinb01file=gfx\menu\multiplayer\join\b01.png
+menubrjoinb01x=35
+menubrjoinb01y=537
+menubrjoinb01width=139
+menubrjoinb01height=43
+menubrjoinb02file=gfx\menu\multiplayer\join\b02.png
+menubrjoinb02x=229
+menubrjoinb02y=537
+menubrjoinb02width=136
+menubrjoinb02height=43
+menubrjoinb04file=gfx\menu\multiplayer\join\b03.png
+menubrjoinb04x=423
+menubrjoinb04y=537
+menubrjoinb04width=136
+menubrjoinb04height=43
+menubrjoinb05file=gfx\menu\multiplayer\join\b04.png
+menubrjoinb05x=614
+menubrjoinb05y=537
+menubrjoinb05width=139
+menubrjoinb05height=43
+menubrjoinb06file=gfx\menu\multiplayer\join\b05.png
+menubrjoinb06x=648
+menubrjoinb06y=427
+menubrjoinb06width=140
+menubrjoinb06height=41
+menubrjoinbarfile=gfx\menu\multiplayer\join\bar.png
+menubrjoinbarx=417
+menubrjoinbary=441
+menubrjoinbarwidth=192
+menubrjoinbarheight=15
+
+menubrjoinstinfox=20
+menubrjoinstinfoy=430
+menubrjoinstinfowidth=365
+menubrjoinstinfoheight=36
+menubrjointbljoinx=20
+menubrjointbljoiny=15
+menubrjointbljoinwidth=761
+menubrjointbljoinheight=387
+
+;regmenu
+menubrregbgfile=gfx\menu\multiplayer\registro\bg_menu_registro.png
+menubrregbgx=240
+menubrregbgy=180
+menubrregbgwidth=320
+menubrregbgheight=240
+menubrregb01file=gfx\menu\multiplayer\registro\b01.png
+menubrregb01x=3
+menubrregb01y=201
+menubrregb01width=133
+menubrregb01height=26
+menubrregb02file=gfx\menu\multiplayer\registro\b02.png
+menubrregb02x=145
+menubrregb02y=201
+menubrregb02width=80
+menubrregb02height=26
+menubrregb03file=gfx\menu\multiplayer\registro\b03.png
+menubrregb03x=233
+menubrregb03y=201
+menubrregb03width=83
+menubrregb03height=26
+
+menubrreginpassx=169
+menubrreginpassy=59
+menubrreginpasswidth=112
+menubrreginpassheight=14
+menubrreginrepassx=169
+menubrreginrepassy=117
+menubrreginrepasswidth=112
+menubrreginrepassheight=14
+
+;optionsmenu
+menubroptionsbgfile=gfx\menu\main_menu\options\bg_menu_options.png
+
+menubroptionsb01afile=gfx\menu\main_menu\options\b01.png
+menubroptionsb01ax=370
+menubroptionsb01ay=48
+menubroptionsb01awidth=43
+menubroptionsb01aheight=19
+menubroptionsb02afile=gfx\menu\main_menu\options\b02.png
+menubroptionsb02ax=678
+menubroptionsb02ay=48
+menubroptionsb02awidth=43
+menubroptionsb02aheight=19
+menubroptionsb01bfile=gfx\menu\main_menu\options\b03.png
+menubroptionsb01bx=370
+menubroptionsb01by=153
+menubroptionsb01bwidth=43
+menubroptionsb01bheight=19
+menubroptionsb02bfile=gfx\menu\main_menu\options\b04.png
+menubroptionsb02bx=678
+menubroptionsb02by=153
+menubroptionsb02bwidth=43
+menubroptionsb02bheight=19
+menubroptionsb01cfile=gfx\menu\main_menu\options\b05.png
+menubroptionsb01cx=370
+menubroptionsb01cy=394
+menubroptionsb01cwidth=43
+menubroptionsb01cheight=19
+menubroptionsb02cfile=gfx\menu\main_menu\options\b06.png
+menubroptionsb02cx=678
+menubroptionsb02cy=394
+menubroptionsb02cwidth=43
+menubroptionsb02cheight=19
+menubroptionsb01dfile=gfx\menu\main_menu\options\b07.png
+menubroptionsb01dx=370
+menubroptionsb01dy=447
+menubroptionsb01dwidth=43
+menubroptionsb01dheight=19
+menubroptionsb02dfile=gfx\menu\main_menu\options\b08.png
+menubroptionsb02dx=678
+menubroptionsb02dy=447
+menubroptionsb02dwidth=43
+menubroptionsb02dheight=19
+menubroptionsb03file=gfx\menu\main_menu\options\b09.png
+menubroptionsb03x=11
+menubroptionsb03y=522
+menubroptionsb03width=232
+menubroptionsb03height=73
+menubroptionsb04file=gfx\menu\main_menu\options\b10.png
+menubroptionsb04x=284
+menubroptionsb04y=522
+menubroptionsb04width=228
+menubroptionsb04height=73
+menubroptionsb06file=gfx\menu\main_menu\options\b11.png
+menubroptionsb06x=554
+menubroptionsb06y=522
+menubroptionsb06width=232
+menubroptionsb06height=73
+
+menubroptionst01afile=gfx\menu\main_menu\options\t01.png
+menubroptionst01ax=424
+menubroptionst01ay=99
+menubroptionst01awidth=24
+menubroptionst01aheight=23
+menubroptionst01bfile=gfx\menu\main_menu\options\t02.png
+menubroptionst01bx=612
+menubroptionst01by=99
+menubroptionst01bwidth=24
+menubroptionst01bheight=23
+menubroptionst01cfile=gfx\menu\main_menu\options\t03.png
+menubroptionst01cx=424
+menubroptionst01cy=204
+menubroptionst01cwidth=24
+menubroptionst01cheight=23
+menubroptionst01dfile=gfx\menu\main_menu\options\t04.png
+menubroptionst01dx=424
+menubroptionst01dy=255
+menubroptionst01dwidth=24
+menubroptionst01dheight=23
+menubroptionst01efile=gfx\menu\main_menu\options\t05.png
+menubroptionst01ex=544
+menubroptionst01ey=255
+menubroptionst01ewidth=24
+menubroptionst01eheight=23
+menubroptionst01ffile=gfx\menu\main_menu\options\t06.png
+menubroptionst01fx=664
+menubroptionst01fy=255
+menubroptionst01fwidth=24
+menubroptionst01fheight=23
+menubroptionst01gfile=gfx\menu\main_menu\options\t07.png
+menubroptionst01gx=424
+menubroptionst01gy=344
+menubroptionst01gwidth=24
+menubroptionst01gheight=23
+
+menubroptionsstvideox=426
+menubroptionsstvideoy=50
+menubroptionsstvideowidth=236
+menubroptionsstvideoheight=16 
+
+menubroptionsbarafile=gfx\menu\main_menu\options\bar.png
+menubroptionsbarax=426
+menubroptionsbaray=155
+menubroptionsbarawidth=236
+menubroptionsbaraheight=16 
+menubroptionsbaragmax=200
+menubroptionsbaragval=100
+menubroptionsbarbfile=gfx\menu\main_menu\options\bar.png
+menubroptionsbarbx=426
+menubroptionsbarby=396
+menubroptionsbarbwidth=236
+menubroptionsbarbheight=16
+menubroptionsbarbgmax=100
+menubroptionsbarbgval=80
+menubroptionsbarcfile=gfx\menu\main_menu\options\bar.png
+menubroptionsbarcx=426
+menubroptionsbarcy=449
+menubroptionsbarcwidth=236
+menubroptionsbarcheight=16 
+menubroptionsbarcgmax=100
+menubroptionsbarcgval=100
+
+;creditsmenu
+menubrcredbgfile=gfx\menu\main_menu\credit\credits_layer.png
+menubrcredb01file=gfx\menu\main_menu\credit\b01.png
+menubrcredb01x=271
+menubrcredb01y=522
+menubrcredb01width=227
+menubrcredb01height=73
+menubrcredlayerfile=gfx\menu\main_menu\credit\bg_menu_credit.png
+
+;lobbymenu
+menubrlobbybgafile=gfx\menu\single\bg_choose.png
+menubrlobbybgbfile=gfx\lobby\bg_menu_lobby.png
+menubrlobbychatlogfile=gfx\common\scrollbar
+menubrlobbychatlogx=32
+menubrlobbychatlogy=480
+menubrlobbychatlogwidth=745
+menubrlobbychatlogheight=76
+
+;avatar window
+menubrlobbyavtwndx=97
+menubrlobbyavtwndy=92
+menubrlobbyavtwndwidth=202
+menubrlobbyavtwndheight=251
+menubrlobbyavtplayerx=97
+menubrlobbyavtplayery=51
+menubrlobbyavtplayerwidth=202
+menubrlobbyavtplayerheight=22
+
+menubrlobbyb01file=gfx\lobby\b01.png
+menubrlobbyb01x=535
+menubrlobbyb01y=142
+menubrlobbyb01width=32
+menubrlobbyb01height=14
+
+menubrlobbyb02file=gfx\lobby\b02.png
+menubrlobbyb02x=718
+menubrlobbyb02y=142
+menubrlobbyb02width=32
+menubrlobbyb02height=14
+
+menubrlobbyb03file=gfx\lobby\b03.png
+menubrlobbyb03x=535
+menubrlobbyb03y=180
+menubrlobbyb03width=32
+menubrlobbyb03height=14
+
+menubrlobbyb04file=gfx\lobby\b04.png
+menubrlobbyb04x=718
+menubrlobbyb04y=180
+menubrlobbyb04width=32
+menubrlobbyb04height=14
+
+menubrlobbyb05file=gfx\lobby\b05.png
+menubrlobbyb05x=535
+menubrlobbyb05y=217
+menubrlobbyb05width=32
+menubrlobbyb05height=14
+
+menubrlobbyb06file=gfx\lobby\b06.png
+menubrlobbyb06x=718
+menubrlobbyb06y=217
+menubrlobbyb06width=32
+menubrlobbyb06height=14
+
+menubrlobbyb07file=gfx\lobby\b07.png
+menubrlobbyb07x=535
+menubrlobbyb07y=253
+menubrlobbyb07width=32
+menubrlobbyb07height=14
+
+menubrlobbyb08file=gfx\lobby\b08.png
+menubrlobbyb08x=718
+menubrlobbyb08y=253
+menubrlobbyb08width=32
+menubrlobbyb08height=14
+
+menubrlobbyb09file=gfx\lobby\b09.png
+menubrlobbyb09x=535
+menubrlobbyb09y=290
+menubrlobbyb09width=32
+menubrlobbyb09height=14
+
+menubrlobbyb10file=gfx\lobby\b10.png
+menubrlobbyb10x=718
+menubrlobbyb10y=290
+menubrlobbyb10width=32
+menubrlobbyb10height=14
+
+menubrlobbyb11file=gfx\lobby\b11.png
+menubrlobbyb11x=535
+menubrlobbyb11y=327
+menubrlobbyb11width=32
+menubrlobbyb11height=14
+
+menubrlobbyb12file=gfx\lobby\b12.png
+menubrlobbyb12x=718
+menubrlobbyb12y=327
+menubrlobbyb12width=32
+menubrlobbyb12height=14
+
+menubrlobbyb13file=gfx\lobby\b13.png
+menubrlobbyb13x=62
+menubrlobbyb13y=438
+menubrlobbyb13width=32
+menubrlobbyb13height=14
+
+menubrlobbyb14file=gfx\lobby\b14.png
+menubrlobbyb14x=116
+menubrlobbyb14y=438
+menubrlobbyb14width=32
+menubrlobbyb14height=14
+
+menubrlobbyb15file=gfx\lobby\b15.png
+menubrlobbyb15x=128
+menubrlobbyb15y=359
+menubrlobbyb15width=136
+menubrlobbyb15height=41
+
+menubrlobbyb16file=gfx\lobby\b16.png
+menubrlobbyb16x=533
+menubrlobbyb16y=359
+menubrlobbyb16width=140
+menubrlobbyb16height=41
+
+menubrlobbyb17file=gfx\lobby\b17.png
+menubrlobbyb17x=212
+menubrlobbyb17y=422
+menubrlobbyb17width=138
+menubrlobbyb17height=43
+
+menubrlobbyb18file=gfx\lobby\b18.png
+menubrlobbyb18x=451
+menubrlobbyb18y=422
+menubrlobbyb18width=138
+menubrlobbyb18height=43
+
+menubrlobbyb19file=gfx\lobby\b19.png
+menubrlobbyb19x=614
+menubrlobbyb19y=422
+menubrlobbyb19width=141
+menubrlobbyb19height=43
+
+;Chat text area
+menubrlobbychatmsgx=181
+menubrlobbychatmsgy=573
+menubrlobbychatmsgwidth=555
+menubrlobbychatmsgheight=16
+
+;SinglePlayer message
+menubrlobbybotmsgx=0
+menubrlobbybotmsgy=520
+menubrlobbybotmsgwidth=800
+menubrlobbybotmsgheight=28
+
+menubrlobbytxtnamex=500
+menubrlobbytxtnamey=22
+menubrlobbytxtnamewidth=236
+menubrlobbytxtnameheight=16
+menubrlobbytxtagex=500
+menubrlobbytxtagey=59
+menubrlobbytxtagewidth=236
+menubrlobbytxtageheight=16
+
+;profissao
+menubrlobbytxtrolex=515
+menubrlobbytxtroley=88
+menubrlobbytxtrolewidth=248
+menubrlobbytxtroleheight=21
+
+;barra total
+menubrlobbybarafile=gfx\lobby\bar.png
+menubrlobbybarax=579
+menubrlobbybaray=106
+menubrlobbybarawidth=128
+menubrlobbybaraheight=12
+
+;barra carisma
+menubrlobbybarbfile=gfx\lobby\bar.png
+menubrlobbybarbx=579
+menubrlobbybarby=143
+menubrlobbybarbwidth=128
+menubrlobbybarbheight=12
+
+;barra caráter
+menubrlobbybarcfile=gfx\lobby\bar.png
+menubrlobbybarcx=579
+menubrlobbybarcy=182
+menubrlobbybarcwidth=128
+menubrlobbybarcheight=12
+
+;barra resistência
+menubrlobbybardfile=gfx\lobby\bar.png
+menubrlobbybardx=579
+menubrlobbybardy=218
+menubrlobbybardwidth=128
+menubrlobbybardheight=12
+
+;barra libido
+menubrlobbybarefile=gfx\lobby\bar.png
+menubrlobbybarex=579
+menubrlobbybarey=254
+menubrlobbybarewidth=128
+menubrlobbybareheight=12
+
+;barra higiene
+menubrlobbybarffile=gfx\lobby\bar.png
+menubrlobbybarfx=579
+menubrlobbybarfy=291
+menubrlobbybarfwidth=128
+menubrlobbybarfheight=12
+
+;barra ânimo
+menubrlobbybargfile=gfx\lobby\bar.png
+menubrlobbybargx=579
+menubrlobbybargy=327
+menubrlobbybargwidth=128
+menubrlobbybargheight=12
+
+;ip
+menubrlobbyipbarfile=gfx\lobby\ipbar.png
+menubrlobbyipbarx=31
+menubrlobbyipbary=17
+menubrlobbyipbarwidth=341
+menubrlobbyipbarheight=33
+menubrlobbystipx=130
+menubrlobbystipy=22
+menubrlobbystipwidth=183
+menubrlobbystipheight=16
+
+
+
+;loading
+
+menubrloadbgfile=gfx\menu\misc\loading.png
+
+;tasklobby
+
+menubrtklobbybgafile=gfx\menu\misc\taskslobby\bg_end_task_0
+menubrtklobbybgbfile=gfx\menu\misc\taskslobby\bg_end_task_02.png
+
+menubrtklobbyb0file=gfx\menu\misc\taskslobby\b0
+menubrtklobbyb0x=648
+menubrtklobbyb0y=422
+menubrtklobbyb0width=141
+menubrtklobbyb0height=42
+
+menubrtklobbychatlogfile=gfx\common\scrollbar
+menubrtklobbychatlogx=32
+menubrtklobbychatlogy=465
+menubrtklobbychatlogwidth=745
+menubrtklobbychatlogheight=76
+
+menubrtklobbychatmsgx=152
+menubrtklobbychatmsgy=560
+menubrtklobbychatmsgwidth=626
+menubrtklobbychatmsgheight=25
+
+menubrtklobbytblx=24
+menubrtklobbytbly=109
+menubrtklobbytblwidth=757
+menubrtklobbytblheight=310
+
+;adminwnd
+
+menubradmbgfile=gfx\admin\bg_adm.png
+menubradmbgx=240
+menubradmbgy=180
+menubradmbgwidth=320
+menubradmbgheight=240
+
+menubradmb01file=gfx\admin\b01.png
+menubradmb01x=113
+menubradmb01y=210
+menubradmb01width=81
+menubradmb01height=26
+menubradmb02file=gfx\admin\b02.png
+menubradmb02x=214
+menubradmb02y=70
+menubradmb02width=82
+menubradmb02height=25
+menubradmb03file=gfx\admin\b03.png
+menubradmb03x=214
+menubradmb03y=135
+menubradmb03width=82
+menubradmb03height=24
+
+menubradmtblfile=gfx\common\scrollbar
+menubradmtblx=21
+menubradmtbly=8
+menubradmtblwidth=155
+menubradmtblheight=192
+
+;quickhelp
+
+menubrhelpbgfile=gfx\popup\popup_help.png
+menubrhelpbgx=240
+menubrhelpbgy=180
+menubrhelpbgwidth=320
+menubrhelpbgheight=240
+
+;popup
+
+menubrpopupbgfile=gfx\popup\bg_popup.png
+menubrpopupbgx=240
+menubrpopupbgy=180
+menubrpopupbgwidth=320
+menubrpopupbgheight=240
+
+;Ok sozinho
+menubrpopupb01afile=gfx\hostoptions\b01.png
+menubrpopupb01ax=120
+menubrpopupb01ay=201
+menubrpopupb01awidth=81
+menubrpopupb01aheight=26
+
+;Cancel sozinho
+menubrpopupb02afile=gfx\hostoptions\b02.png
+menubrpopupb02ax=120
+menubrpopupb02ay=201
+menubrpopupb02awidth=81
+menubrpopupb02aheight=26
+
+;Ok e Cancel juntos
+menubrpopupb01bfile=gfx\hostoptions\b01.png
+menubrpopupb01bx=71
+menubrpopupb01by=201
+menubrpopupb01bwidth=81
+menubrpopupb01bheight=26
+menubrpopupb02bfile=gfx\hostoptions\b02.png
+menubrpopupb02bx=168
+menubrpopupb02by=201
+menubrpopupb02bwidth=81
+menubrpopupb02bheight=26
+
+;Slot de input
+menubrpopupinputfile=gfx\popup\slot_password_server.png
+menubrpopupinputx=17
+menubrpopupinputy=105
+menubrpopupinputwidth=285
+menubrpopupinputheight=24
+
+;texto1
+menubrpopupstax=13
+menubrpopupstay=13
+menubrpopupstawidth=294
+menubrpopupstaheight=120
+
+;texto2
+menubrpopupstbx=13
+menubrpopupstby=13
+menubrpopupstbwidth=294
+menubrpopupstbheight=182
+
+malenames=Tiago,Pedro,João,Antonio,Carlos,Marcelo,Marcos,Felipe,Luis,Fabio,Guilherme,Gabriel,Rafael,Daniel,Maurício,Mauro,Humberto,Roberto,Alberto,Sérgio,Jorge,Luciano,Leandro,Júlio,Cézar,Claudio,Charles,Richard,Tonny,Albert,Lucas,Silvio,Cleber,Oswaldo,Murillo,Gilberto,André,Régis,Robson,Rogério,Francisco,Otávio
+femalenames=Claudia,Vanessa,Tatiana,Luciana,Mariana,Patricia,Luiza,Daniela,Danielle,Denise,Juliana,Roberta,Marcela,Gisele,Lourdes,Sandra,Fabiana,Adriana,Paula,Cristina,Cristiane,Flávia,Regina,Andréia,Ana,Penélope,Thais,Ellen,Mônica,Verônica,Monique,Cristal,Lena,Danúbia,Dalice,Maxine,Abigail,Alícia,Aline,Poliana,Perla,Giovana
+
+
+;blitzsys
+
+bsysloaderrormsg="Erro ao inicializar. BlitzSys.Dll não encontrada!"
+
+;functions
+novideofile="Arquivo de Video Não Encontrado: "
+novideoboard="Não foi encontrada uma placa de vídeo compatível com o jogo^n ou o DirectX 7 ou superior não está instalado.^n Você pode instalar o mesmo a partir do CD de instalação do "Casa Dos Artistas 3D On-line".

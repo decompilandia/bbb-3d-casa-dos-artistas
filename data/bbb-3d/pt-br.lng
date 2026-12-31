@@ -1,0 +1,290 @@
+;	Arquivo de strings BBB3d
+;	Ultima Revisão: 07/11/2002 11:54
+
+apptitle=Big Brother Brasil 3d
+
+; Startup
+ip_failed=Seu computador precisa ter o protocolo TCP/IP instalado, consulte o manual.
+outofmemory=Seu computador não possui memória suficiente livre, consulte o manual.
+hostnotfound=Servidor não encontrado
+sessionok=Sessão criada
+
+
+; Console Msgs
+consolestartmsg=%1 - Versão: %2 (%3)
+consolewaitcmd=Aguardando comando... (digite 'help' para lista)
+consoleinvalidargnum=Número inválido de argumentos
+consoleinvalidcmd=Comando inválido (digite 'help' para lista)
+consolehelp=Lista de comandos:^n help                   - Lista de comandos^n help %1                - Ajuda sobre comando %1^n^n creategame             - Cria um jogo^n joingame               - Entra em um jogo existente^n quit                   - Abandona o jogo^n disconnect             - Desconecta do servidor atual^n name                   - Muda o nickname^n exec                   - Executa arquivo^n players                - Lista jogadores^n kick                   - Chuta jogador^n ban                    - Chuta e bane jogador
+consolecreategamehelp=Cria uma nova sala:^n creategame %1 [%2]^n  %1 - Nome da sala^n  %2 - Senha (opcional)
+consolejoingamehelp=Entra em uma sala existente:^n joingame %1 [%2]^n  %1 - IP do servidor^n  %2 - Senha (opcional)
+consolequithelp=Sai do jogo:^n quit
+consoledisconnecthelp=Desconecta da sala:^n disconnect
+consolenamehelp=Muda o nickname:^n name %1^n  %1 - Novo nickname
+consoleexechelp=Executa um arquivo de comandos:^n exec %1^n  %1 - Nome do arquivo
+consoleplayershelp=Mostra ID's dos jogadores atuais^n players^n
+consolekickhelp=Expulsa um jogador da sala^n kick %1^n  %1 - ID do jogador a ser kickado
+consolebanhelp=Expulsa e bane um jogador da sala^n ban %1^n  %1 - ID do jogador a ser kickado
+
+consolejoingamestart=Conectando...
+consolenameset=Seu nick agora é %1
+consoleexecstart=Executando arquivo %1
+consoleexecnotfound=Arquivo %1 não encontrado
+consolehostlost=O servidor foi fechado ou a conexão foi perdida!
+consoleconnected=Conectado !
+consoledisconnected=Desconectado do servidor
+consolewrongpass=Senha inválida!
+consolealreadyrunning=Este jogo já esta rodando e está fechado!
+consolegamefull=Este jogo está cheio!
+consolekicking=Expulsando jogador %1 (%2)...
+consolenoplid=Não há jogadores com esse ID!
+youhasbeenkicked=Você foi expulso da casa!
+youhasbeeneliminated=Você foi eliminado da casa!
+wrongnick=O nickname selecionado é inválido ou já está em uso, e foi modificado.
+
+; Chat msg
+gameplayerjoin=%1 entrou na casa
+gameplayerquit=%1 saiu da casa
+gameplayertimeout=%1 perdeu a conexão
+gameplayerkicked=%1 foi expulso da casa
+gameplayerrename=%1 mudou seu nome para %2
+
+modelinuse=Este modelo já foi selecionado por %1
+modelselect=%1 selecionou o modelo %2
+modelunselect=%1 deselecionou seu modelo
+reallyquit=Deseja realmente sair?
+
+
+; Lobby tooltips
+lobbymsgtip=Digite uma mensagem^ne pressione enter
+lobbychangemodeltip=Use as setas para^nescolher outro modelo
+lobbyselectmodeltip=Clique em selecionar para^njogar com esse modelo
+lobbydonetip=Selecione este botão somente quando^nestiver satisfeito com todas as^ncaracterísticas do seu personagem
+lobbydone2tip=Você já confirmou os dados^ne está pronto pra jogar !
+lobbystarttip=Espere todos jogadores ficarem prontos! 
+lobbystarttip2=Clique aqui para iniciar o jogo!
+lobbybacktip=Clique aqui para sair desta sala
+lobbyclocktip=Tempo restante para^nseleção do personagem
+lobbyadmintip=Expulsar ou banir jogadores
+
+lobbychartip=Clique para alterar o^n nome de sua personagem
+lobbyagetip=Idade do personagem
+lobbyroletip=Profissão do personagem
+
+lobbytotaltip=Pontos não usados: Total de pontos que^nainda podem ser distribuidos pelos atributos.
+lobbycharismatip=Carisma: Quanto mais carismático,^nmelhor se relaciona com os outros
+lobbycharactertip=Caráter: Mais alto caráter, melhor aceitação com o público.^nPorém um baixo caráter permite ter acesso mais^nrápido a algumas opções.
+lobbyresistencetip=Resistência: Quanto mais resistente, mais^ndificilmente o personagem se cansará.
+lobbysexappealtip=Libido: Facilidade de se relacionar^n com o sexo oposto.
+lobbyhygienetip=Higiene: Faz o personagem necessitar de mais banhos ao dia.^nUma baixa higiene porém acarreta em uma baixa aceitação do público.
+lobbymoraltip=Animo: Motivação geral
+
+nomodelsel=É obrigatório selecionar um modelo.
+timenomodelsel=Você tem que no minímo selecionar um modelo da lista^nVocê terá mais %1 segundos para fazer isso.^nCaso contrário sairá da sala.
+quitnomodelsel=Você saiu da casa por não ter selecionado um modelo a tempo.
+
+lobbyplayerready1=%1 está pronto para jogar, faltando %2 jogador%3 (%4).
+lobbyplayerready2=%1 está pronto para jogar, todos jogadores estão prontos.
+
+gamepaused=^f3Aguardando jogadores...
+
+; Game 
+remainingfood=Comida restante: %1
+remainingplates=Número de pratos: %1
+numdirtyplates=%1 pratos sujos
+
+needenergy=Você não tem energia para isso
+needfood=Sua fome está alta, sua energia será debilitada
+needmotivation=Você não tem motivação para isso
+nopath=Não há caminhos livres.
+setwinner=%1 é o novo líder.
+taskwillstart=Uma prova irá começar em breve.
+
+;Menus tooltips
+
+menumainsingletip=Clique para jogar^n contra o computador.
+menumainmultip=Clique para jogar^n On-line.
+menumainoptionstip=Clique para alterar^n as configurações do jogo.
+menumaincreditstip=Clique para ver os^n créditos do jogo.
+menumainexittip=Clique para^n sair do jogo.
+menusingleplaytip=Clique para jogar^n com o savegame selecionado.
+menusingledeltip=Clique para apagar^n o savegame selecionado.
+menusingleseltip=Clique para selecionar^n esse savegame.
+menusingledelmsg=Deseja mesmo excluir este SaveGame?
+menumultilantip=Clique para jogar^n em sua rede local.
+menumultiinternettip=Clique para^n jogar na internet.
+menuloginhosttip=Clique para hospedar^n um novo jogo.
+menuloginjointip=Clique para escolher^n um servidor e jogar.
+menuloginnewactip=Clique para criar^n uma conta nova.
+menulogindelactip=Clique para remover^n uma conta.
+menuloginemailtip=Clique para receber dados^n de uma conta por email.
+menuloginremetip=Clique para salvar os dados de^n sua conta. Eles serão preenchidos^n automáticamente ao entrar no jogo.
+menuloginlogintip=Digite o Login^n de sua conta.
+menulogindelacmsg=Ao clicar em OK sua conta será removida do servidor. Deseja prosseguir?
+menuloginacremmsg=Conta Removida!
+menuhostoktip=Clique para^n criar o jogo.
+menuhostcanceltip=Clique para^n cancelar.
+menuhostdectip=Clique para diminuir^n o número de jogadores.
+menuhostinctip=Clique para aumentar^n o número de jogadores.
+menuhostnametip=Digite o nome do seu novo jogo.^n (Utilize "_" para separar as palavras)
+menuhostpasstip=Digite a senha^n de seu novo jogo.
+menuhostmaxtip=Digite o número de jogadores.^nMínimo 2, Máximo 12.
+menuhostplacetip=Digite o nome do^n País/Local do jogo.
+menuhostnumpmsg=O Número de jogadores deve estar entre 0 e 12
+menuhostreqfieldsmsg=O campo Nome do Servidor deve ser preenchido para poder criar um jogo.
+menuemailoktip=Clique para^n solicitar o e-mail.
+menuemailcanceltip=Clique para cancelar^n o pedido de e-mail.
+menuemaillogintip=Digite o Login da^n conta desejada.
+menuemailemailtip=Digite o endereço de^n e-mail da conta desejada.
+menuemailsentmsg=Email enviado.
+menujoinstoptip=Clique para interromper^n a listagem de servidores.
+menujoinreflisttip=Clique para solicitar nova^n listagem de servidores.
+menujoinresservtip=Clique para solicitar novas^n informações dos servidores listados.
+menujoinservdatatip=Clique para solicitar^n informações do servidor selecionado.
+menujoinentertip=Clique para jogar^n no servidor selecionado.
+menujoinpbartip=Andamento da^n listagem de servidores.
+menujointbltip=Clique para^n selecionar um servidor.
+menujoingetlistmsg=Recebendo Lista de Servidores...
+menujoingetinfomsg=Solicitando informações...
+menujoinstoplistmsg=Listagem interrompida pelo usuário...
+menujoinpassmsg=Digite a senha do servidor
+menuregsendtip=Clique para enviar os^n dados e registrar a nova conta.
+menuregsendinfotip=Clique para receber um e-mail^n de confirmação de criação da conta.
+menureglogintip=Digite o nome que deseja^n usar para se conectar.
+menuregnicktip=Digite o^n seu apelido.
+menuregrepasstip=Digite novamente^n a senha de sua conta.
+menuregcdkeytip=Digite o número de registro^n contido na embalagem do jogo.
+menuregemailtip=Digite um endereço^n de e-mail pessoal válido.
+menuregnewusermsg=Novo Usuário Registrado!
+menuregnewemailokmsg=Novo Usuário Registrado! Email de confirmação enviado.
+menuregnewemailflmsg=Novo Usuário Registrado! Email de confirmação não pode ser enviado.
+
+menuerrsamepassmsg=Erro ao registrar. As senhas devem ser idênticas e ter mais de 5 letras, o nome e o apelido devem ter mais de 3 letras e o e-mail e a chave do CD devem ser válidos.
+menuerracnotremmsg=Sua conta não pode ser removida! Tente novamente. Se o problema persistir procure o suporte técnico.
+menuerrcreatmsg=Erro ao criar jogo. Tente novamente. Se o erro persistir entre em contato com o suporte técnico"
+menuerrcdkeynmsg=CDKEY não encontrado!
+menuerrloginalexmsg=Login ou Apelido já existe!
+menuerrhijackmsg=Houve uma alteração inválida em seu cadastro! Entre em contato com a Green Land Studios informando esta ocorrência!
+menuerrcdkeyamsg=CDKEY já registrado!
+menuerrunknmsg=Sua conta não foi criada! Se o problema persistir entre em contato com o suporte técnico.
+menuerrdescmsg=Desconectado do Servidor. Tente novamente!
+menuerrdesamsg=Esta versão está desatualizada!^n O jogo será atualizado automáticamente.^n Ao final da atualização, rode o jogo^n novamente. Obrigado!
+menuerrintmsg=Erro interno ao conectar. Favor entrar em contato com o suporte técnico.
+menuerrunkretmsg=Houveram problemas para conectar ao Servidor. Tente novamente!
+menuerrinvlogmsg=Login ou senha Inválida!
+menuerroffonlmsg=Só são permitidos servidores oficiais.
+menuerrlogusemsg=Esse Login já está em uso.
+menuerrexpmsg=A data de validade de seu Login expirou.
+menuerremnotsentmsg=ERRO! Email não enviado! Tente novamente.
+menuerrlognotfdmsg=ERRO! Login ou Email não encontrado!
+menuerrnotcon=Não foi possível conectar ao Servidor Mestre. Verifique a sua conexão.
+menuerrseralconmsg=Você já está na lista de servidores do Servidor Mestre.
+menuerrservnotfoundmsg=Servidor não encontrado. O servidor pode estar Offline. Solicite uma nova lista de servidores.
+menuerrinvfilemsg=Arquivo de configuração inválido ou danificado!
+
+menuoptvdectip=Clique para alterar^n o driver de vídeo.
+menuoptgdectip=Clique para decrementar^n o nível de brilho.
+menuoptginctip=Clique para incrementar^n o nível de brilho.
+menuoptmdectip=Clique para decrementar^n o volúme da música.
+menuoptminctip=Clique para incrementar^n o volúme da música.
+menuoptedectip=Clique para decrementar^n o volúme dos efeitos.
+menuopteinctip=Clique para incrementar^n o volúme dos efeitos.
+menuoptsavetip=Clique para salvar^n as configurações.
+menuopresttip=Clique para restaurar^n a última configuração salva.
+menuoptcanctip=Clique para cancelar^n as alterações e retornar.
+menuoptcol16tip=Clique para selecionar^n gráficos 16 bits.
+menuoptcol32tip=Clique para selecionar^n gráficos 32 bits.
+menuoptlmaptip=Clique para usar^n mapas de luz.
+menuoptcam1tip=Clique para selecionar^n o modo 1 da câmera.
+menuoptcam2tip=Clique para selecionar^n o modo 2 da câmera.
+menuoptcam3tip=Clique para selecionar^n o modo 3 da câmera.
+menuoptsoundtip=Clique para habilitar/desabilitar^n o uso de sons e músicas.
+menuoptprggbartip=Nível de Brilho.
+menuoptprgmbartip=Volúme das Músicas.
+menuoptprgebartip=Volúme dos^n Efeitos Sonoros.
+menugenbackmtip=Clique para voltar^n ao menu principal.
+menugenpasstip=Digite a Senha^n de sua conta.
+menugenbacktip=Clique para voltar^n ao menu anterior.
+menugenneededmsg=Os campos Login e Senha devem ser preenchidos para que possa prosseguir.
+menugennoservermsg=Nenhum servidor encontrado.
+
+
+
+;Interface
+
+interfaceweekdays=Domingo,Segunda,Terça,Quarta,Quinta,Sexta,Sábado
+interfaceday=Dia %1
+intarfacespeeds=3 min/dia,5 min/dia,10 min/dia
+interfacequitgamemsg=Você deseja voltar ao Windows?
+interfacequithousemsg=Você deseja sair da casa?
+interfacedocktip=Clique para fechar a janela.
+interfaceneedstip=Clique para ver o seu estado.
+interfacerelationstip=Clique para ver seu nível de^n relacionamento com as outras personagens.
+interfaceoptionstip=Clique para ver o^n menu de configurações.
+interfacepopularitytip=Popularidade
+interfaceacceptancetip=Aceitação
+interfacemotivationtip=Motivação
+interfaceenergytip=Energia
+interfacehungrytip=Fome
+interfacehygienetip=Higiene
+interfacespeedtip=Velocidade da^n passagem do dia.
+interfaceadmintip=Clique para acessar o menu de administração.
+interfacedecspeedtip=Clique para diminuir a^n velocidade da passagem do dia.
+interfaceincspeedtip=Clique para aumentar a^n velocidade da passagem do dia.
+interfaceoptmenutip=Clique para alterar as^n configurações do jogo.
+interfacequithousetip=Clique para sair da casa.
+interfacequitgametip=Clique para sair do jogo.
+
+;Tasks
+
+;Duck Shooter
+
+tasksgengamestartmsg=A Prova Começará em:
+tasksgenlosemsg=Você Acertou:
+tasksduckhitduckmsg=Acerte o Pato
+tasksduckhitsmsg=Acertou %1 vez(es) e errou %2 vez(es)
+tasksduckshotsmsg=Disparou %1 vez(es)
+tasksduckmanyhitsmsg=Você Acertou: %1 vez(es).
+taskshanginitmsg=Palavra Default
+taskshangwinmsg=Parabéns! Seu Tempo:
+taskshangheadmsg=Descubra a Palavra
+taskshangtypemsg=digite uma letra:
+taskshangerrorsmsg=erros: (%1/6)
+taskshangtimeleftmsg=Tempo restante para escolher a palavra:
+tasksguesstypemsg=Digite um valor entre %1 e %2.
+tasksguessheadmsg=Adivinhe o Número
+tasksguesschacesmsg=chances: (%1/%2)
+tasksguesssmallmsg=A Resposta Correta é Menor do que %1.
+tasksguessbigmsg=A Resposta Correta é Maior do que %1.
+tasksguessanswermsg=A Resposta era: %1. Você respondeu em:
+tasksmathheadmsg=Matemática
+tasksmathquestmsg=Qual o valor de: %1?
+tasksmathrespmsg=Acertos: %1, Erros: %2
+tasksmathtypemsg=Digite o número da resposta certa:
+tasksmathresp2msg=Você Acertou: %1 vez(es) e errou: %2
+tasksmemoheadmsg=Jogo da Memória
+tasksmemowinmsg=Parabéns! Seu Tempo:
+taskspuzzheadmsg=Quebra Cabeças
+taskspuzzwinmsg=Você Demorou: 
+tasksboxheadmsg=Caixa Surpresa
+tasksboxendmsg=Fim da Prova.
+tasksgenletmsg= letra(s)
+tasksgenfigmsg= figura(s)	
+tasksgensecmsg= segundo(s)
+
+walltopst=Escolha quem irá para o paredão essa semana
+wallchosen1st=O escolhido pela maioria
+wallchosen2st=do público foi:
+waitforleadervote=Aguarde o lider votar.
+waitforpeoplevote=Aguarde as pessoas votarem.
+playerhouseleave=%1 foi eliminado no paredão.
+gamewon=Parabéns! Você é o grande vencedor do Big Brother Brasil 3D!
+
+
+;blitzsys
+
+bsysloaderrormsg="Erro ao inicializar. BlitzSys.Dll não encontrada!"
+
+;functions
+novideofile="Arquivo de Video Não Encontrado: "
+novideoboard="Não foi encontrada uma placa de vídeo compatível com o jogo^n ou o DirectX 7 ou superior não está instalado.^n Você pode instalar o mesmo a partir do CD de instalação do "Big Brother Brasil 3D On-line".
