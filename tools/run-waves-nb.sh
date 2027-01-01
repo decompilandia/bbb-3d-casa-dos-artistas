@@ -1,6 +1,6 @@
 #!/bin/bash
 cd ~/workspace/bbb-casa-3d
-W=88
+W=96
 while true; do
 python3 - <<EOF
 import json,os,re,glob,sys
