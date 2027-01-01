@@ -67,7 +67,7 @@ async def run_task(task, repo, sems):
 async def main():
     tasks = json.load(open(sys.argv[1]))
     repo = os.path.expanduser(sys.argv[2])
-    sems = {p: asyncio.Semaphore(8) for p in MODELS}
+    sems = {p: asyncio.Semaphore(16) for p in MODELS}
     t0 = time.time()
     results = await asyncio.gather(*(run_task(t, repo, sems) for t in tasks))
     print(f"RESULT wall={time.time()-t0:.0f}s ok={sum(results)}/{len(tasks)} stats={json.dumps(stats)} dead={dead}")
