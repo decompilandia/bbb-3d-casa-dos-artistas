@@ -17,9 +17,9 @@ for game in ['bbb-3d','casa-dos-artistas']:
         if sz<500: continue
         scored.append((sz,f))
     scored.sort(reverse=True); rest+=len(scored)
-    for sz,f in scored[:24]:
+    for sz,f in scored[:36]:
         out.append({"name":f"{game[:3]}-{f[:-2]}","outfile":f"docs/wave$W/{game[:3]}-{f[:-2]}.md","input":f"~/workspace/{game}/decomp/{f}",
-          "provider":"nemotron" if sz>=6000 else "beam",
+          "provider":"nemotron" if sz>=6000 else ("qwen" if sz>=2000 else "beam"),
           "brief":"Traduza esta função decompilada (Ghidra) de jogo Blitz3D (BBB3D/Casa dos Artistas) para relatório legível em português: nome provável, parâmetros, passo a passo, globais/estruturas (offsets), chamadas importantes e pseudocódigo limpo no fim. Marque inferências."})
 print('wave $W itens',len(out),'restam>=500B',rest,'traduzidas',len(done))
 if not out: sys.exit(3)
@@ -28,6 +28,6 @@ json.dump(out,open('tools/tasks-wave$W.json','w'),ensure_ascii=False)
 EOF
 [ $? -eq 3 ] && { echo "faixa >=500B zerada"; break; }
 python3 tools/nemotron-beam-swarm.py tools/tasks-wave$W.json ~/workspace/bbb-casa-3d > /tmp/wave$W.log 2>&1
-git add -A && git commit -q -m "onda $W nemotron+beam" && echo "wave $W commitada $(ls docs/wave$W/*.md 2>/dev/null | wc -l)"
+git add -A && git commit -q -m "onda $W ultra+qwen+beam" && echo "wave $W commitada $(ls docs/wave$W/*.md 2>/dev/null | wc -l)"
 W=$((W+1))
 done

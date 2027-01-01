@@ -9,13 +9,14 @@ import asyncio, json, os, sys, time
 
 sys.path.insert(0, os.path.expanduser("~/workspace/custom-connectors/custom.nvidia-nim/bin"))
 sys.path.insert(0, os.path.expanduser("~/workspace/custom-connectors/custom.freeai/bin"))
-import nim, freeai  # noqa: E402
+sys.path.insert(0, os.path.expanduser("~/workspace/custom-connectors/custom.yuianai/bin"))
+import nim, freeai, yuianai  # noqa: E402
 
 MODELS = {"nemotron": "nvidia/nemotron-3-ultra-550b-a55b",
-          "beam": "cheaperinference/beam-contributor"}
-dead = {"nemotron": False, "beam": False}
+          "beam": "cheaperinference/beam-contributor", "qwen": "qwen4-35b-a3b"}
+dead = {p: False for p in MODELS}
 stats = {p: {"ok": 0, "fail": 0, "err": 0, "short": 0} for p in MODELS}
-consec_err = {"nemotron": 0, "beam": 0}
+consec_err = {p: 0 for p in MODELS}
 
 def call(provider, prompt):
     payload = {"model": MODELS[provider],
@@ -25,6 +26,8 @@ def call(provider, prompt):
                "max_tokens": 12000, "temperature": 0.2}
     if provider == "nemotron":
         out = nim.call("/chat/completions", payload, timeout=600)
+    elif provider == "qwen":
+        out, _ = yuianai.call("/v1/chat/completions", payload, timeout=600)
     else:
         out = freeai.call("/chat/completions", payload)
     return out["choices"][0]["message"].get("content") or ""
