@@ -19,7 +19,7 @@ for game in ['bbb-3d','casa-dos-artistas']:
     scored.sort(reverse=True); rest+=len(scored)
     for sz,f in scored[:36]:
         out.append({"name":f"{game[:3]}-{f[:-2]}","outfile":f"docs/wave$W/{game[:3]}-{f[:-2]}.md","input":f"~/workspace/{game}/decomp/{f}",
-          "provider":"nemotron" if sz>=6000 else ("qwen" if sz>=2000 else "beam"),
+          "provider":"nemotron" if sz>=6000 else "qwen",
           "brief":"Traduza esta função decompilada (Ghidra) de jogo Blitz3D (BBB3D/Casa dos Artistas) para relatório legível em português: nome provável, parâmetros, passo a passo, globais/estruturas (offsets), chamadas importantes e pseudocódigo limpo no fim. Marque inferências."})
 print('wave $W itens',len(out),'restam>=500B',rest,'traduzidas',len(done))
 if not out: sys.exit(3)
