@@ -45,7 +45,7 @@ async def run_task(task, repo, sems):
         for attempt in range(4):
             try:
                 content = await asyncio.to_thread(call, provider, prompt)
-                if len(content) > 2500:
+                if len(content) > 600:
                     dest = os.path.join(repo, task["outfile"])
                     os.makedirs(os.path.dirname(dest), exist_ok=True)
                     open(dest, "w").write(content)
