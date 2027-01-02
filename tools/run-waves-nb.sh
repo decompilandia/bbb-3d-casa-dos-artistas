@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd -- "$(dirname -- "$0")/.."
-W=233
+W=235
 # Retomar a mesma lista em caso de interrupção, sem trocar os itens da onda.
 if [ ! -f "tools/tasks-wave$W.json" ]; then
 python3 - <<EOF
