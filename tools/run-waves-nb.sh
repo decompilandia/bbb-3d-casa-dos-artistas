@@ -1,7 +1,9 @@
 #!/bin/bash
-cd ~/workspace/bbb-casa-3d
-W=230
-while true; do
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+W=231
+# Retomar a mesma lista em caso de interrupção, sem trocar os itens da onda.
+if [ ! -f "tools/tasks-wave$W.json" ]; then
 python3 - <<EOF
 import json,os,re,glob,sys
 # done por jogo (prefixo bbb/cas): enderecos iguais nos dois jogos nao se
@@ -28,8 +30,7 @@ if not out: sys.exit(3)
 os.makedirs('docs/wave$W',exist_ok=True)
 json.dump(out,open('tools/tasks-wave$W.json','w'),ensure_ascii=False)
 EOF
-[ $? -eq 3 ] && { echo "faixa zerada (sem filtro de tamanho)"; break; }
-python3 tools/nemotron-beam-swarm.py tools/tasks-wave$W.json ~/workspace/bbb-casa-3d > /tmp/wave$W.log 2>&1
-git add -A && git commit -q -m "onda $W" && echo "wave $W commitada $(ls docs/wave$W/*.md 2>/dev/null | wc -l)"
-W=$((W+1))
-done
+fi
+# Executa somente W. Revisar os relatórios antes de adicionar caminhos explícitos
+# e commitar manualmente; atualizar W apenas depois de completar a onda.
+python3 tools/nemotron-beam-swarm.py "tools/tasks-wave$W.json" "$PWD"
