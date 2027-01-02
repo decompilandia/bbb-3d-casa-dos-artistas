@@ -34,6 +34,10 @@ def call(provider, prompt):
 
 async def run_task(task, repo, sems):
     provider = task["provider"]
+    dest = os.path.join(repo, task["outfile"])
+    if os.path.exists(dest) and os.path.getsize(dest) > 600:
+        print(f"[{task['name']}] ja existe, pulando", flush=True)
+        return True
     async with sems[provider]:
         if dead[provider]:
             stats[provider]["fail"] += 1
