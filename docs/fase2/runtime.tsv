@@ -1,0 +1,1164 @@
+jogo	simbolo	assinatura	string_VA	destino_VA	registro_C	traducao_registro	corpo_C	traducao	referenciado	sombreado_pelo_modulo
+bbb	__bbAbs	_bbAbs	0x100de94c	0x10004d83	1000501e.c:47	docs/wave16/bbb-1000501e.md	1	docs/wave226/bbb-10004d83.md	1	0
+bbb	__bbArrayBoundsEx	_bbArrayBoundsEx	0x100deabc	0x100044a2	1000501e.c:21	docs/wave16/bbb-1000501e.md	1	docs/wave186/bbb-100044a2.md	0	0
+bbb	__bbCStrType	_bbCStrType	0x100deb7c	0x100fa800	1000501e.c:8	docs/wave16/bbb-1000501e.md	0		0	0
+bbb	__bbDebugEnter	_bbDebugEnter	0x100de5c0	0x100037d0	100037f3.c:21	docs/wave50/bbb-100037f3.md	0		0	0
+bbb	__bbDebugLeave	_bbDebugLeave	0x100de5b0	0x100037e8	100037f3.c:22	docs/wave50/bbb-100037f3.md	0		0	0
+bbb	__bbDebugStmt	_bbDebugStmt	0x100de5d0	0x10003799	100037f3.c:20	docs/wave50/bbb-100037f3.md	1	docs/wave176/bbb-10003799.md	0	0
+bbb	__bbDimArray	_bbDimArray	0x100deae0	0x10004448	1000501e.c:19	docs/wave16/bbb-1000501e.md	1	docs/wave118/bbb-10004448.md	1	0
+bbb	__bbFAbs	_bbFAbs	0x100de934	0x10004db0	1000501e.c:50	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbFMod	_bbFMod	0x100de924	0x10004df9	1000501e.c:52	docs/wave16/bbb-1000501e.md	0		0	0
+bbb	__bbFPow	_bbFPow	0x100de91c	0x10004e14	1000501e.c:53	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbFSgn	_bbFSgn	0x100de92c	0x10004dc2	1000501e.c:51	docs/wave16/bbb-1000501e.md	1	docs/wave167/bbb-10004dc2.md	1	0
+bbb	__bbFltType	_bbFltType	0x100deb94	0x100fa808	1000501e.c:6	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbIntType	_bbIntType	0x100deba0	0x100fa80c	1000501e.c:5	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbMod	_bbMod	0x100de93c	0x10004da4	1000501e.c:49	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbNullObjEx	_bbNullObjEx	0x100de988	0x10004aaa	1000501e.c:42	docs/wave16/bbb-1000501e.md	1	docs/wave188/bbb-10004aaa.md	0	0
+bbb	__bbObjCompare	_bbObjCompare	0x100dea38	0x100046da	1000501e.c:30	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbObjDelete	_bbObjDelete	0x100dea78	0x100045aa	1000501e.c:26	docs/wave16/bbb-1000501e.md	1	docs/wave58/bbb-100045aa.md	1	0
+bbb	__bbObjDeleteEach	_bbObjDeleteEach	0x100dea64	0x10004669	1000501e.c:27	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbObjEachFirst	_bbObjEachFirst	0x100de9d8	0x10004797	1000501e.c:37	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbObjEachNext	_bbObjEachNext	0x100de9c8	0x100047b8	1000501e.c:38	docs/wave16/bbb-1000501e.md	1	docs/wave218/bbb-100047b8.md	1	0
+bbb	__bbObjFirst	_bbObjFirst	0x100dea14	0x10004734	1000501e.c:33	docs/wave16/bbb-1000501e.md	1	docs/wave230/bbb-10004734.md	1	0
+bbb	__bbObjFromHandle	_bbObjFromHandle	0x100de998	0x10004a72	1000501e.c:41	docs/wave16/bbb-1000501e.md	1	docs/wave187/bbb-10004a72.md	1	0
+bbb	__bbObjInsAfter	_bbObjInsAfter	0x100de9e8	0x10004772	1000501e.c:36	docs/wave16/bbb-1000501e.md	1	docs/wave214/bbb-10004772.md	0	0
+bbb	__bbObjInsBefore	_bbObjInsBefore	0x100de9f8	0x10004752	1000501e.c:35	docs/wave16/bbb-1000501e.md	1	docs/wave218/bbb-10004752.md	1	0
+bbb	__bbObjLast	_bbObjLast	0x100dea08	0x10004743	1000501e.c:34	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbObjNew	_bbObjNew	0x100dea88	0x100044d0	1000501e.c:25	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbObjNext	_bbObjNext	0x100dea2c	0x10004700	1000501e.c:31	docs/wave16/bbb-1000501e.md	1	docs/wave193/bbb-10004700.md	1	0
+bbb	__bbObjPrev	_bbObjPrev	0x100dea20	0x1000471a	1000501e.c:32	docs/wave16/bbb-1000501e.md	1	docs/wave191/bbb-1000471a.md	1	0
+bbb	__bbObjRelease	_bbObjRelease	0x100dea54	0x10004690	1000501e.c:28	docs/wave16/bbb-1000501e.md	1	docs/wave173/bbb-10004690.md	1	0
+bbb	__bbObjStore	_bbObjStore	0x100dea48	0x100046bc	1000501e.c:29	docs/wave16/bbb-1000501e.md	1	docs/wave208/bbb-100046bc.md	1	0
+bbb	__bbObjToHandle	_bbObjToHandle	0x100de9ac	0x10004a04	1000501e.c:40	docs/wave16/bbb-1000501e.md	1	docs/wave136/bbb-10004a04.md	1	0
+bbb	__bbObjToStr	_bbObjToStr	0x100de9bc	0x100047d7	1000501e.c:39	docs/wave16/bbb-1000501e.md	1	docs/wave13/bbb-100047d7.md	0	0
+bbb	__bbReadFloat	_bbReadFloat	0x100de960	0x10004b7d	1000501e.c:45	docs/wave16/bbb-1000501e.md	0		0	0
+bbb	__bbReadInt	_bbReadInt	0x100de970	0x10004ae2	1000501e.c:44	docs/wave16/bbb-1000501e.md	1	docs/wave94/bbb-10004ae2.md	0	0
+bbb	__bbReadStr	_bbReadStr	0x100de954	0x10004c10	1000501e.c:46	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbRestore	_bbRestore	0x100de97c	0x10004ad8	1000501e.c:43	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbSgn	_bbSgn	0x100de944	0x10004d8e	1000501e.c:48	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbStrCompare	_bbStrCompare	0x100deb44	0x1000414b	1000501e.c:12	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbStrConcat	_bbStrConcat	0x100deb34	0x1000411c	1000501e.c:13	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbStrConst	_bbStrConst	0x100deaec	0x100042b5	1000501e.c:18	docs/wave16/bbb-1000501e.md	1	docs/wave164/bbb-100042b5.md	1	0
+bbb	__bbStrFromFloat	_bbStrFromFloat	0x100deaf8	0x10004245	1000501e.c:17	docs/wave16/bbb-1000501e.md	1	docs/wave113/bbb-10004245.md	1	0
+bbb	__bbStrFromInt	_bbStrFromInt	0x100deb18	0x100041b0	1000501e.c:15	docs/wave16/bbb-1000501e.md	1	docs/wave113/bbb-100041b0.md	1	0
+bbb	__bbStrLoad	_bbStrLoad	0x100deb70	0x10004091	1000501e.c:9	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbStrRelease	_bbStrRelease	0x100deb60	0x100040ee	1000501e.c:10	docs/wave16/bbb-1000501e.md	1	docs/wave222/bbb-100040ee.md	1	0
+bbb	__bbStrStore	_bbStrStore	0x100deb54	0x10004107	1000501e.c:11	docs/wave16/bbb-1000501e.md	1	docs/wave222/bbb-10004107.md	1	0
+bbb	__bbStrToFloat	_bbStrToFloat	0x100deb08	0x1000421c	1000501e.c:16	docs/wave16/bbb-1000501e.md	1	docs/wave205/bbb-1000421c.md	1	0
+bbb	__bbStrToInt	_bbStrToInt	0x100deb28	0x1000418a	1000501e.c:14	docs/wave16/bbb-1000501e.md	1	docs/wave210/bbb-1000418a.md	1	0
+bbb	__bbStrType	_bbStrType	0x100deb88	0x100fa804	1000501e.c:7	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbUndimArray	_bbUndimArray	0x100dead0	0x100043d1	1000501e.c:20	docs/wave16/bbb-1000501e.md	0		1	0
+bbb	__bbVecAlloc	_bbVecAlloc	0x100deab0	0x100042ea	1000501e.c:22	docs/wave16/bbb-1000501e.md	1	docs/wave213/bbb-100042ea.md	1	0
+bbb	__bbVecBoundsEx	_bbVecBoundsEx	0x100dea94	0x100043a3	1000501e.c:24	docs/wave16/bbb-1000501e.md	1	docs/wave182/bbb-100043a3.md	0	0
+bbb	__bbVecFree	_bbVecFree	0x100deaa4	0x10004315	1000501e.c:23	docs/wave16/bbb-1000501e.md	1	docs/wave107/bbb-10004315.md	1	0
+bbb	_faccepttcpstream	%AcceptTCPStream%tcp_server	0x100e20dc	0x1001a5ea	1001a713.c:21	docs/wave50/bbb-1001a713.md	1	docs/wave155/bbb-1001a5ea.md	1	0
+bbb	_facos	#ACos#float	0x100e2680	0x1001df0a	1001e08d.c:9	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_factivetextures	%ActiveTextures	0x100e08b8	0x1000ba4d	1000bedf.c:18	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_faddanimseq	%AddAnimSeq%entity%length	0x100df18c	0x1000a2c5	1000bedf.c:204	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_faddmesh	AddMesh%source_mesh%dest_mesh	0x100e03c0	0x10007d1d	1000bedf.c:59	docs/wave24/bbb-1000bedf.md	1	docs/wave147/bbb-10007d1d.md	0	0
+bbb	_faddtriangle	%AddTriangle%surface%v0%v1%v2	0x100e0220	0x10008081	1000bedf.c:73	docs/wave24/bbb-1000bedf.md	1	docs/wave153/bbb-10008081.md	1	0
+bbb	_faddvertex	%AddVertex%surface#x#y#z#u=0#v=0#w=1	0x100e0240	0x10007fce	1000bedf.c:72	docs/wave24/bbb-1000bedf.md	1	docs/wave107/bbb-10007fce.md	1	0
+bbb	_faligntovector	AlignToVector%entity#vector_x#vector_y#vector_z%axis#rate=1	0x100df23c	0x1000b608	1000bedf.c:200	docs/wave24/bbb-1000bedf.md	1	docs/wave16/bbb-1000b608.md	1	0
+bbb	_fambientlight	AmbientLight#red#green#blue	0x100e097c	0x10006826	1000bedf.c:11	docs/wave24/bbb-1000bedf.md	1	docs/wave160/bbb-10006826.md	1	0
+bbb	_fanimate	Animate%entity%mode=1#speed=1%sequence=0#transition=0	0x100df1e0	0x1000a170	1000bedf.c:202	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fanimatemd2	AnimateMD2%md2%mode=1#speed=1%first_frame=0%last_frame=9999#transition=0	0x100dfb44	0x10009535	1000bedf.c:134	docs/wave24/bbb-1000bedf.md	1	docs/wave190/bbb-10009535.md	0	0
+bbb	_fanimating	%Animating%entity	0x100df104	0x1000a3a3	1000bedf.c:209	docs/wave24/bbb-1000bedf.md	1	docs/wave213/bbb-1000a3a3.md	1	0
+bbb	_fanimlength	%AnimLength%entity	0x100df118	0x1000a384	1000bedf.c:208	docs/wave24/bbb-1000bedf.md	1	docs/wave208/bbb-1000a384.md	0	0
+bbb	_fanimseq	%AnimSeq%entity	0x100df140	0x1000a343	1000bedf.c:206	docs/wave24/bbb-1000bedf.md	1	docs/wave208/bbb-1000a343.md	1	0
+bbb	_fanimtime	#AnimTime%entity	0x100df12c	0x1000a362	1000bedf.c:207	docs/wave24/bbb-1000bedf.md	1	docs/wave178/bbb-1000a362.md	1	0
+bbb	_fantialias	AntiAlias%enable	0x100e09ac	0x100067f2	1000bedf.c:9	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fapptitle	"AppTitle$title$close_prompt="""""	0x100de6c4	0x1000336f	100037f3.c:7	docs/wave50/bbb-100037f3.md	0		1	0
+bbb	_fasc	%Asc$string	0x100e24d0	0x1001db77	1001dcab.c:17	docs/wave59/bbb-1001dcab.md	1	docs/wave154/bbb-1001db77.md	1	0
+bbb	_fasin	#ASin#float	0x100e268c	0x1001def3	1001e08d.c:8	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_fatan	#ATan#float	0x100e2674	0x1001df21	1001e08d.c:10	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_fatan2	#ATan2#floata#floatb	0x100e265c	0x1001df38	1001e08d.c:11	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_fautomidhandle	AutoMidHandle%enable	0x100e1350	0x10014830	10015749.c:93	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_favailvidmem	%AvailVidMem	0x100e1b94	0x10012801	10015749.c:13	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fbackbuffer	%BackBuffer	0x100e1a14	0x100135e1	10015749.c:29	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fbanksize	%BankSize%bank	0x100e1e74	0x100177fc	10017bae.c:7	docs/wave58/bbb-10017bae.md	1	docs/wave226/bbb-100177fc.md	1	0
+bbb	_fbin	$Bin%value	0x100e24ac	0x1001db22	1001dcab.c:20	docs/wave59/bbb-1001dcab.md	1	docs/wave114/bbb-1001db22.md	0	0
+bbb	_fbrushalpha	BrushAlpha%brush#alpha	0x100e0620	0x10006ea7	1000bedf.c:39	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fbrushblend	BrushBlend%brush%blend	0x100e05bc	0x10006f03	1000bedf.c:42	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fbrushcolor	BrushColor%brush#red#green#blue	0x100e0638	0x10006e6e	1000bedf.c:38	docs/wave24/bbb-1000bedf.md	1	docs/wave159/bbb-10006e6e.md	0	0
+bbb	_fbrushfx	BrushFX%brush%fx	0x100e05a8	0x10006f1b	1000bedf.c:43	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fbrushshininess	BrushShininess%brush#shininess	0x100e0600	0x10006ec1	1000bedf.c:40	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fbrushtexture	BrushTexture%brush%texture%frame=0%index=0	0x100e05d4	0x10006edb	1000bedf.c:41	docs/wave24/bbb-1000bedf.md	1	docs/wave206/bbb-10006edb.md	1	0
+bbb	_fbspambientlight	BSPAmbientLight%bsp#red#green#blue	0x100dfaa0	0x100096e6	1000bedf.c:140	docs/wave24/bbb-1000bedf.md	1	docs/wave155/bbb-100096e6.md	0	0
+bbb	_fbsplighting	BSPLighting%bsp%use_lightmaps	0x100dfac4	0x1000976c	1000bedf.c:139	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fcalldll	%CallDLL$dll_name$func_name%in_bank=0%out_bank=0	0x100e1cd4	0x10017af7	10017bae.c:20	docs/wave58/bbb-10017bae.md	0		1	0
+bbb	_fcameraclscolor	CameraClsColor%camera#red#green#blue	0x100dff5c	0x10008523	1000bedf.c:96	docs/wave24/bbb-1000bedf.md	1	docs/wave156/bbb-10008523.md	1	0
+bbb	_fcameraclsmode	CameraClsMode%camera%cls_color%cls_zbuffer	0x100dff30	0x1000855c	1000bedf.c:97	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcamerafogcolor	CameraFogColor%camera#red#green#blue	0x100dfec4	0x100085de	1000bedf.c:100	docs/wave24/bbb-1000bedf.md	1	docs/wave155/bbb-100085de.md	1	0
+bbb	_fcamerafogmode	CameraFogMode%camera%mode	0x100dfe88	0x10008617	1000bedf.c:102	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcamerafogrange	CameraFogRange%camera#near#far	0x100dfea4	0x100085bc	1000bedf.c:101	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcamerapick	%CameraPick%camera#viewport_x#viewport_y	0x100dfd98	0x1000898d	1000bedf.c:111	docs/wave24/bbb-1000bedf.md	1	docs/wave35/bbb-1000898d.md	1	0
+bbb	_fcameraproject	CameraProject%camera#x#y#z	0x100dfe6c	0x1000862f	1000bedf.c:103	docs/wave24/bbb-1000bedf.md	1	docs/wave15/bbb-1000862f.md	1	0
+bbb	_fcameraprojmode	CameraProjMode%camera%mode	0x100dff14	0x10008582	1000bedf.c:98	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcamerarange	CameraRange%camera#near#far	0x100dff84	0x10008501	1000bedf.c:95	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcameraviewport	CameraViewport%camera%x%y%width%height	0x100dfeec	0x1000859a	1000bedf.c:99	docs/wave24/bbb-1000bedf.md	1	docs/wave199/bbb-1000859a.md	1	0
+bbb	_fcamerazoom	CameraZoom%camera#zoom	0x100dffa0	0x1000849a	1000bedf.c:94	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcaptureworld	CaptureWorld	0x100e0908	0x100068a8	1000bedf.c:15	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fceil	#Ceil#float	0x100e2634	0x1001df7b	1001e08d.c:14	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_fchangedir	ChangeDir$dir	0x100e1f3c	0x10018942	10018bd3.c:15	docs/wave60/bbb-10018bd3.md	0		1	0
+bbb	_fchannelpan	ChannelPan%channel#pan	0x100e0bf4	0x1001181f	1001188b.c:19	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fchannelpitch	ChannelPitch%channel%pitch	0x100e0c2c	0x100117f7	1001188b.c:17	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fchannelplaying	%ChannelPlaying%channel	0x100e0bdc	0x10011835	1001188b.c:20	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fchannelvolume	ChannelVolume%channel#volume	0x100e0c0c	0x10011809	1001188b.c:18	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fchr	$Chr%ascii	0x100e24dc	0x1001da7c	1001dcab.c:16	docs/wave59/bbb-1001dcab.md	1	docs/wave153/bbb-1001da7c.md	1	0
+bbb	_fclearcollisions	ClearCollisions	0x100e096c	0x1000685e	1000bedf.c:12	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fclearsurface	ClearSurface%surface%clear_vertices=1%clear_triangles=1	0x100e0284	0x10007f9a	1000bedf.c:70	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcleartexturefilters	ClearTextureFilters	0x100e06f0	0x10006c67	1000bedf.c:33	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fclearworld	ClearWorld%entities=1%brushes=1%textures=1	0x100e08c8	0x1000b9bc	1000bedf.c:17	docs/wave24/bbb-1000bedf.md	1	docs/wave111/bbb-1000b9bc.md	0	0
+bbb	_fclosedir	CloseDir%dir	0x100e1f68	0x10018808	10018bd3.c:12	docs/wave60/bbb-10018bd3.md	0		0	0
+bbb	_fclosefile	CloseFile%file_stream	0x100e1fc0	0x100186d3	10018bd3.c:8	docs/wave60/bbb-10018bd3.md	1	docs/wave213/bbb-100186d3.md	1	0
+bbb	_fclosemovie	CloseMovie%movie	0x100e15a8	0x10013c2d	10015749.c:75	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fclosetcpserver	CloseTCPServer%tcp_server	0x100e20f8	0x1001a56d	1001a713.c:20	docs/wave50/bbb-1001a713.md	1	docs/wave206/bbb-1001a56d.md	1	0
+bbb	_fclosetcpstream	CloseTCPStream%tcp_stream	0x100e212c	0x1001a450	1001a713.c:18	docs/wave50/bbb-1001a713.md	1	docs/wave213/bbb-1001a450.md	1	0
+bbb	_fcloseudpstream	CloseUDPStream%udp_stream	0x100e223c	0x10019f90	1001a713.c:9	docs/wave50/bbb-1001a713.md	1	docs/wave213/bbb-10019f90.md	1	0
+bbb	_fcls	Cls	0x100e1794	0x10013925	10015749.c:57	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fclscolor	ClsColor%red%green%blue	0x100e17a8	0x10013897	10015749.c:55	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fcollisionentity	%CollisionEntity%entity%collision_index	0x100df3e8	0x1000b0c7	1000bedf.c:190	docs/wave24/bbb-1000bedf.md	1	docs/wave203/bbb-1000b0c7.md	0	0
+bbb	_fcollisionnx	#CollisionNX%entity%collision_index	0x100df480	0x1000b02f	1000bedf.c:186	docs/wave24/bbb-1000bedf.md	1	docs/wave199/bbb-1000b02f.md	1	0
+bbb	_fcollisionny	#CollisionNY%entity%collision_index	0x100df45c	0x1000b055	1000bedf.c:187	docs/wave24/bbb-1000bedf.md	1	docs/wave200/bbb-1000b055.md	1	0
+bbb	_fcollisionnz	#CollisionNZ%entity%collision_index	0x100df438	0x1000b07b	1000bedf.c:188	docs/wave24/bbb-1000bedf.md	1	docs/wave199/bbb-1000b07b.md	1	0
+bbb	_fcollisions	Collisions%source_type%destination_type%method%response	0x100e0934	0x1000686e	1000bedf.c:13	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcollisionsurface	%CollisionSurface%entity%collision_index	0x100df3bc	0x1000b0ec	1000bedf.c:191	docs/wave24/bbb-1000bedf.md	1	docs/wave199/bbb-1000b0ec.md	0	0
+bbb	_fcollisiontime	#CollisionTime%entity%collision_index	0x100df410	0x1000b0a1	1000bedf.c:189	docs/wave24/bbb-1000bedf.md	1	docs/wave198/bbb-1000b0a1.md	0	0
+bbb	_fcollisiontriangle	%CollisionTriangle%entity%collision_index	0x100df390	0x1000b112	1000bedf.c:192	docs/wave24/bbb-1000bedf.md	1	docs/wave201/bbb-1000b112.md	0	0
+bbb	_fcollisionx	#CollisionX%entity%collision_index	0x100df4ec	0x1000af56	1000bedf.c:183	docs/wave24/bbb-1000bedf.md	1	docs/wave200/bbb-1000af56.md	0	0
+bbb	_fcollisiony	#CollisionY%entity%collision_index	0x100df4c8	0x1000afe3	1000bedf.c:184	docs/wave24/bbb-1000bedf.md	1	docs/wave201/bbb-1000afe3.md	0	0
+bbb	_fcollisionz	#CollisionZ%entity%collision_index	0x100df4a4	0x1000b009	1000bedf.c:185	docs/wave24/bbb-1000bedf.md	1	docs/wave200/bbb-1000b009.md	0	0
+bbb	_fcolor	Color%red%green%blue	0x100e17f4	0x10013817	10015749.c:50	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fcolorblue	%ColorBlue	0x100e17c0	0x10013886	10015749.c:54	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fcolorgreen	%ColorGreen	0x100e17cc	0x10013874	10015749.c:53	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fcolorred	%ColorRed	0x100e17d8	0x10013860	10015749.c:52	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fcommandline	$CommandLine	0x100de66c	0x10003524	100037f3.c:12	docs/wave50/bbb-100037f3.md	1	docs/wave118/bbb-10003524.md	1	0
+bbb	_fcopybank	CopyBank%src_bank%src_offset%dest_bank%dest_offset%count	0x100e1e20	0x100178e0	10017bae.c:9	docs/wave58/bbb-10017bae.md	1	docs/wave179/bbb-100178e0.md	1	0
+bbb	_fcopyentity	%CopyEntity%entity%parent=0	0x100df848	0x10009d80	1000bedf.c:155	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcopyfile	CopyFile$file$to	0x100e1ee8	0x10018aab	10018bd3.c:20	docs/wave60/bbb-10018bd3.md	1	docs/wave93/bbb-10018aab.md	0	0
+bbb	_fcopyimage	%CopyImage%image	0x100e1580	0x10013d57	10015749.c:77	docs/wave25/bbb-10015749.md	1	docs/wave34/bbb-10013d57.md	1	0
+bbb	_fcopymesh	%CopyMesh%mesh%parent=0	0x100e0498	0x10007553	1000bedf.c:52	docs/wave24/bbb-1000bedf.md	1	docs/wave131/bbb-10007553.md	0	0
+bbb	_fcopypixel	CopyPixel%src_x%src_y%src_buffer%dest_x%dest_y%dest_buffer=0	0x100e1878	0x100136f0	10015749.c:46	docs/wave25/bbb-10015749.md	1	docs/wave191/bbb-100136f0.md	0	0
+bbb	_fcopypixelfast	CopyPixelFast%src_x%src_y%src_buffer%dest_x%dest_y%dest_buffer=0	0x100e1834	0x10013720	10015749.c:47	docs/wave25/bbb-10015749.md	1	docs/wave190/bbb-10013720.md	0	0
+bbb	_fcopyrect	CopyRect%source_x%source_y%width%height%dest_x%dest_y%src_buffer=0%dest_buffer=0	0x100e16bc	0x10013a0b	10015749.c:63	docs/wave25/bbb-10015749.md	1	docs/wave154/bbb-10013a0b.md	1	0
+bbb	_fcopystream	CopyStream%src_stream%dest_stream%buffer_size=16384	0x100e22dc	0x1001ca84	1001cb2d.c:19	docs/wave90/bbb-1001cb2d.md	1	docs/wave100/bbb-1001ca84.md	0	0
+bbb	_fcos	#Cos#degrees	0x100e26a8	0x1001dec5	1001e08d.c:6	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_fcountchildren	%CountChildren%entity	0x100df0c8	0x10009f7a	1000bedf.c:211	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcountcollisions	%CountCollisions%entity	0x100df510	0x1000af30	1000bedf.c:182	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcountgfxdrivers	%CountGfxDrivers	0x100e1c40	0x100123f1	10015749.c:5	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fcountgfxmodes	%CountGfxModes	0x100e1c04	0x100124f7	10015749.c:8	docs/wave25/bbb-10015749.md	1	docs/wave139/bbb-100124f7.md	0	0
+bbb	_fcountgfxmodes3d	%CountGfxModes3D	0x100e1b5c	0x10012718	10015749.c:16	docs/wave25/bbb-10015749.md	1	docs/wave136/bbb-10012718.md	0	0
+bbb	_fcounthostips	%CountHostIPs$host_name	0x100e2284	0x10019dfd	1001a713.c:6	docs/wave50/bbb-1001a713.md	1	docs/wave103/bbb-10019dfd.md	1	0
+bbb	_fcountsurfaces	%CountSurfaces%mesh	0x100e0310	0x10007e5c	1000bedf.c:66	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcounttriangles	%CountTriangles%surface	0x100e0148	0x10008185	1000bedf.c:79	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcountvertices	%CountVertices%surface	0x100e0160	0x1000817c	1000bedf.c:78	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatebank	%CreateBank%size=0	0x100e1e94	0x1001774c	10017bae.c:5	docs/wave58/bbb-10017bae.md	1	docs/wave136/bbb-1001774c.md	1	0
+bbb	_fcreatebrush	%CreateBrush#red=255#green=255#blue=255	0x100e069c	0x10006c9b	1000bedf.c:35	docs/wave24/bbb-1000bedf.md	1	docs/wave90/bbb-10006c9b.md	1	0
+bbb	_fcreatecamera	%CreateCamera%parent=0	0x100dffb8	0x10008419	1000bedf.c:93	docs/wave24/bbb-1000bedf.md	1	docs/wave103/bbb-10008419.md	1	0
+bbb	_fcreatecone	%CreateCone%segments=8%solid=1%parent=0	0x100e04b0	0x100074bb	1000bedf.c:51	docs/wave24/bbb-1000bedf.md	1	docs/wave99/bbb-100074bb.md	0	0
+bbb	_fcreatecube	%CreateCube%parent=0	0x100e0528	0x10007346	1000bedf.c:48	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatecylinder	%CreateCylinder%segments=8%solid=1%parent=0	0x100e04d8	0x10007423	1000bedf.c:50	docs/wave24/bbb-1000bedf.md	1	docs/wave99/bbb-10007423.md	0	0
+bbb	_fcreatedir	CreateDir$dir	0x100e1f2c	0x10018967	10018bd3.c:16	docs/wave60/bbb-10018bd3.md	0		0	0
+bbb	_fcreateimage	%CreateImage%width%height%frames=1	0x100e155c	0x10013f4e	10015749.c:78	docs/wave25/bbb-10015749.md	1	docs/wave45/bbb-10013f4e.md	1	0
+bbb	_fcreatelight	%CreateLight%type=1%parent=0	0x100dfcf4	0x10008fd5	1000bedf.c:122	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatelistener	%CreateListener%parent#rolloff_factor=1#doppler_scale=1#distance_scale=1	0x100df87c	0x10009c85	1000bedf.c:153	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatemesh	%CreateMesh%parent=0	0x100e0540	0x10006f33	1000bedf.c:47	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatemirror	%CreateMirror%parent=0	0x100dfa88	0x100093cd	1000bedf.c:141	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatenetplayer	%CreateNetPlayer$name	0x100e0ae4	0x10010693	10010108.c:9	docs/wave98/bbb-10010108.md	1	docs/wave17/bbb-10010693.md	0	0
+bbb	_fcreatepivot	%CreatePivot%parent=0	0x100dfc74	0x10009145	1000bedf.c:126	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreateplane	%CreatePlane%segments=1%parent=0	0x100dfa64	0x1000941b	1000bedf.c:142	docs/wave24/bbb-1000bedf.md	1	docs/wave90/bbb-1000941b.md	1	0
+bbb	_fcreatesphere	%CreateSphere%segments=8%parent=0	0x100e0504	0x10007394	1000bedf.c:49	docs/wave24/bbb-1000bedf.md	1	docs/wave100/bbb-10007394.md	1	0
+bbb	_fcreatesprite	%CreateSprite%parent=0	0x100dfc5c	0x10009193	1000bedf.c:127	docs/wave24/bbb-1000bedf.md	1	docs/wave134/bbb-10009193.md	1	0
+bbb	_fcreatesurface	%CreateSurface%mesh%brush=0	0x100e02d4	0x10007f24	1000bedf.c:68	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fcreatetcpserver	%CreateTCPServer%port	0x100e2114	0x1001a4c3	1001a713.c:19	docs/wave50/bbb-1001a713.md	1	docs/wave52/bbb-1001a4c3.md	1	0
+bbb	_fcreateterrain	%CreateTerrain%grid_size%parent=0	0x100dfa40	0x10009789	1000bedf.c:143	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fcreatetexture	%CreateTexture%width%height%flags=0%frames=1	0x100e0868	0x10006a5b	1000bedf.c:21	docs/wave24/bbb-1000bedf.md	1	docs/wave59/bbb-10006a5b.md	1	0
+bbb	_fcreatetimer	%CreateTimer%hertz	0x100de614	0x10003714	100037f3.c:16	docs/wave50/bbb-100037f3.md	0		0	0
+bbb	_fcreateudpstream	%CreateUDPStream%port=0	0x100e2258	0x10019ee5	1001a713.c:8	docs/wave50/bbb-1001a713.md	1	docs/wave53/bbb-10019ee5.md	1	0
+bbb	_fcurrentdate	$CurrentDate	0x100e249c	0x1001dbd9	1001dcab.c:21	docs/wave59/bbb-1001dcab.md	1	docs/wave147/bbb-1001dbd9.md	1	0
+bbb	_fcurrentdir	$CurrentDir	0x100e1f4c	0x100188d5	10018bd3.c:14	docs/wave60/bbb-10018bd3.md	1	docs/wave117/bbb-100188d5.md	1	0
+bbb	_fcurrenttime	$CurrentTime	0x100e248c	0x1001dc42	1001dcab.c:22	docs/wave59/bbb-1001dcab.md	1	docs/wave147/bbb-1001dc42.md	1	0
+bbb	_fdebuglog	DebugLog$text	0x100de5e0	0x10003768	100037f3.c:19	docs/wave50/bbb-100037f3.md	1	docs/wave185/bbb-10003768.md	1	0
+bbb	_fdelay	Delay%millisecs	0x100de688	0x100034f0	100037f3.c:10	docs/wave50/bbb-100037f3.md	1	docs/wave229/bbb-100034f0.md	1	0
+bbb	_fdeletedir	DeleteDir$dir	0x100e1f1c	0x1001898c	10018bd3.c:17	docs/wave60/bbb-10018bd3.md	0		0	0
+bbb	_fdeletefile	DeleteFile$file	0x100e1ed8	0x10018b67	10018bd3.c:21	docs/wave60/bbb-10018bd3.md	0		1	0
+bbb	_fdeletenetplayer	DeleteNetPlayer%player	0x100e0acc	0x1001080d	10010108.c:10	docs/wave98/bbb-10010108.md	0		0	0
+bbb	_fdeltapitch	#DeltaPitch%src_entity%dest_entity	0x100df684	0x1000ac9b	1000bedf.c:171	docs/wave24/bbb-1000bedf.md	1	docs/wave137/bbb-1000ac9b.md	0	0
+bbb	_fdeltayaw	#DeltaYaw%src_entity%dest_entity	0x100df660	0x1000ac0c	1000bedf.c:172	docs/wave24/bbb-1000bedf.md	1	docs/wave137/bbb-1000ac0c.md	0	0
+bbb	_fdirectinputenabled	%DirectInputEnabled	0x100e0d4c	0x1001211b	10012124.c:45	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fdither	Dither%enable	0x100e09c0	0x100067d8	1000bedf.c:8	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fdottedip	$DottedIP%IP	0x100e229c	0x1001a088	1001a713.c:5	docs/wave50/bbb-1001a713.md	1	docs/wave28/bbb-1001a088.md	1	0
+bbb	_fdrawblock	DrawBlock%image%x%y%frame=0	0x100e1480	0x10014541	10015749.c:85	docs/wave25/bbb-10015749.md	1	docs/wave154/bbb-10014541.md	1	0
+bbb	_fdrawblockrect	DrawBlockRect%image%x%y%rect_x%rect_y%rect_width%rect_height%frame=0	0x100e13b0	0x10014720	10015749.c:89	docs/wave25/bbb-10015749.md	1	docs/wave163/bbb-10014720.md	0	0
+bbb	_fdrawimage	DrawImage%image%x%y%frame=0	0x100e149c	0x100144fc	10015749.c:84	docs/wave25/bbb-10015749.md	1	docs/wave157/bbb-100144fc.md	1	0
+bbb	_fdrawimagerect	DrawImageRect%image%x%y%rect_x%rect_y%rect_width%rect_height%frame=0	0x100e13f8	0x100146e3	10015749.c:88	docs/wave25/bbb-10015749.md	1	docs/wave164/bbb-100146e3.md	0	0
+bbb	_fdrawmovie	%DrawMovie%movie%x=0%y=0%w=-1%h=-1	0x100e15f8	0x10013bbe	10015749.c:71	docs/wave25/bbb-10015749.md	1	docs/wave132/bbb-10013bbe.md	1	0
+bbb	_femitsound	%EmitSound%sound%entity	0x100df864	0x10009d2b	1000bedf.c:154	docs/wave24/bbb-1000bedf.md	1	docs/wave159/bbb-10009d2b.md	1	0
+bbb	_fenabledirectinput	EnableDirectInput%enable	0x100e0d60	0x10012106	10012124.c:44	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fend	End	0x100de6ec	0x10003327	100037f3.c:5	docs/wave50/bbb-100037f3.md	1	docs/wave213/bbb-10003327.md	1	0
+bbb	_fendgraphics	EndGraphics	0x100e1ac0	0x100133d9	10015749.c:22	docs/wave25/bbb-10015749.md	1	docs/wave98/bbb-100133d9.md	1	0
+bbb	_fentityalpha	EntityAlpha%entity#alpha	0x100df03c	0x1000a42f	1000bedf.c:216	docs/wave24/bbb-1000bedf.md	1	docs/wave220/bbb-1000a42f.md	1	0
+bbb	_fentityautofade	EntityAutoFade%entity#near#far	0x100def98	0x1000a4c1	1000bedf.c:221	docs/wave24/bbb-1000bedf.md	1	docs/wave194/bbb-1000a4c1.md	0	0
+bbb	_fentityblend	EntityBlend%entity%blend	0x100defcc	0x1000a48f	1000bedf.c:219	docs/wave24/bbb-1000bedf.md	1	docs/wave220/bbb-1000a48f.md	1	0
+bbb	_fentitybox	EntityBox%entity#x#y#z#width#height#depth	0x100df578	0x1000ae86	1000bedf.c:179	docs/wave24/bbb-1000bedf.md	1	docs/wave119/bbb-1000ae86.md	1	0
+bbb	_fentitycollided	%EntityCollided%entity%type	0x100df528	0x1000aef2	1000bedf.c:181	docs/wave24/bbb-1000bedf.md	1	docs/wave149/bbb-1000aef2.md	1	0
+bbb	_fentitycolor	EntityColor%entity#red#green#blue	0x100df058	0x1000a3f4	1000bedf.c:215	docs/wave24/bbb-1000bedf.md	1	docs/wave154/bbb-1000a3f4.md	1	0
+bbb	_fentitydistance	#EntityDistance%source_entity%destination_entity	0x100df544	0x1000b139	1000bedf.c:180	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fentityfx	EntityFX%entity%fx	0x100defb8	0x1000a4a8	1000bedf.c:220	docs/wave24/bbb-1000bedf.md	1	docs/wave220/bbb-1000a4a8.md	1	0
+bbb	_fentityinview	%EntityInView%entity%camera	0x100dfe2c	0x10008cbc	1000bedf.c:107	docs/wave24/bbb-1000bedf.md	1	docs/wave33/bbb-10008cbc.md	1	0
+bbb	_fentityname	$EntityName%entity	0x100def14	0x1000b949	1000bedf.c:227	docs/wave24/bbb-1000bedf.md	1	docs/wave111/bbb-1000b949.md	1	0
+bbb	_fentityorder	EntityOrder%entity%order	0x100def7c	0x1000a4ea	1000bedf.c:222	docs/wave24/bbb-1000bedf.md	1	docs/wave220/bbb-1000a4ea.md	1	0
+bbb	_fentityparent	EntityParent%entity%parent%global=1	0x100df0e0	0x10009ebc	1000bedf.c:210	docs/wave24/bbb-1000bedf.md	1	docs/wave54/bbb-10009ebc.md	1	0
+bbb	_fentitypick	%EntityPick%entity#range	0x100dfde8	0x10008bd3	1000bedf.c:109	docs/wave24/bbb-1000bedf.md	1	docs/wave111/bbb-10008bd3.md	0	0
+bbb	_fentitypickmode	EntityPickMode%entity%pick_geometry%obscurer=1	0x100df5ec	0x1000ae04	1000bedf.c:175	docs/wave24/bbb-1000bedf.md	1	docs/wave177/bbb-1000ae04.md	1	0
+bbb	_fentitypitch	#EntityPitch%entity%global=0	0x100df7d4	0x1000a570	1000bedf.c:159	docs/wave24/bbb-1000bedf.md	1	docs/wave158/bbb-1000a570.md	1	0
+bbb	_fentityradius	EntityRadius%entity#radius	0x100df5a4	0x1000ae6c	1000bedf.c:178	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fentityroll	#EntityRoll%entity%global=0	0x100df79c	0x1000a6ad	1000bedf.c:161	docs/wave24/bbb-1000bedf.md	1	docs/wave151/bbb-1000a6ad.md	1	0
+bbb	_fentityshininess	EntityShininess%entity#shininess	0x100df018	0x1000a44a	1000bedf.c:217	docs/wave24/bbb-1000bedf.md	1	docs/wave220/bbb-1000a44a.md	1	0
+bbb	_fentitytexture	EntityTexture%entity%texture%frame=0%index=0	0x100defe8	0x1000a465	1000bedf.c:218	docs/wave24/bbb-1000bedf.md	1	docs/wave201/bbb-1000a465.md	1	0
+bbb	_fentitytype	EntityType%entity%collision_type%recursive=0	0x100df61c	0x1000ad3d	1000bedf.c:174	docs/wave24/bbb-1000bedf.md	1	docs/wave170/bbb-1000ad3d.md	1	0
+bbb	_fentityvisible	%EntityVisible%src_entity%dest_entity	0x100dfe04	0x10008c38	1000bedf.c:108	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fentityx	#EntityX%entity%global=0	0x100df82c	0x1000a502	1000bedf.c:156	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fentityy	#EntityY%entity%global=0	0x100df810	0x1000a526	1000bedf.c:157	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fentityyaw	#EntityYaw%entity%global=0	0x100df7b8	0x1000a64a	1000bedf.c:160	docs/wave24/bbb-1000bedf.md	1	docs/wave156/bbb-1000a64a.md	1	0
+bbb	_fentityz	#EntityZ%entity%global=0	0x100df7f4	0x1000a54b	1000bedf.c:158	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_feof	%Eof%stream	0x100e2428	0x1001c732	1001cb2d.c:5	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_fexecfile	ExecFile$command	0x100de698	0x10003459	100037f3.c:9	docs/wave50/bbb-100037f3.md	0		1	0
+bbb	_fexp	#Exp#float	0x100e2628	0x1001df8c	1001e08d.c:15	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_fextractanimseq	%ExtractAnimSeq%entity%first_frame%last_frame%anim_seq=0	0x100df150	0x1000a281	1000bedf.c:205	docs/wave24/bbb-1000bedf.md	1	docs/wave158/bbb-1000a281.md	1	0
+bbb	_ffilepos	%FilePos%file_stream	0x100e1fa8	0x10018746	10018bd3.c:9	docs/wave60/bbb-10018bd3.md	1	docs/wave214/bbb-10018746.md	1	0
+bbb	_ffilesize	%FileSize$file	0x100e1f0c	0x10018a36	10018bd3.c:18	docs/wave60/bbb-10018bd3.md	1	docs/wave136/bbb-10018a36.md	1	0
+bbb	_ffiletype	%FileType$file	0x100e1efc	0x100189b1	10018bd3.c:19	docs/wave60/bbb-10018bd3.md	1	docs/wave111/bbb-100189b1.md	1	0
+bbb	_ffindchild	%FindChild%entity$name	0x100df098	0x10009ffa	1000bedf.c:213	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ffindsurface	%FindSurface%mesh%brush	0x100e02bc	0x10007ef9	1000bedf.c:69	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_ffitmesh	FitMesh%mesh#x#y#z#width#height#depth%uniform=0	0x100e0408	0x10007a8b	1000bedf.c:56	docs/wave24/bbb-1000bedf.md	1	docs/wave43/bbb-10007a8b.md	1	0
+bbb	_fflip	Flip%vwait=1	0x100e19e8	0x1001378d	10015749.c:32	docs/wave25/bbb-10015749.md	1	docs/wave184/bbb-1001378d.md	1	0
+bbb	_fflipmesh	FlipMesh%mesh	0x100e03f8	0x10007cdf	1000bedf.c:57	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ffloor	#Floor#float	0x100e2640	0x1001df6a	1001e08d.c:13	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_fflushjoy	FlushJoy	0x100e0d7c	0x100120de	10012124.c:43	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fflushkeys	FlushKeys	0x100e0f8c	0x10011b56	10012124.c:9	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fflushmouse	FlushMouse	0x100e0eec	0x10011c46	10012124.c:21	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_ffontheight	%FontHeight	0x100e1658	0x10013aed	10015749.c:67	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_ffontwidth	%FontWidth	0x100e1664	0x10013ae2	10015749.c:66	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_ffreebank	FreeBank%bank	0x100e1e84	0x100177cd	10017bae.c:6	docs/wave58/bbb-10017bae.md	1	docs/wave188/bbb-100177cd.md	1	0
+bbb	_ffreebrush	FreeBrush%brush	0x100e0658	0x10006ded	1000bedf.c:37	docs/wave24/bbb-1000bedf.md	1	docs/wave194/bbb-10006ded.md	1	0
+bbb	_ffreeentity	FreeEntity%entity	0x100def40	0x10009dcb	1000bedf.c:225	docs/wave24/bbb-1000bedf.md	1	docs/wave213/bbb-10009dcb.md	1	0
+bbb	_ffreefont	FreeFont%font	0x100e1670	0x10013aae	10015749.c:65	docs/wave25/bbb-10015749.md	1	docs/wave202/bbb-10013aae.md	1	0
+bbb	_ffreeimage	FreeImage%image	0x100e1514	0x100142f9	10015749.c:80	docs/wave25/bbb-10015749.md	1	docs/wave113/bbb-100142f9.md	1	0
+bbb	_ffreesound	FreeSound%sound	0x100e0d28	0x10011647	1001188b.c:6	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_ffreetexture	FreeTexture%texture	0x100e0800	0x10006af8	1000bedf.c:24	docs/wave24/bbb-1000bedf.md	1	docs/wave193/bbb-10006af8.md	1	0
+bbb	_ffreetimer	FreeTimer%timer	0x100de5f0	0x10003758	100037f3.c:18	docs/wave50/bbb-100037f3.md	0		0	0
+bbb	_ffrontbuffer	%FrontBuffer	0x100e1a20	0x100135d6	10015749.c:28	docs/wave25/bbb-10015749.md	1	docs/wave234/bbb-100135d6.md	1	0
+bbb	_fgammablue	#GammaBlue%blue	0x100e1a30	0x100135ac	10015749.c:27	docs/wave25/bbb-10015749.md	1	docs/wave210/bbb-100135ac.md	0	0
+bbb	_fgammagreen	#GammaGreen%green	0x100e1a40	0x10013582	10015749.c:26	docs/wave25/bbb-10015749.md	1	docs/wave210/bbb-10013582.md	0	0
+bbb	_fgammared	#GammaRed%red	0x100e1a54	0x10013558	10015749.c:25	docs/wave25/bbb-10015749.md	1	docs/wave210/bbb-10013558.md	0	0
+bbb	_fgetchild	%GetChild%entity%index	0x100df0b0	0x10009f91	1000bedf.c:212	docs/wave24/bbb-1000bedf.md	1	docs/wave114/bbb-10009f91.md	1	0
+bbb	_fgetcolor	GetColor%x%y	0x100e17e4	0x1001383b	10015749.c:51	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fgetentitytype	%GetEntityType%entity	0x100df5c0	0x1000ae59	1000bedf.c:177	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fgetenv	$GetEnv$env_var	0x100de640	0x10003609	100037f3.c:14	docs/wave50/bbb-100037f3.md	1	docs/wave101/bbb-10003609.md	0	0
+bbb	_fgetjoy	%GetJoy%port=0	0x100e0e8c	0x10011ce5	10012124.c:26	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fgetkey	%GetKey	0x100e0fa4	0x10011ae9	10012124.c:7	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fgetmatelement	#GetMatElement%entity%row%column	0x100df778	0x1000a889	1000bedf.c:162	docs/wave24/bbb-1000bedf.md	1	docs/wave164/bbb-1000a889.md	1	0
+bbb	_fgetmouse	%GetMouse	0x100e0f58	0x10011b84	10012124.c:12	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fgetparent	%GetParent%entity	0x100df5d8	0x1000ae46	1000bedf.c:176	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fgetsurface	%GetSurface%mesh%surface_index	0x100e02f0	0x10007e82	1000bedf.c:67	docs/wave24/bbb-1000bedf.md	1	docs/wave104/bbb-10007e82.md	1	0
+bbb	_fgfxdriver3d	%GfxDriver3D%driver	0x100e1b70	0x100126b4	10015749.c:15	docs/wave25/bbb-10015749.md	1	docs/wave141/bbb-100126b4.md	0	0
+bbb	_fgfxdrivername	$GfxDriverName%driver	0x100e1c28	0x100123fc	10015749.c:6	docs/wave25/bbb-10015749.md	1	docs/wave111/bbb-100123fc.md	1	0
+bbb	_fgfxmode3d	%GfxMode3D%mode	0x100e1b28	0x100127be	10015749.c:18	docs/wave25/bbb-10015749.md	1	docs/wave222/bbb-100127be.md	0	0
+bbb	_fgfxmode3dexists	%GfxMode3DExists%width%height%depth	0x100e1b38	0x100127a7	10015749.c:17	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fgfxmodedepth	%GfxModeDepth%mode	0x100e1ba4	0x1001260c	10015749.c:12	docs/wave25/bbb-10015749.md	1	docs/wave221/bbb-1001260c.md	0	0
+bbb	_fgfxmodeexists	%GfxModeExists%width%height%depth	0x100e1be0	0x10012626	10015749.c:9	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fgfxmodeheight	%GfxModeHeight%mode	0x100e1bb8	0x100125f2	10015749.c:11	docs/wave25/bbb-10015749.md	1	docs/wave220/bbb-100125f2.md	0	0
+bbb	_fgfxmodewidth	%GfxModeWidth%mode	0x100e1bcc	0x10012580	10015749.c:10	docs/wave25/bbb-10015749.md	1	docs/wave220/bbb-10012580.md	0	0
+bbb	_fgrabimage	GrabImage%image%x%y%frame=0	0x100e14d4	0x1001444a	10015749.c:82	docs/wave25/bbb-10015749.md	1	docs/wave132/bbb-1001444a.md	1	0
+bbb	_fgraphics	Graphics%width%height%depth=0%mode=0	0x100e1af4	0x100131e5	10015749.c:20	docs/wave25/bbb-10015749.md	1	docs/wave115/bbb-100131e5.md	1	0
+bbb	_fgraphics3d	Graphics3D%width%height%depth=0%mode=0	0x100e1acc	0x1001335b	10015749.c:21	docs/wave25/bbb-10015749.md	1	docs/wave100/bbb-1001335b.md	1	0
+bbb	_fgraphicsbuffer	%GraphicsBuffer	0x100e1994	0x100128db	10015749.c:37	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fgraphicsdepth	%GraphicsDepth	0x100e19b8	0x100137dc	10015749.c:35	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fgraphicsheight	%GraphicsHeight	0x100e19c8	0x100137d1	10015749.c:34	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fgraphicswidth	%GraphicsWidth	0x100e19d8	0x100137c6	10015749.c:33	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fhandleimage	HandleImage%image%x%y	0x100e1378	0x100147a4	10015749.c:91	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fhandlesprite	HandleSprite%sprite#x_handle#y_handle	0x100dfbc8	0x10009393	1000bedf.c:131	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fhex	$Hex%value	0x100e24b8	0x1001dac4	1001dcab.c:19	docs/wave59/bbb-1001dcab.md	1	docs/wave101/bbb-1001dac4.md	1	0
+bbb	_fhideentity	HideEntity%entity	0x100def68	0x10009e92	1000bedf.c:223	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fhidepointer	HidePointer	0x100e10f8	0x1001568b	10015749.c:113	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fhostip	%HostIP%host_index	0x100e2270	0x10019e88	1001a713.c:7	docs/wave50/bbb-1001a713.md	1	docs/wave137/bbb-10019e88.md	1	0
+bbb	_fhostnetgame	%HostNetGame$game_name	0x100e0b2c	0x100104ee	10010108.c:6	docs/wave98/bbb-10010108.md	1	docs/wave92/bbb-100104ee.md	0	0
+bbb	_fhwmultitex	HWMultiTex%enable	0x100e09e0	0x10006762	1000bedf.c:6	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fimagebuffer	%ImageBuffer%image%frame=0	0x100e14b8	0x100144e0	10015749.c:83	docs/wave25/bbb-10015749.md	1	docs/wave218/bbb-100144e0.md	1	0
+bbb	_fimageheight	%ImageHeight%image	0x100e1328	0x10014859	10015749.c:95	docs/wave25/bbb-10015749.md	1	docs/wave227/bbb-10014859.md	1	0
+bbb	_fimagerectcollide	%ImageRectCollide%image%x%y%frame%rect_x%rect_y%rect_width%rect_height	0x100e1150	0x100149cb	10015749.c:107	docs/wave25/bbb-10015749.md	1	docs/wave167/bbb-100149cb.md	0	0
+bbb	_fimagerectoverlap	%ImageRectOverlap%image%x%y%rect_x%rect_y%rect_width%rect_height	0x100e1198	0x10014996	10015749.c:106	docs/wave25/bbb-10015749.md	1	docs/wave173/bbb-10014996.md	0	0
+bbb	_fimagescollide	%ImagesCollide%image1%x1%y1%frame1%image2%x2%y2%frame2	0x100e1214	0x1001490b	10015749.c:104	docs/wave25/bbb-10015749.md	1	docs/wave154/bbb-1001490b.md	0	0
+bbb	_fimagesoverlap	%ImagesOverlap%image1%x1%y1%image2%x2%y2	0x100e124c	0x100148c8	10015749.c:103	docs/wave25/bbb-10015749.md	1	docs/wave168/bbb-100148c8.md	0	0
+bbb	_fimagewidth	%ImageWidth%image	0x100e133c	0x1001483e	10015749.c:94	docs/wave25/bbb-10015749.md	1	docs/wave227/bbb-1001483e.md	1	0
+bbb	_fimagexhandle	%ImageXHandle%image	0x100e1314	0x10014874	10015749.c:96	docs/wave25/bbb-10015749.md	1	docs/wave217/bbb-10014874.md	0	0
+bbb	_fimageyhandle	%ImageYHandle%image	0x100e1300	0x1001489e	10015749.c:97	docs/wave25/bbb-10015749.md	1	docs/wave217/bbb-1001489e.md	0	0
+bbb	_finput	"$Input$prompt="""""	0x100e111c	0x10014e71	10015749.c:110	docs/wave25/bbb-10015749.md	1	docs/wave11/bbb-10014e71.md	0	0
+bbb	_finstr	%Instr$string$find%from=1	0x100e255c	0x1001d64a	1001dcab.c:9	docs/wave59/bbb-1001dcab.md	1	docs/wave100/bbb-1001d64a.md	1	0
+bbb	_fjoinnetgame	%JoinNetGame$game_name$ip_address	0x100e0b08	0x10010596	10010108.c:7	docs/wave98/bbb-10010108.md	1	docs/wave20/bbb-10010596.md	0	0
+bbb	_fjoydown	%JoyDown%button%port=0	0x100e0eb4	0x10011c82	10012124.c:24	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyhat	%JoyHat%port=0	0x100e0dd8	0x10011f2b	10012124.c:37	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyhit	%JoyHit%button%port=0	0x100e0e9c	0x10011cb5	10012124.c:25	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoypitch	#JoyPitch%port=0	0x100e0e08	0x10011e83	10012124.c:34	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyroll	#JoyRoll%port=0	0x100e0de8	0x10011ef3	10012124.c:36	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoytype	%JoyType%port=0	0x100e0ecc	0x10011c72	10012124.c:23	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyu	#JoyU%port=0	0x100e0e2c	0x10011e1f	10012124.c:32	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyudir	%JoyUDir%port=0	0x100e0d98	0x10012044	10012124.c:41	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyv	#JoyV%port=0	0x100e0e1c	0x10011e51	10012124.c:33	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyvdir	%JoyVDir%port=0	0x100e0d88	0x10012091	10012124.c:42	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoywait	%JoyWait%port=0	0x100e0e6c	0x10011d10	10012124.c:28	docs/wave34/bbb-10012124.md	1	docs/wave136/bbb-10011d10.md	0	0
+bbb	_fjoyx	#JoyX%port=0	0x100e0e5c	0x10011d89	10012124.c:29	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyxdir	%JoyXDir%port=0	0x100e0dc8	0x10011f5d	10012124.c:38	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyy	#JoyY%port=0	0x100e0e4c	0x10011dbb	10012124.c:30	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyyaw	#JoyYaw%port=0	0x100e0df8	0x10011ebb	10012124.c:35	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyydir	%JoyYDir%port=0	0x100e0db8	0x10011faa	10012124.c:39	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyz	#JoyZ%port=0	0x100e0e3c	0x10011ded	10012124.c:31	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fjoyzdir	%JoyZDir%port=0	0x100e0da8	0x10011ff7	10012124.c:40	docs/wave34/bbb-10012124.md	0		0	0
+bbb	_fkeydown	%KeyDown%key	0x100e0fb8	0x10011ac6	10012124.c:5	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fkeyhit	%KeyHit%key	0x100e0fac	0x10011ad9	10012124.c:6	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fleft	$Left$string%count	0x100e25a4	0x1001d4c1	1001dcab.c:6	docs/wave59/bbb-1001dcab.md	1	docs/wave112/bbb-1001d4c1.md	1	0
+bbb	_flen	%Len$string	0x100e24c4	0x1001dbb9	1001dcab.c:18	docs/wave59/bbb-1001dcab.md	1	docs/wave210/bbb-1001dbb9.md	1	0
+bbb	_flightcolor	LightColor%light#red#green#blue	0x100dfcd4	0x10009026	1000bedf.c:123	docs/wave24/bbb-1000bedf.md	1	docs/wave157/bbb-10009026.md	1	0
+bbb	_flightconeangles	LightConeAngles%light#inner_angle#outer_angle	0x100dfc8c	0x100090c6	1000bedf.c:125	docs/wave24/bbb-1000bedf.md	1	docs/wave134/bbb-100090c6.md	1	0
+bbb	_flightmesh	LightMesh%mesh#red#green#blue#range=0#x=0#y=0#z=0	0x100e0378	0x10007d8a	1000bedf.c:61	docs/wave24/bbb-1000bedf.md	1	docs/wave114/bbb-10007d8a.md	0	0
+bbb	_flightrange	LightRange%light#range	0x100dfcbc	0x100090ac	1000bedf.c:124	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fline	Line%x1%y1%x2%y2	0x100e1734	0x10013944	10015749.c:61	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_flinepick	%LinePick#x#y#z#dx#dy#dz#radius=0	0x100dfdc4	0x10008b7a	1000bedf.c:110	docs/wave24/bbb-1000bedf.md	1	docs/wave101/bbb-10008b7a.md	1	0
+bbb	_fload3dsound	%Load3DSound$filename	0x100e0bc4	0x10011849	1001188b.c:21	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_floadanimimage	%LoadAnimImage$bmpfile%cellwidth%cellheight%first%count	0x100e1524	0x10014051	10015749.c:79	docs/wave25/bbb-10015749.md	1	docs/wave18/bbb-10014051.md	1	0
+bbb	_floadanimmesh	%LoadAnimMesh$file%parent=0	0x100e0574	0x100072ec	1000bedf.c:45	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_floadanimseq	%LoadAnimSeq%entity$file	0x100e0558	0x1000a0b7	1000bedf.c:46	docs/wave24/bbb-1000bedf.md	1	docs/wave125/bbb-1000a0b7.md	0	0
+bbb	_floadanimtexture	%LoadAnimTexture$file%flags%width%height%first%count	0x100e0814	0x100069a3	1000bedf.c:23	docs/wave24/bbb-1000bedf.md	1	docs/wave53/bbb-100069a3.md	1	0
+bbb	_floadbrush	%LoadBrush$file%texture_flags=1#u_scale=1#v_scale=1	0x100e0668	0x10006d17	1000bedf.c:36	docs/wave24/bbb-1000bedf.md	1	docs/wave60/bbb-10006d17.md	1	0
+bbb	_floadbsp	%LoadBSP$file#gamma_adj=0%parent=0	0x100dfae4	0x100095ef	1000bedf.c:138	docs/wave24/bbb-1000bedf.md	1	docs/wave49/bbb-100095ef.md	0	0
+bbb	_floadbuffer	%LoadBuffer%buffer$bmpfile	0x100e1978	0x100128e1	10015749.c:38	docs/wave25/bbb-10015749.md	1	docs/wave45/bbb-100128e1.md	0	0
+bbb	_floadermatrix	LoaderMatrix$file_ext#xx#xy#xz#yx#yy#yz#zx#zy#zz	0x100e09f4	0x100066af	1000bedf.c:5	docs/wave24/bbb-1000bedf.md	1	docs/wave47/bbb-100066af.md	0	0
+bbb	_floadfont	%LoadFont$fontname%height=12%bold=0%italic=0%underline=0	0x100e1680	0x10013a5c	10015749.c:64	docs/wave25/bbb-10015749.md	1	docs/wave175/bbb-10013a5c.md	1	0
+bbb	_floadimage	%LoadImage$bmpfile	0x100e1594	0x10013c3d	10015749.c:76	docs/wave25/bbb-10015749.md	1	docs/wave46/bbb-10013c3d.md	1	0
+bbb	_floadmd2	%LoadMD2$file%parent=0	0x100dfb90	0x100094ad	1000bedf.c:133	docs/wave24/bbb-1000bedf.md	1	docs/wave95/bbb-100094ad.md	0	0
+bbb	_floadmesh	%LoadMesh$file%parent=0	0x100e0590	0x1000708b	1000bedf.c:44	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_floadsound	%LoadSound$filename	0x100e0d38	0x100115b9	1001188b.c:5	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_floadsprite	%LoadSprite$file%texture_flags=1%parent=0	0x100dfc30	0x100091ee	1000bedf.c:128	docs/wave24/bbb-1000bedf.md	1	docs/wave55/bbb-100091ee.md	1	0
+bbb	_floadterrain	%LoadTerrain$heightmap_file%parent=0	0x100dfa18	0x10009824	1000bedf.c:144	docs/wave24/bbb-1000bedf.md	1	docs/wave22/bbb-10009824.md	1	0
+bbb	_floadtexture	%LoadTexture$file%flags=1	0x100e084c	0x10006909	1000bedf.c:22	docs/wave24/bbb-1000bedf.md	1	docs/wave91/bbb-10006909.md	1	0
+bbb	_flocate	Locate%x%y	0x100e1110	0x1001560b	10015749.c:111	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_flockbuffer	LockBuffer%buffer=0	0x100e1948	0x100135ec	10015749.c:40	docs/wave25/bbb-10015749.md	1	docs/wave222/bbb-100135ec.md	1	0
+bbb	_flog	#Log#float	0x100e261c	0x1001df9d	1001e08d.c:16	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_flog10	#Log10#float	0x100e260c	0x1001dfae	1001e08d.c:17	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_floopsound	LoopSound%sound	0x100e0d18	0x10011657	1001188b.c:7	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_flower	$Lower$string	0x100e2520	0x1001d7f7	1001dcab.c:12	docs/wave59/bbb-1001dcab.md	0		1	0
+bbb	_flset	$LSet$string%size	0x100e24fc	0x1001d92d	1001dcab.c:14	docs/wave59/bbb-1001dcab.md	1	docs/wave91/bbb-1001d92d.md	0	0
+bbb	_fmaskimage	MaskImage%image%red%green%blue	0x100e1390	0x1001475d	10015749.c:90	docs/wave25/bbb-10015749.md	1	docs/wave166/bbb-1001475d.md	1	0
+bbb	_fmd2animating	%MD2Animating%md2	0x100dfb08	0x100095d4	1000bedf.c:137	docs/wave24/bbb-1000bedf.md	1	docs/wave226/bbb-100095d4.md	0	0
+bbb	_fmd2animlength	%MD2AnimLength%md2	0x100dfb1c	0x100095c1	1000bedf.c:136	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fmd2animtime	#MD2AnimTime%md2	0x100dfb30	0x100095ad	1000bedf.c:135	docs/wave24/bbb-1000bedf.md	1	docs/wave224/bbb-100095ad.md	0	0
+bbb	_fmeshdepth	#MeshDepth%mesh	0x100e0344	0x10007e14	1000bedf.c:64	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fmeshesintersect	%MeshesIntersect%mesh_a%mesh_b	0x100e0324	0x10007e2e	1000bedf.c:65	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fmeshheight	#MeshHeight%mesh	0x100e0354	0x10007dfa	1000bedf.c:63	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fmeshwidth	#MeshWidth%mesh	0x100e0368	0x10007de1	1000bedf.c:62	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fmid	$Mid$string%start%count=-1	0x100e2540	0x1001d6dc	1001dcab.c:10	docs/wave59/bbb-1001dcab.md	1	docs/wave56/bbb-1001d6dc.md	1	0
+bbb	_fmidhandle	MidHandle%image	0x100e1368	0x100147df	10015749.c:92	docs/wave25/bbb-10015749.md	1	docs/wave158/bbb-100147df.md	0	0
+bbb	_fmillisecs	%MilliSecs	0x100de67c	0x10003519	100037f3.c:11	docs/wave50/bbb-100037f3.md	0		1	0
+bbb	_fmodifyterrain	ModifyTerrain%terrain%terrain_x%terrain_z#height%realtime=0	0x100df8c8	0x10009c5a	1000bedf.c:152	docs/wave24/bbb-1000bedf.md	1	docs/wave199/bbb-10009c5a.md	0	0
+bbb	_fmousedown	%MouseDown%button	0x100e0f78	0x10011b61	10012124.c:10	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fmousehit	%MouseHit%button	0x100e0f64	0x10011b74	10012124.c:11	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fmousewait	%MouseWait	0x100e0f40	0x10011b8f	10012124.c:14	docs/wave34/bbb-10012124.md	1	docs/wave158/bbb-10011b8f.md	0	0
+bbb	_fmousex	%MouseX	0x100e0f38	0x10011bd4	10012124.c:15	docs/wave34/bbb-10012124.md	1	docs/wave232/bbb-10011bd4.md	1	0
+bbb	_fmousexspeed	%MouseXSpeed	0x100e0f18	0x10011c10	10012124.c:18	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fmousey	%MouseY	0x100e0f30	0x10011be6	10012124.c:16	docs/wave34/bbb-10012124.md	1	docs/wave232/bbb-10011be6.md	1	0
+bbb	_fmouseyspeed	%MouseYSpeed	0x100e0f08	0x10011c22	10012124.c:19	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fmousez	%MouseZ	0x100e0f28	0x10011bf8	10012124.c:17	docs/wave34/bbb-10012124.md	1	docs/wave232/bbb-10011bf8.md	0	0
+bbb	_fmousezspeed	%MouseZSpeed	0x100e0ef8	0x10011c34	10012124.c:20	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fmoveentity	MoveEntity%entity#x#y#z	0x100df378	0x1000b1a1	1000bedf.c:193	docs/wave24/bbb-1000bedf.md	1	docs/wave106/bbb-1000b1a1.md	1	0
+bbb	_fmovemouse	MoveMouse%x%y	0x100e0edc	0x10011c51	10012124.c:22	docs/wave34/bbb-10012124.md	0		1	0
+bbb	_fmovieheight	%MovieHeight%movie	0x100e15d0	0x10013c1d	10015749.c:73	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fmovieplaying	%MoviePlaying%movie	0x100e15bc	0x10013c25	10015749.c:74	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fmoviewidth	%MovieWidth%movie	0x100e15e4	0x10013c15	10015749.c:72	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fnameentity	NameEntity%entity$name	0x100def28	0x1000b91c	1000bedf.c:226	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fnetmsgdata	$NetMsgData	0x100e0a28	0x10010bde	10010108.c:18	docs/wave98/bbb-10010108.md	0		0	0
+bbb	_fnetmsgfrom	%NetMsgFrom	0x100e0a40	0x10010c15	10010108.c:16	docs/wave98/bbb-10010108.md	0		0	0
+bbb	_fnetmsgto	%NetMsgTo	0x100e0a34	0x10010c1b	10010108.c:17	docs/wave98/bbb-10010108.md	0		0	0
+bbb	_fnetmsgtype	%NetMsgType	0x100e0a4c	0x10010bd8	10010108.c:15	docs/wave98/bbb-10010108.md	0		0	0
+bbb	_fnetplayerlocal	%NetPlayerLocal%player	0x100e0a9c	0x10010906	10010108.c:12	docs/wave98/bbb-10010108.md	0		0	0
+bbb	_fnetplayername	$NetPlayerName%player	0x100e0ab4	0x10010842	10010108.c:11	docs/wave98/bbb-10010108.md	1	docs/wave51/bbb-10010842.md	0	0
+bbb	_fnextfile	$NextFile%dir	0x100e1f58	0x10018818	10018bd3.c:13	docs/wave60/bbb-10018bd3.md	1	docs/wave111/bbb-10018818.md	0	0
+bbb	_fopenfile	%OpenFile$filename	0x100e2000	0x100186c5	10018bd3.c:5	docs/wave60/bbb-10018bd3.md	0		1	0
+bbb	_fopenmovie	%OpenMovie$file	0x100e161c	0x10013b91	10015749.c:70	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fopentcpstream	%OpenTCPStream$server%server_port%local_port=0	0x100e2148	0x1001a2fe	1001a713.c:17	docs/wave50/bbb-1001a713.md	1	docs/wave35/bbb-1001a2fe.md	1	0
+bbb	_forigin	Origin%x%y	0x100e1828	0x100137e7	10015749.c:48	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_foval	Oval%x%y%width%height%solid=1	0x100e1748	0x10013984	10015749.c:60	docs/wave25/bbb-10015749.md	1	docs/wave206/bbb-10013984.md	0	0
+bbb	_fpaintentity	PaintEntity%entity%brush	0x100df07c	0x1000a3c8	1000bedf.c:214	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpaintmesh	PaintMesh%mesh%brush	0x100e03e0	0x10007cf2	1000bedf.c:58	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpaintsurface	PaintSurface%surface%brush	0x100e0268	0x10007fb6	1000bedf.c:71	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpausechannel	PauseChannel%channel	0x100e0c60	0x100117d7	1001188b.c:15	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fpeekbyte	%PeekByte%bank%offset	0x100e1e08	0x1001797c	10017bae.c:10	docs/wave58/bbb-10017bae.md	1	docs/wave220/bbb-1001797c.md	1	0
+bbb	_fpeekfloat	#PeekFloat%bank%offset	0x100e1dc0	0x100179d5	10017bae.c:13	docs/wave58/bbb-10017bae.md	1	docs/wave219/bbb-100179d5.md	1	0
+bbb	_fpeekint	%PeekInt%bank%offset	0x100e1dd8	0x100179b7	10017bae.c:12	docs/wave58/bbb-10017bae.md	1	docs/wave219/bbb-100179b7.md	1	0
+bbb	_fpeekshort	%PeekShort%bank%offset	0x100e1df0	0x10017998	10017bae.c:11	docs/wave58/bbb-10017bae.md	1	docs/wave219/bbb-10017998.md	0	0
+bbb	_fpickedentity	%PickedEntity	0x100dfd34	0x10008fc1	1000bedf.c:119	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpickednx	#PickedNX	0x100dfd68	0x10008fa5	1000bedf.c:115	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpickedny	#PickedNY	0x100dfd5c	0x10008fac	1000bedf.c:116	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fpickednz	#PickedNZ	0x100dfd50	0x10008fb3	1000bedf.c:117	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpickedsurface	%PickedSurface	0x100dfd24	0x10008fc7	1000bedf.c:120	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpickedtime	#PickedTime	0x100dfd44	0x10008fba	1000bedf.c:118	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpickedtriangle	%PickedTriangle	0x100dfd14	0x10008fcd	1000bedf.c:121	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fpickedx	#PickedX	0x100dfd8c	0x10008f90	1000bedf.c:112	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fpickedy	#PickedY	0x100dfd80	0x10008f97	1000bedf.c:113	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fpickedz	#PickedZ	0x100dfd74	0x10008f9e	1000bedf.c:114	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fplaycdtrack	%PlayCDTrack%track%mode=1	0x100e0c8c	0x100117ae	1001188b.c:13	docs/wave57/bbb-1001188b.md	0		0	0
+bbb	_fplaymusic	%PlayMusic$midifile	0x100e0ca8	0x10011720	1001188b.c:12	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fplaysound	%PlaySound%sound	0x100e0cbc	0x10011703	1001188b.c:11	docs/wave57/bbb-1001188b.md	1	docs/wave214/bbb-10011703.md	1	0
+bbb	_fplot	Plot%x%y	0x100e1788	0x10013930	10015749.c:58	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fpointentity	PointEntity%entity%target#roll=0	0x100df278	0x1000b578	1000bedf.c:199	docs/wave24/bbb-1000bedf.md	1	docs/wave99/bbb-1000b578.md	1	0
+bbb	_fpokebyte	PokeByte%bank%offset%value	0x100e1da4	0x100179f3	10017bae.c:14	docs/wave58/bbb-10017bae.md	1	docs/wave217/bbb-100179f3.md	1	0
+bbb	_fpokefloat	PokeFloat%bank%offset#value	0x100e1d50	0x10017a52	10017bae.c:17	docs/wave58/bbb-10017bae.md	1	docs/wave217/bbb-10017a52.md	1	0
+bbb	_fpokeint	PokeInt%bank%offset%value	0x100e1d6c	0x10017a33	10017bae.c:16	docs/wave58/bbb-10017bae.md	1	docs/wave217/bbb-10017a33.md	1	0
+bbb	_fpokeshort	PokeShort%bank%offset%value	0x100e1d88	0x10017a12	10017bae.c:15	docs/wave58/bbb-10017bae.md	1	docs/wave217/bbb-10017a12.md	0	0
+bbb	_fpositionentity	PositionEntity%entity#x#y#z%global=0	0x100df2fc	0x1000b472	1000bedf.c:196	docs/wave24/bbb-1000bedf.md	1	docs/wave139/bbb-1000b472.md	1	0
+bbb	_fpositionmesh	PositionMesh%mesh#x#y#z	0x100e0438	0x10007a18	1000bedf.c:55	docs/wave24/bbb-1000bedf.md	1	docs/wave147/bbb-10007a18.md	1	0
+bbb	_fpositiontexture	PositionTexture%texture#u_offset#v_offset	0x100e0754	0x10006bf1	1000bedf.c:29	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fprint	"Print$string="""""	0x100e1130	0x10014e1c	10015749.c:109	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fprojectedx	#ProjectedX	0x100dfe60	0x10008978	1000bedf.c:104	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fprojectedy	#ProjectedY	0x100dfe54	0x1000897f	1000bedf.c:105	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fprojectedz	#ProjectedZ	0x100dfe48	0x10008986	1000bedf.c:106	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_frand	%Rand%from%to=1	0x100e25ec	0x1001e030	1001e08d.c:19	docs/wave90/bbb-1001e08d.md	1	docs/wave213/bbb-1001e030.md	1	0
+bbb	_freadavail	%ReadAvail%stream	0x100e2414	0x1001c750	1001cb2d.c:6	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_freadbyte	%ReadByte%stream	0x100e2400	0x1001c76e	1001cb2d.c:7	docs/wave90/bbb-1001cb2d.md	1	docs/wave198/bbb-1001c76e.md	1	0
+bbb	_freadbytes	%ReadBytes%bank%file%offset%count	0x100e1d2c	0x10017a71	10017bae.c:18	docs/wave58/bbb-10017bae.md	1	docs/wave189/bbb-10017a71.md	1	0
+bbb	_freaddir	%ReadDir$dirname	0x100e1f78	0x10018791	10018bd3.c:11	docs/wave60/bbb-10018bd3.md	1	docs/wave136/bbb-10018791.md	0	0
+bbb	_freadfile	%ReadFile$filename	0x100e1fec	0x10018516	10018bd3.c:6	docs/wave60/bbb-10018bd3.md	0		1	0
+bbb	_freadfloat	#ReadFloat%stream	0x100e23c8	0x1001c7f8	1001cb2d.c:10	docs/wave90/bbb-1001cb2d.md	1	docs/wave195/bbb-1001c7f8.md	1	0
+bbb	_freadint	%ReadInt%stream	0x100e23dc	0x1001c7ca	1001cb2d.c:9	docs/wave90/bbb-1001cb2d.md	1	docs/wave196/bbb-1001c7ca.md	1	0
+bbb	_freadline	$ReadLine%stream	0x100e23a0	0x1001c8e9	1001cb2d.c:12	docs/wave90/bbb-1001cb2d.md	1	docs/wave104/bbb-1001c8e9.md	1	0
+bbb	_freadpixel	%ReadPixel%x%y%buffer=0	0x100e1918	0x1001362e	10015749.c:42	docs/wave25/bbb-10015749.md	1	docs/wave214/bbb-1001362e.md	1	0
+bbb	_freadpixelfast	%ReadPixelFast%x%y%buffer=0	0x100e18dc	0x10013685	10015749.c:44	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_freadshort	%ReadShort%stream	0x100e23ec	0x1001c79c	1001cb2d.c:8	docs/wave90/bbb-1001cb2d.md	1	docs/wave197/bbb-1001c79c.md	1	0
+bbb	_freadstring	$ReadString%stream	0x100e23b4	0x1001c827	1001cb2d.c:11	docs/wave90/bbb-1001cb2d.md	1	docs/wave55/bbb-1001c827.md	1	0
+bbb	_frect	Rect%x%y%width%height%solid=1	0x100e1768	0x10013960	10015749.c:59	docs/wave25/bbb-10015749.md	1	docs/wave206/bbb-10013960.md	1	0
+bbb	_frectsoverlap	%RectsOverlap%x1%y1%width1%height1%x2%y2%width2%height2	0x100e11dc	0x10014958	10015749.c:105	docs/wave25/bbb-10015749.md	1	docs/wave169/bbb-10014958.md	1	0
+bbb	_frecvnetmsg	%RecvNetMsg	0x100e0a58	0x10010922	10010108.c:14	docs/wave98/bbb-10010108.md	1	docs/wave11/bbb-10010922.md	0	0
+bbb	_frecvudpmsg	%RecvUDPMsg%udp_stream	0x100e21f8	0x1001a003	1001a713.c:11	docs/wave50/bbb-1001a713.md	0		1	0
+bbb	_frenderworld	RenderWorld#tween=1	0x100e08f4	0x100068b8	1000bedf.c:16	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_freplace	$Replace$string$from$to	0x100e2578	0x1001d5bc	1001dcab.c:8	docs/wave59/bbb-1001dcab.md	1	docs/wave100/bbb-1001d5bc.md	1	0
+bbb	_fresetentity	ResetEntity%entity	0x100df64c	0x1000ad2a	1000bedf.c:173	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fresizebank	ResizeBank%bank%size	0x100e1e5c	0x10017858	10017bae.c:8	docs/wave58/bbb-10017bae.md	0		1	0
+bbb	_fresizeimage	ResizeImage%image#width#height	0x100e12c0	0x10014afc	10015749.c:99	docs/wave25/bbb-10015749.md	1	docs/wave194/bbb-10014afc.md	0	0
+bbb	_fresumechannel	ResumeChannel%channel	0x100e0c48	0x100117e7	1001188b.c:16	docs/wave57/bbb-1001188b.md	0		0	0
+bbb	_fright	$Right$string%count	0x100e2590	0x1001d538	1001dcab.c:7	docs/wave59/bbb-1001dcab.md	1	docs/wave100/bbb-1001d538.md	1	0
+bbb	_frnd	#Rnd#from#to=0	0x100e25fc	0x1001dfbf	1001e08d.c:18	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_frndseed	%RndSeed	0x100e25d0	0x1001e079	1001e08d.c:21	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_frotateentity	RotateEntity%entity#pitch#yaw#roll%global=0	0x100df29c	0x1000b516	1000bedf.c:198	docs/wave24/bbb-1000bedf.md	1	docs/wave117/bbb-1000b516.md	1	0
+bbb	_frotateimage	RotateImage%image#angle	0x100e12a8	0x10014b54	10015749.c:100	docs/wave25/bbb-10015749.md	1	docs/wave110/bbb-10014b54.md	0	0
+bbb	_frotatemesh	RotateMesh%mesh#pitch#yaw#roll	0x100e0450	0x100076d5	1000bedf.c:54	docs/wave24/bbb-1000bedf.md	1	docs/wave102/bbb-100076d5.md	0	0
+bbb	_frotatesprite	RotateSprite%sprite#angle	0x100dfc14	0x100092b7	1000bedf.c:129	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_frotatetexture	RotateTexture%texture#angle	0x100e0780	0x10006bcf	1000bedf.c:28	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_frset	$RSet$string%size	0x100e24e8	0x1001d9c1	1001dcab.c:15	docs/wave59/bbb-1001dcab.md	1	docs/wave56/bbb-1001d9c1.md	1	0
+bbb	_fruntimeerror	RuntimeError$message	0x100de6ac	0x100033ad	100037f3.c:8	docs/wave50/bbb-100037f3.md	1	docs/wave88/bbb-100033ad.md	1	0
+bbb	_fruntimestats	RuntimeStats	0x100de90c	0x10004e2f	1000501e.c:54	docs/wave16/bbb-1000501e.md	1	docs/wave17/bbb-10004e2f.md	1	0
+bbb	_fsavebuffer	%SaveBuffer%buffer$bmpfile	0x100e195c	0x10012fa2	10015749.c:39	docs/wave25/bbb-10015749.md	1	docs/wave117/bbb-10012fa2.md	1	0
+bbb	_fsaveimage	%SaveImage%image$bmpfile%frame=0	0x100e14f0	0x100143b9	10015749.c:81	docs/wave25/bbb-10015749.md	1	docs/wave105/bbb-100143b9.md	1	0
+bbb	_fscaleentity	ScaleEntity%entity#x_scale#y_scale#z_scale%global=0	0x100df2c8	0x1000b4c4	1000bedf.c:197	docs/wave24/bbb-1000bedf.md	1	docs/wave139/bbb-1000b4c4.md	1	0
+bbb	_fscaleimage	ScaleImage%image#xscale#yscale	0x100e12e0	0x10014ac6	10015749.c:98	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fscalemesh	ScaleMesh%mesh#x_scale#y_scale#z_scale	0x100e0470	0x1000764f	1000bedf.c:53	docs/wave24/bbb-1000bedf.md	1	docs/wave57/bbb-1000764f.md	1	0
+bbb	_fscalesprite	ScaleSprite%sprite#x_scale#y_scale	0x100dfbf0	0x10009371	1000bedf.c:130	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fscaletexture	ScaleTexture%texture#u_scale#v_scale	0x100e079c	0x10006ba9	1000bedf.c:27	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fscanline	%ScanLine	0x100e1a08	0x10013750	10015749.c:30	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fseedrnd	SeedRnd%seed	0x100e25dc	0x1001e05e	1001e08d.c:20	docs/wave90/bbb-1001e08d.md	1	docs/wave219/bbb-1001e05e.md	1	0
+bbb	_fseekfile	%SeekFile%file_stream%pos	0x100e1f8c	0x1001876b	10018bd3.c:10	docs/wave60/bbb-10018bd3.md	1	docs/wave205/bbb-1001876b.md	1	0
+bbb	_fsendnetmsg	%SendNetMsg%type$msg%from_player%to_player=0%reliable=1	0x100e0a64	0x10010c21	10010108.c:13	docs/wave98/bbb-10010108.md	1	docs/wave92/bbb-10010c21.md	0	0
+bbb	_fsendudpmsg	SendUDPMsg%udp_stream%dest_ip%dest_port=0	0x100e2210	0x1001a016	1001a713.c:10	docs/wave50/bbb-1001a713.md	0		1	0
+bbb	_fsetanimkey	SetAnimKey%entity%frame%pos_key=1%rot_key=1%scale_key=1	0x100df1a8	0x1000a1cc	1000bedf.c:203	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fsetanimtime	SetAnimTime%entity#time%anim_seq=0	0x100df218	0x1000a11e	1000bedf.c:201	docs/wave24/bbb-1000bedf.md	1	docs/wave149/bbb-1000a11e.md	1	0
+bbb	_fsetbuffer	SetBuffer%buffer	0x100e19a4	0x1001280c	10015749.c:36	docs/wave25/bbb-10015749.md	1	docs/wave158/bbb-1001280c.md	1	0
+bbb	_fsetenv	SetEnv$env_var$value	0x100de628	0x1000367d	100037f3.c:15	docs/wave50/bbb-100037f3.md	1	docs/wave100/bbb-1000367d.md	0	0
+bbb	_fsetfont	SetFont%font	0x100e1798	0x100138bb	10015749.c:56	docs/wave25/bbb-10015749.md	1	docs/wave221/bbb-100138bb.md	1	0
+bbb	_fsetgamma	SetGamma%src_red%src_green%src_blue#dest_red#dest_green#dest_blue	0x100e1a7c	0x100134a6	10015749.c:23	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fsetgfxdriver	SetGfxDriver%driver	0x100e1c14	0x100124cc	10015749.c:7	docs/wave25/bbb-10015749.md	1	docs/wave218/bbb-100124cc.md	1	0
+bbb	_fshowentity	ShowEntity%entity	0x100def54	0x10009ea7	1000bedf.c:224	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fshowpointer	ShowPointer	0x100e1104	0x1001567d	10015749.c:112	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fsin	#Sin#degrees	0x100e26b8	0x1001deae	1001e08d.c:5	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_fsoundpan	SoundPan%sound#pan	0x100e0cd0	0x100116e9	1001188b.c:10	docs/wave57/bbb-1001188b.md	0		0	0
+bbb	_fsoundpitch	SoundPitch%sound%pitch	0x100e0d00	0x100116b7	1001188b.c:8	docs/wave57/bbb-1001188b.md	0		0	0
+bbb	_fsoundvolume	SoundVolume%sound#volume	0x100e0ce4	0x100116cf	1001188b.c:9	docs/wave57/bbb-1001188b.md	0		0	0
+bbb	_fspriteviewmode	SpriteViewMode%sprite%view_mode	0x100dfba8	0x100093b5	1000bedf.c:132	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fsqr	#Sqr#float	0x100e2650	0x1001df59	1001e08d.c:12	docs/wave90/bbb-1001e08d.md	0		1	0
+bbb	_fstartnetgame	%StartNetGame	0x100e0b44	0x10010224	10010108.c:5	docs/wave98/bbb-10010108.md	1	docs/wave157/bbb-10010224.md	0	0
+bbb	_fstats3d	#Stats3D%type	0x100e0898	0x100068fd	1000bedf.c:20	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fstop	Stop	0x100de6e4	0x1000333d	100037f3.c:6	docs/wave50/bbb-100037f3.md	0		1	0
+bbb	_fstopchannel	StopChannel%channel	0x100e0c78	0x100117c9	1001188b.c:14	docs/wave57/bbb-1001188b.md	0		1	0
+bbb	_fstopnetgame	StopNetGame	0x100e0afc	0x10010689	10010108.c:8	docs/wave98/bbb-10010108.md	1	docs/wave230/bbb-10010689.md	0	0
+bbb	_fstring	$String$string%repeat	0x100e25b8	0x1001d44c	1001dcab.c:5	docs/wave59/bbb-1001dcab.md	0		1	0
+bbb	_fstringheight	%StringHeight$string	0x100e162c	0x10013b6d	10015749.c:69	docs/wave25/bbb-10015749.md	1	docs/wave219/bbb-10013b6d.md	1	0
+bbb	_fstringwidth	%StringWidth$string	0x100e1644	0x10013af8	10015749.c:68	docs/wave25/bbb-10015749.md	1	docs/wave136/bbb-10013af8.md	1	0
+bbb	_fsystemproperty	$SystemProperty$property	0x100de650	0x10003591	100037f3.c:13	docs/wave50/bbb-100037f3.md	1	docs/wave120/bbb-10003591.md	0	0
+bbb	_ftan	#Tan#degrees	0x100e2698	0x1001dedc	1001e08d.c:7	docs/wave90/bbb-1001e08d.md	0		0	0
+bbb	_ftcpstreamip	%TCPStreamIP%tcp_stream	0x100e20c4	0x1001a643	1001a713.c:22	docs/wave50/bbb-1001a713.md	0		1	0
+bbb	_ftcpstreamport	%TCPStreamPort%tcp_stream	0x100e20a8	0x1001a656	1001a713.c:23	docs/wave50/bbb-1001a713.md	0		1	0
+bbb	_ftcptimeouts	TCPTimeouts%read_millis%accept_millis	0x100e2080	0x1001a669	1001a713.c:24	docs/wave50/bbb-1001a713.md	0		1	0
+bbb	_fterraindetail	TerrainDetail%terrain%detail_level%morph=0	0x100df9ec	0x100099e0	1000bedf.c:145	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fterrainheight	#TerrainHeight%terrain%terrain_x%terrain_z	0x100df904	0x10009c3e	1000bedf.c:151	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fterrainshading	TerrainShading%terrain%enable	0x100df9cc	0x10009a4e	1000bedf.c:146	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fterrainsize	%TerrainSize%terrain	0x100df930	0x10009c2b	1000bedf.c:150	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fterrainx	#TerrainX%terrain#world_x#world_y#world_z	0x100df9a0	0x10009a6b	1000bedf.c:147	docs/wave24/bbb-1000bedf.md	1	docs/wave182/bbb-10009a6b.md	0	0
+bbb	_fterrainy	#TerrainY%terrain#world_x#world_y#world_z	0x100df974	0x10009bbf	1000bedf.c:148	docs/wave24/bbb-1000bedf.md	1	docs/wave181/bbb-10009bbf.md	0	0
+bbb	_fterrainz	#TerrainZ%terrain#world_x#world_y#world_z	0x100df948	0x10009bf5	1000bedf.c:149	docs/wave24/bbb-1000bedf.md	1	docs/wave183/bbb-10009bf5.md	0	0
+bbb	_ftext	Text%x%y$text%centre_x=0%centre_y=0	0x100e1710	0x100139a8	10015749.c:62	docs/wave25/bbb-10015749.md	1	docs/wave154/bbb-100139a8.md	1	0
+bbb	_ftextureblend	TextureBlend%texture%blend	0x100e07e4	0x10006b79	1000bedf.c:25	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftexturebuffer	%TextureBuffer%texture%frame=0	0x100e0704	0x10006c4f	1000bedf.c:32	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftexturecoords	TextureCoords%texture%coords	0x100e07c4	0x10006b91	1000bedf.c:26	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftexturefilter	TextureFilter$match_text%texture_flags=0	0x100e06c4	0x10006c71	1000bedf.c:34	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftextureheight	%TextureHeight%texture	0x100e0724	0x10006c33	1000bedf.c:31	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_ftexturewidth	%TextureWidth%texture	0x100e073c	0x10006c17	1000bedf.c:30	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_ftformedx	#TFormedX	0x100df6e8	0x1000aba7	1000bedf.c:166	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftformedy	#TFormedY	0x100df6dc	0x1000abae	1000bedf.c:167	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftformedz	#TFormedZ	0x100df6d0	0x1000abb5	1000bedf.c:168	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftformfilter	TFormFilter%enable	0x100e1278	0x10014bd7	10015749.c:102	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_ftformimage	TFormImage%image#a#b#c#d	0x100e128c	0x10014a05	10015749.c:101	docs/wave25/bbb-10015749.md	1	docs/wave52/bbb-10014a05.md	0	0
+bbb	_ftformnormal	TFormNormal#x#y#z%source_entity%dest_entity	0x100df6f4	0x1000a9f4	1000bedf.c:165	docs/wave24/bbb-1000bedf.md	1	docs/wave57/bbb-1000a9f4.md	1	0
+bbb	_ftformpoint	TFormPoint#x#y#z%source_entity%dest_entity	0x100df74c	0x1000a8c2	1000bedf.c:163	docs/wave24/bbb-1000bedf.md	1	docs/wave59/bbb-1000a8c2.md	1	0
+bbb	_ftformvector	TFormVector#x#y#z%source_entity%dest_entity	0x100df720	0x1000a95b	1000bedf.c:164	docs/wave24/bbb-1000bedf.md	1	docs/wave58/bbb-1000a95b.md	1	0
+bbb	_ftileblock	TileBlock%image%x=0%y=0%frame=0	0x100e1440	0x100146bd	10015749.c:87	docs/wave25/bbb-10015749.md	1	docs/wave210/bbb-100146bd.md	0	0
+bbb	_ftileimage	TileImage%image%x=0%y=0%frame=0	0x100e1460	0x10014587	10015749.c:86	docs/wave25/bbb-10015749.md	1	docs/wave208/bbb-10014587.md	1	0
+bbb	_ftotalvidmem	%TotalVidMem	0x100e1b84	0x100127f6	10015749.c:14	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_ftranslateentity	TranslateEntity%entity#x#y#z%global=0	0x100df324	0x1000b400	1000bedf.c:195	docs/wave24/bbb-1000bedf.md	1	docs/wave118/bbb-1000b400.md	1	0
+bbb	_ftrianglevertex	%TriangleVertex%surface%index%vertex	0x100dffd0	0x10008400	1000bedf.c:92	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_ftrim	$Trim$string	0x100e2510	0x1001d85e	1001dcab.c:13	docs/wave59/bbb-1001dcab.md	1	docs/wave47/bbb-1001d85e.md	0	1
+bbb	_ftrisrendered	%TrisRendered	0x100e08a8	0x100068f7	1000bedf.c:19	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fturnentity	TurnEntity%entity#pitch#yaw#roll%global=0	0x100df34c	0x1000b358	1000bedf.c:194	docs/wave24/bbb-1000bedf.md	1	docs/wave92/bbb-1000b358.md	1	0
+bbb	_fudpmsgip	%UDPMsgIP%udp_stream	0x100e21ac	0x1001a058	1001a713.c:14	docs/wave50/bbb-1001a713.md	0		0	0
+bbb	_fudpmsgport	%UDPMsgPort%udp_stream	0x100e2194	0x1001a06b	1001a713.c:15	docs/wave50/bbb-1001a713.md	0		1	0
+bbb	_fudpstreamip	%UDPStreamIP%udp_stream	0x100e21e0	0x1001a032	1001a713.c:12	docs/wave50/bbb-1001a713.md	0		0	0
+bbb	_fudpstreamport	%UDPStreamPort%udp_stream	0x100e21c4	0x1001a045	1001a713.c:13	docs/wave50/bbb-1001a713.md	0		0	0
+bbb	_fudptimeouts	UDPTimeouts%recv_timeout	0x100e2178	0x1001a07e	1001a713.c:16	docs/wave50/bbb-1001a713.md	0		0	0
+bbb	_funlockbuffer	UnlockBuffer%buffer=0	0x100e1930	0x1001360d	10015749.c:41	docs/wave25/bbb-10015749.md	1	docs/wave222/bbb-1001360d.md	1	0
+bbb	_fupdategamma	UpdateGamma%calibrate=0	0x100e1a64	0x10013543	10015749.c:24	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fupdatenormals	UpdateNormals%mesh	0x100e03ac	0x10007d77	1000bedf.c:60	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fupdateworld	UpdateWorld#elapsed_time=1	0x100e0918	0x1000688f	1000bedf.c:14	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fupper	$Upper$string	0x100e2530	0x1001d790	1001dcab.c:11	docs/wave59/bbb-1001dcab.md	0		1	0
+bbb	_fvectorpitch	#VectorPitch#x#y#z	0x100df6a8	0x1000abe4	1000bedf.c:170	docs/wave24/bbb-1000bedf.md	1	docs/wave180/bbb-1000abe4.md	0	0
+bbb	_fvectoryaw	#VectorYaw#x#y#z	0x100df6bc	0x1000abbc	1000bedf.c:169	docs/wave24/bbb-1000bedf.md	1	docs/wave179/bbb-1000abbc.md	0	0
+bbb	_fvertexblue	#VertexBlue%surface%index	0x100e0064	0x100082e9	1000bedf.c:88	docs/wave24/bbb-1000bedf.md	1	docs/wave183/bbb-100082e9.md	0	0
+bbb	_fvertexcolor	VertexColor%surface%index#red#green#blue	0x100e01ac	0x1000811d	1000bedf.c:76	docs/wave24/bbb-1000bedf.md	1	docs/wave156/bbb-1000811d.md	0	0
+bbb	_fvertexcoords	VertexCoords%surface%index#x#y#z	0x100e01fc	0x100080cb	1000bedf.c:74	docs/wave24/bbb-1000bedf.md	1	docs/wave170/bbb-100080cb.md	1	0
+bbb	_fvertexgreen	#VertexGreen%surface%index	0x100e0080	0x100082c3	1000bedf.c:87	docs/wave24/bbb-1000bedf.md	1	docs/wave180/bbb-100082c3.md	0	0
+bbb	_fvertexnormal	VertexNormal%surface%index#nx#ny#nz	0x100e01d8	0x100080f4	1000bedf.c:75	docs/wave24/bbb-1000bedf.md	1	docs/wave171/bbb-100080f4.md	0	0
+bbb	_fvertexnx	#VertexNX%surface%index	0x100e00e8	0x1000823d	1000bedf.c:83	docs/wave24/bbb-1000bedf.md	1	docs/wave216/bbb-1000823d.md	0	0
+bbb	_fvertexny	#VertexNY%surface%index	0x100e00d0	0x1000825d	1000bedf.c:84	docs/wave24/bbb-1000bedf.md	1	docs/wave216/bbb-1000825d.md	0	0
+bbb	_fvertexnz	#VertexNZ%surface%index	0x100e00b8	0x1000827d	1000bedf.c:85	docs/wave24/bbb-1000bedf.md	1	docs/wave216/bbb-1000827d.md	0	0
+bbb	_fvertexred	#VertexRed%surface%index	0x100e009c	0x1000829d	1000bedf.c:86	docs/wave24/bbb-1000bedf.md	1	docs/wave181/bbb-1000829d.md	0	0
+bbb	_fvertextexcoords	VertexTexCoords%surface%index#u#v#w=1%coord_set=0	0x100e0178	0x10008150	1000bedf.c:77	docs/wave24/bbb-1000bedf.md	1	docs/wave166/bbb-10008150.md	1	0
+bbb	_fvertexu	#VertexU%surface%index%coord_set=0	0x100e0040	0x1000830f	1000bedf.c:89	docs/wave24/bbb-1000bedf.md	1	docs/wave208/bbb-1000830f.md	1	0
+bbb	_fvertexv	#VertexV%surface%index%coord_set=0	0x100e001c	0x100083bc	1000bedf.c:90	docs/wave24/bbb-1000bedf.md	1	docs/wave208/bbb-100083bc.md	1	0
+bbb	_fvertexw	#VertexW%surface%index%coord_set=0	0x100dfff8	0x100083e5	1000bedf.c:91	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fvertexx	#VertexX%surface%index	0x100e0130	0x1000818e	1000bedf.c:80	docs/wave24/bbb-1000bedf.md	1	docs/wave217/bbb-1000818e.md	1	0
+bbb	_fvertexy	#VertexY%surface%index	0x100e0118	0x100081fd	1000bedf.c:81	docs/wave24/bbb-1000bedf.md	1	docs/wave217/bbb-100081fd.md	1	0
+bbb	_fvertexz	#VertexZ%surface%index	0x100e0100	0x1000821d	1000bedf.c:82	docs/wave24/bbb-1000bedf.md	1	docs/wave217/bbb-1000821d.md	1	0
+bbb	_fviewport	Viewport%x%y%width%height	0x100e180c	0x100137fb	10015749.c:49	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fvwait	VWait%frames=1	0x100e19f8	0x1001375b	10015749.c:31	docs/wave25/bbb-10015749.md	1	docs/wave181/bbb-1001375b.md	0	0
+bbb	_fwaitjoy	%WaitJoy%port=0	0x100e0e7c	0x10011d10	10012124.c:27	docs/wave34/bbb-10012124.md	1	docs/wave136/bbb-10011d10.md	0	0
+bbb	_fwaitkey	%WaitKey	0x100e0f98	0x10011b01	10012124.c:8	docs/wave34/bbb-10012124.md	1	docs/wave141/bbb-10011b01.md	0	0
+bbb	_fwaitmouse	%WaitMouse	0x100e0f4c	0x10011b8f	10012124.c:13	docs/wave34/bbb-10012124.md	1	docs/wave158/bbb-10011b8f.md	0	0
+bbb	_fwaittimer	%WaitTimer%timer	0x100de600	0x10003724	100037f3.c:17	docs/wave50/bbb-100037f3.md	1	docs/wave173/bbb-10003724.md	0	0
+bbb	_fwbuffer	WBuffer%enable	0x100e09d0	0x100067be	1000bedf.c:7	docs/wave24/bbb-1000bedf.md	0		0	0
+bbb	_fwindowed3d	%Windowed3D	0x100e1b1c	0x100127db	10015749.c:19	docs/wave25/bbb-10015749.md	1	docs/wave228/bbb-100127db.md	0	0
+bbb	_fwireframe	WireFrame%enable	0x100e0998	0x1000680c	1000bedf.c:10	docs/wave24/bbb-1000bedf.md	0		1	0
+bbb	_fwrite	Write$string	0x100e1140	0x10014be5	10015749.c:108	docs/wave25/bbb-10015749.md	0		0	0
+bbb	_fwritebyte	WriteByte%stream%byte	0x100e2388	0x1001c964	1001cb2d.c:13	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_fwritebytes	%WriteBytes%bank%file%offset%count	0x100e1d08	0x10017ab4	10017bae.c:19	docs/wave58/bbb-10017bae.md	1	docs/wave188/bbb-10017ab4.md	1	0
+bbb	_fwritefile	%WriteFile$filename	0x100e1fd8	0x100186b7	10018bd3.c:7	docs/wave60/bbb-10018bd3.md	0		1	0
+bbb	_fwritefloat	WriteFloat%stream#float	0x100e2344	0x1001c9ae	1001cb2d.c:16	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_fwriteint	WriteInt%stream%int	0x100e235c	0x1001c9ae	1001cb2d.c:15	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_fwriteline	WriteLine%stream$string	0x100e2310	0x1001ca2f	1001cb2d.c:18	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_fwritepixel	WritePixel%x%y%argb%buffer=0	0x100e18f8	0x10013658	10015749.c:43	docs/wave25/bbb-10015749.md	1	docs/wave207/bbb-10013658.md	0	0
+bbb	_fwritepixelfast	WritePixelFast%x%y%argb%buffer=0	0x100e18b8	0x100136aa	10015749.c:45	docs/wave25/bbb-10015749.md	0		1	0
+bbb	_fwriteshort	WriteShort%stream%short	0x100e2370	0x1001c989	1001cb2d.c:14	docs/wave90/bbb-1001cb2d.md	0		1	0
+bbb	_fwritestring	WriteString%stream$string	0x100e2328	0x1001c9d3	1001cb2d.c:17	docs/wave90/bbb-1001cb2d.md	1	docs/wave140/bbb-1001c9d3.md	1	0
+cas	__bbAbs	_bbAbs	0x1010d94c	0x100069f0	10006fa0.c:47	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbArrayBoundsEx	_bbArrayBoundsEx	0x1010dabc	0x10005650	10006fa0.c:21	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbCStrToStr	_bbCStrToStr	0x1010dbf4	0x100092f0	100093c0.c:7	docs/wave197/cas-100093c0.md	1	docs/wave154/cas-100092f0.md	0	0
+cas	__bbCStrType	_bbCStrType	0x1010db7c	0x1012acc0	10006fa0.c:8	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbDebugEnter	_bbDebugEnter	0x1010d5c0	0x10003a00	10003a30.c:21	docs/wave52/cas-10003a30.md	0		0	0
+cas	__bbDebugLeave	_bbDebugLeave	0x1010d5b0	0x10003a20	10003a30.c:22	docs/wave52/cas-10003a30.md	0		0	0
+cas	__bbDebugStmt	_bbDebugStmt	0x1010d5d0	0x100039c0	10003a30.c:20	docs/wave52/cas-10003a30.md	0		0	0
+cas	__bbDimArray	_bbDimArray	0x1010dae0	0x100055d0	10006fa0.c:19	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbFAbs	_bbFAbs	0x1010d934	0x10006a30	10006fa0.c:50	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbFMod	_bbFMod	0x1010d924	0x10006aa0	10006fa0.c:52	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbFPow	_bbFPow	0x1010d91c	0x10006ab0	10006fa0.c:53	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbFSgn	_bbFSgn	0x1010d92c	0x10006a50	10006fa0.c:51	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbFltType	_bbFltType	0x1010db94	0x1012acc8	10006fa0.c:6	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbIntType	_bbIntType	0x1010dba0	0x1012accc	10006fa0.c:5	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbLoadLibs	_bbLoadLibs	0x1010dc14	0x10008fd0	100093c0.c:5	docs/wave197/cas-100093c0.md	1	docs/wave18/cas-10008fd0.md	1	0
+cas	__bbMod	_bbMod	0x1010d93c	0x10006a20	10006fa0.c:49	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbNullObjEx	_bbNullObjEx	0x1010d988	0x100064d0	10006fa0.c:42	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbObjCompare	_bbObjCompare	0x1010da38	0x10005bb0	10006fa0.c:30	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjDelete	_bbObjDelete	0x1010da78	0x10005790	10006fa0.c:26	docs/wave19/cas-10006fa0.md	1	docs/wave18/cas-10005790.md	1	0
+cas	__bbObjDeleteEach	_bbObjDeleteEach	0x1010da64	0x10005ae0	10006fa0.c:27	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjEachFirst	_bbObjEachFirst	0x1010d9d8	0x10005d30	10006fa0.c:37	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjEachNext	_bbObjEachNext	0x1010d9c8	0x10005db0	10006fa0.c:38	docs/wave19/cas-10006fa0.md	1	docs/wave60/cas-10005db0.md	1	0
+cas	__bbObjFirst	_bbObjFirst	0x1010da14	0x10005c50	10006fa0.c:33	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjFromHandle	_bbObjFromHandle	0x1010d998	0x10006460	10006fa0.c:41	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjInsAfter	_bbObjInsAfter	0x1010d9e8	0x10005cf0	10006fa0.c:36	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbObjInsBefore	_bbObjInsBefore	0x1010d9f8	0x10005cb0	10006fa0.c:35	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjLast	_bbObjLast	0x1010da08	0x10005c80	10006fa0.c:34	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjNew	_bbObjNew	0x1010da88	0x10005680	10006fa0.c:25	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjNext	_bbObjNext	0x1010da2c	0x10005bf0	10006fa0.c:31	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjPrev	_bbObjPrev	0x1010da20	0x10005c20	10006fa0.c:32	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjRelease	_bbObjRelease	0x1010da54	0x10005b10	10006fa0.c:28	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjStore	_bbObjStore	0x1010da48	0x10005b50	10006fa0.c:29	docs/wave19/cas-10006fa0.md	1	docs/wave99/cas-10005b50.md	1	0
+cas	__bbObjToHandle	_bbObjToHandle	0x1010d9ac	0x10006380	10006fa0.c:40	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbObjToStr	_bbObjToStr	0x1010d9bc	0x10005e30	10006fa0.c:39	docs/wave19/cas-10006fa0.md	1	docs/wave11/cas-10005e30.md	0	0
+cas	__bbReadFloat	_bbReadFloat	0x1010d960	0x100065e0	10006fa0.c:45	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbReadInt	_bbReadInt	0x1010d970	0x10006510	10006fa0.c:44	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbReadStr	_bbReadStr	0x1010d954	0x100066a0	10006fa0.c:46	docs/wave19/cas-10006fa0.md	1	docs/wave14/cas-100066a0.md	1	0
+cas	__bbRestore	_bbRestore	0x1010d97c	0x10006500	10006fa0.c:43	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbSgn	_bbSgn	0x1010d944	0x10006a00	10006fa0.c:48	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbStrCompare	_bbStrCompare	0x1010db44	0x10004dc0	10006fa0.c:12	docs/wave19/cas-10006fa0.md	1	docs/wave23/cas-10004dc0.md	1	0
+cas	__bbStrConcat	_bbStrConcat	0x1010db34	0x10004cc0	10006fa0.c:13	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbStrConst	_bbStrConst	0x1010daec	0x100051b0	10006fa0.c:18	docs/wave19/cas-10006fa0.md	1	docs/wave16/cas-100051b0.md	1	0
+cas	__bbStrFromFloat	_bbStrFromFloat	0x1010daf8	0x10005080	10006fa0.c:17	docs/wave19/cas-10006fa0.md	1	docs/wave15/cas-10005080.md	1	0
+cas	__bbStrFromInt	_bbStrFromInt	0x1010db18	0x10004ef0	10006fa0.c:15	docs/wave19/cas-10006fa0.md	1	docs/wave15/cas-10004ef0.md	1	0
+cas	__bbStrLoad	_bbStrLoad	0x1010db70	0x10004a70	10006fa0.c:9	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbStrRelease	_bbStrRelease	0x1010db60	0x10004c10	10006fa0.c:10	docs/wave19/cas-10006fa0.md	1	docs/wave154/cas-10004c10.md	1	0
+cas	__bbStrStore	_bbStrStore	0x1010db54	0x10004c60	10006fa0.c:11	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbStrToCStr	_bbStrToCStr	0x1010dc04	0x10009260	100093c0.c:6	docs/wave197/cas-100093c0.md	0		0	0
+cas	__bbStrToFloat	_bbStrToFloat	0x1010db08	0x10005020	10006fa0.c:16	docs/wave19/cas-10006fa0.md	1	docs/wave137/cas-10005020.md	1	0
+cas	__bbStrToInt	_bbStrToInt	0x1010db28	0x10004e90	10006fa0.c:14	docs/wave19/cas-10006fa0.md	1	docs/wave138/cas-10004e90.md	1	0
+cas	__bbStrType	_bbStrType	0x1010db88	0x1012acc4	10006fa0.c:7	docs/wave19/cas-10006fa0.md	0		1	0
+cas	__bbUndimArray	_bbUndimArray	0x1010dad0	0x100054e0	10006fa0.c:20	docs/wave19/cas-10006fa0.md	1	docs/wave23/cas-100054e0.md	1	0
+cas	__bbVecAlloc	_bbVecAlloc	0x1010dab0	0x10005380	10006fa0.c:22	docs/wave19/cas-10006fa0.md	1	docs/wave149/cas-10005380.md	1	0
+cas	__bbVecBoundsEx	_bbVecBoundsEx	0x1010da94	0x100054b0	10006fa0.c:24	docs/wave19/cas-10006fa0.md	0		0	0
+cas	__bbVecFree	_bbVecFree	0x1010daa4	0x100053c0	10006fa0.c:23	docs/wave19/cas-10006fa0.md	0		1	0
+cas	_faccepttcpstream	%AcceptTCPStream%tcp_server	0x101112dc	0x10032f70	10033540.c:21	docs/wave52/cas-10033540.md	0		1	0
+cas	_facos	#ACos#float	0x10111880	0x10038930	10038b90.c:9	docs/wave90/cas-10038b90.md	0		1	0
+cas	_factivetextures	%ActiveTextures	0x1010fa98	0x1001a3c0	1001aca0.c:20	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_faddanimseq	%AddAnimSeq%entity%length	0x1010e298	0x100157f0	1001aca0.c:213	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_faddmesh	AddMesh%source_mesh%dest_mesh	0x1010f530	0x1000d930	1001aca0.c:65	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_faddtriangle	%AddTriangle%surface%v0%v1%v2	0x1010f35c	0x1000ea40	1001aca0.c:81	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_faddvertex	%AddVertex%surface#x#y#z#u=0#v=0#w=1	0x1010f37c	0x1000e980	1001aca0.c:80	docs/wave24/cas-1001aca0.md	1	docs/wave90/cas-1000e980.md	1	0
+cas	_faligntovector	AlignToVector%entity#vector_x#vector_y#vector_z%axis#rate=1	0x1010e348	0x100198a0	1001aca0.c:209	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fambientlight	AmbientLight#red#green#blue	0x1010fb5c	0x10009de0	1001aca0.c:13	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fanimate	Animate%entity%mode=1#speed=1%sequence=0#transition=0	0x1010e2ec	0x10015430	1001aca0.c:211	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fanimatemd2	AnimateMD2%md2%mode=1#speed=1%first_frame=0%last_frame=9999#transition=0	0x1010ec5c	0x10012850	1001aca0.c:143	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fanimating	%Animating%entity	0x1010e210	0x10015be0	1001aca0.c:218	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fanimlength	%AnimLength%entity	0x1010e224	0x10015b00	1001aca0.c:217	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fanimseq	%AnimSeq%entity	0x1010e24c	0x10015940	1001aca0.c:215	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fanimtime	#AnimTime%entity	0x1010e238	0x10015a20	1001aca0.c:216	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fantialias	AntiAlias%enable	0x1010fb8c	0x10009d20	1001aca0.c:11	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fapptitle	"AppTitle$title$close_prompt="""""	0x1010d6c4	0x100033a0	10003a30.c:7	docs/wave52/cas-10003a30.md	0		1	0
+cas	_fasc	%Asc$string	0x101116d0	0x100383d0	10038600.c:17	docs/wave62/cas-10038600.md	1	docs/wave59/cas-100383d0.md	1	0
+cas	_fasin	#ASin#float	0x1011188c	0x10038910	10038b90.c:8	docs/wave90/cas-10038b90.md	0		0	0
+cas	_fatan	#ATan#float	0x10111874	0x10038950	10038b90.c:10	docs/wave90/cas-10038b90.md	0		0	0
+cas	_fatan2	#ATan2#floata#floatb	0x1011185c	0x10038970	10038b90.c:11	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fautomidhandle	AutoMidHandle%enable	0x10110550	0x10027b60	10029e60.c:93	docs/wave27/cas-10029e60.md	0		0	0
+cas	_favailvidmem	%AvailVidMem	0x10110d94	0x10024060	10029e60.c:13	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fbackbuffer	%BackBuffer	0x10110c14	0x10025740	10029e60.c:29	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fbanksize	%BankSize%bank	0x10111074	0x1002d530	1002e4a0.c:7	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fbin	$Bin%value	0x101116ac	0x10038350	10038600.c:20	docs/wave62/cas-10038600.md	0		0	0
+cas	_fbrushalpha	BrushAlpha%brush#alpha	0x1010f7b0	0x1000b4f0	1001aca0.c:44	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fbrushblend	BrushBlend%brush%blend	0x1010f72c	0x1000b920	1001aca0.c:48	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fbrushcolor	BrushColor%brush#red#green#blue	0x1010f7c8	0x1000b420	1001aca0.c:43	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fbrushfx	BrushFX%brush%fx	0x1010f718	0x1000b9c0	1001aca0.c:49	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fbrushshininess	BrushShininess%brush#shininess	0x1010f790	0x1000b590	1001aca0.c:45	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fbrushtexture	BrushTexture%brush%texture%frame=0%index=0	0x1010f764	0x1000b630	1001aca0.c:46	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fbspambientlight	BSPAmbientLight%bsp#red#green#blue	0x1010ebb8	0x10012eb0	1001aca0.c:149	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fbsplighting	BSPLighting%bsp%use_lightmaps	0x1010ebdc	0x10012fc0	1001aca0.c:148	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcalldll	%CallDLL$dll_name$func_name%in_bank=0%out_bank=0	0x10110ed4	0x1002e1b0	1002e4a0.c:20	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fcameraclscolor	CameraClsColor%camera#red#green#blue	0x1010f074	0x1000fa50	1001aca0.c:105	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcameraclsmode	CameraClsMode%camera%cls_color%cls_zbuffer	0x1010f048	0x1000fb50	1001aca0.c:106	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcamerafogcolor	CameraFogColor%camera#red#green#blue	0x1010efdc	0x1000ff00	1001aca0.c:109	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcamerafogmode	CameraFogMode%camera%mode	0x1010efa0	0x10010000	1001aca0.c:111	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcamerafogrange	CameraFogRange%camera#near#far	0x1010efbc	0x1000fe10	1001aca0.c:110	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcamerapick	%CameraPick%camera#viewport_x#viewport_y	0x1010eeb0	0x100105b0	1001aca0.c:120	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcameraproject	CameraProject%camera#x#y#z	0x1010ef84	0x100100e0	1001aca0.c:112	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcameraprojmode	CameraProjMode%camera%mode	0x1010f02c	0x1000fc40	1001aca0.c:107	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcamerarange	CameraRange%camera#near#far	0x1010f09c	0x1000f960	1001aca0.c:104	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcameraviewport	CameraViewport%camera%x%y%width%height	0x1010f004	0x1000fd20	1001aca0.c:108	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcamerazoom	CameraZoom%camera#zoom	0x1010f0b8	0x1000f880	1001aca0.c:103	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcaptureworld	CaptureWorld	0x1010fae8	0x10009f70	1001aca0.c:17	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fceil	#Ceil#float	0x10111834	0x100389c0	10038b90.c:14	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fchangedir	ChangeDir$dir	0x1011113c	0x1002f7f0	1002fd20.c:15	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fchannelpan	ChannelPan%channel#pan	0x1010fdf4	0x10022800	100228a0.c:19	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fchannelpitch	ChannelPitch%channel%pitch	0x1010fe2c	0x100227c0	100228a0.c:17	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fchannelplaying	%ChannelPlaying%channel	0x1010fddc	0x10022820	100228a0.c:20	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fchannelvolume	ChannelVolume%channel#volume	0x1010fe0c	0x100227e0	100228a0.c:18	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fchr	$Chr%ascii	0x101116dc	0x100381e0	10038600.c:16	docs/wave62/cas-10038600.md	1	docs/wave51/cas-100381e0.md	1	0
+cas	_fclearcollisions	ClearCollisions	0x1010fb4c	0x10009e60	1001aca0.c:14	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fclearsurface	ClearSurface%surface%clear_vertices=1%clear_triangles=1	0x1010f3c0	0x1000e8d0	1001aca0.c:78	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcleartexturefilters	ClearTextureFilters	0x1010f880	0x1000aed0	1001aca0.c:38	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fclearworld	ClearWorld%entities=1%brushes=1%textures=1	0x1010faa8	0x1001a170	1001aca0.c:19	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fclosedir	CloseDir%dir	0x10111168	0x1002f630	1002fd20.c:12	docs/wave64/cas-1002fd20.md	0		0	0
+cas	_fclosefile	CloseFile%file_stream	0x101111c0	0x1002f3c0	1002fd20.c:8	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fclosemovie	CloseMovie%movie	0x101107a8	0x100261f0	10029e60.c:75	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fclosetcpserver	CloseTCPServer%tcp_server	0x101112f8	0x10032e60	10033540.c:20	docs/wave52/cas-10033540.md	0		1	0
+cas	_fclosetcpstream	CloseTCPStream%tcp_stream	0x1011132c	0x10032a90	10033540.c:18	docs/wave52/cas-10033540.md	0		1	0
+cas	_fcloseudpstream	CloseUDPStream%udp_stream	0x1011143c	0x10031e90	10033540.c:9	docs/wave52/cas-10033540.md	0		1	0
+cas	_fcls	Cls	0x10110994	0x10025cd0	10029e60.c:57	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fclscolor	ClsColor%red%green%blue	0x101109a8	0x10025c40	10029e60.c:55	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fcollisionentity	%CollisionEntity%entity%collision_index	0x1010e4f4	0x10018820	1001aca0.c:199	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcollisionnx	#CollisionNX%entity%collision_index	0x1010e58c	0x10018460	1001aca0.c:195	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcollisionny	#CollisionNY%entity%collision_index	0x1010e568	0x10018550	1001aca0.c:196	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcollisionnz	#CollisionNZ%entity%collision_index	0x1010e544	0x10018640	1001aca0.c:197	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcollisions	Collisions%source_type%destination_type%method%response	0x1010fb14	0x10009eb0	1001aca0.c:15	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcollisionsurface	%CollisionSurface%entity%collision_index	0x1010e4c8	0x10018910	1001aca0.c:200	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcollisiontime	#CollisionTime%entity%collision_index	0x1010e51c	0x10018730	1001aca0.c:198	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcollisiontriangle	%CollisionTriangle%entity%collision_index	0x1010e49c	0x10018a00	1001aca0.c:201	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcollisionx	#CollisionX%entity%collision_index	0x1010e5f8	0x10018190	1001aca0.c:192	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcollisiony	#CollisionY%entity%collision_index	0x1010e5d4	0x10018280	1001aca0.c:193	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcollisionz	#CollisionZ%entity%collision_index	0x1010e5b0	0x10018370	1001aca0.c:194	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcolor	Color%red%green%blue	0x101109f4	0x10025b80	10029e60.c:50	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fcolorblue	%ColorBlue	0x101109c0	0x10025c20	10029e60.c:54	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcolorgreen	%ColorGreen	0x101109cc	0x10025c00	10029e60.c:53	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcolorred	%ColorRed	0x101109d8	0x10025be0	10029e60.c:52	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcommandline	$CommandLine	0x1010d66c	0x10003600	10003a30.c:12	docs/wave52/cas-10003a30.md	1	docs/wave98/cas-10003600.md	1	0
+cas	_fcopybank	CopyBank%src_bank%src_offset%dest_bank%dest_offset%count	0x10111020	0x1002d6f0	1002e4a0.c:9	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fcopyentity	%CopyEntity%entity%parent=0	0x1010e960	0x100145e0	1001aca0.c:164	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcopyfile	CopyFile$file$to	0x101110e8	0x1002f9f0	1002fd20.c:20	docs/wave64/cas-1002fd20.md	1	docs/wave51/cas-1002f9f0.md	0	0
+cas	_fcopyimage	%CopyImage%image	0x10110780	0x100263e0	10029e60.c:77	docs/wave27/cas-10029e60.md	1	docs/wave34/cas-100263e0.md	1	0
+cas	_fcopymesh	%CopyMesh%mesh%parent=0	0x1010f608	0x1000ca70	1001aca0.c:58	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcopypixel	CopyPixel%src_x%src_y%src_buffer%dest_x%dest_y%dest_buffer=0	0x10110a78	0x10025990	10029e60.c:46	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcopypixelfast	CopyPixelFast%src_x%src_y%src_buffer%dest_x%dest_y%dest_buffer=0	0x10110a34	0x100259d0	10029e60.c:47	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcopyrect	CopyRect%source_x%source_y%width%height%dest_x%dest_y%src_buffer=0%dest_buffer=0	0x101108bc	0x10025e10	10029e60.c:63	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fcopystream	CopyStream%src_stream%dest_stream%buffer_size=16384	0x101114dc	0x100368d0	10036aa0.c:19	docs/wave90/cas-10036aa0.md	0		0	0
+cas	_fcos	#Cos#degrees	0x101118a8	0x100388e0	10038b90.c:6	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fcountchildren	%CountChildren%entity	0x1010e1d4	0x10014dd0	1001aca0.c:220	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcountcollisions	%CountCollisions%entity	0x1010e61c	0x100180a0	1001aca0.c:191	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcountgfxdrivers	%CountGfxDrivers	0x10110e40	0x10023930	10029e60.c:5	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fcountgfxmodes	%CountGfxModes	0x10110e04	0x10023ae0	10029e60.c:8	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcountgfxmodes3d	%CountGfxModes3D	0x10110d5c	0x10023e60	10029e60.c:16	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fcounthostips	%CountHostIPs$host_name	0x10111484	0x10031b10	10033540.c:6	docs/wave52/cas-10033540.md	0		1	0
+cas	_fcountsurfaces	%CountSurfaces%mesh	0x1010f480	0x1000e0f0	1001aca0.c:72	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcounttriangles	%CountTriangles%surface	0x1010f27c	0x1000ecf0	1001aca0.c:87	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcountvertices	%CountVertices%surface	0x1010f294	0x1000ecd0	1001aca0.c:86	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcreatebank	%CreateBank%size=0	0x10111094	0x1002d2c0	1002e4a0.c:5	docs/wave62/cas-1002e4a0.md	1	docs/wave23/cas-1002d2c0.md	1	0
+cas	_fcreatebrush	%CreateBrush#red=255#green=255#blue=255	0x1010f82c	0x1000af90	1001aca0.c:40	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcreatecamera	%CreateCamera%parent=0	0x1010f0d0	0x1000f6b0	1001aca0.c:102	docs/wave24/cas-1001aca0.md	1	docs/wave22/cas-1000f6b0.md	1	0
+cas	_fcreatecone	%CreateCone%segments=8%solid=1%parent=0	0x1010f620	0x1000c8b0	1001aca0.c:57	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcreatecube	%CreateCube%parent=0	0x1010f698	0x1000c3a0	1001aca0.c:54	docs/wave24/cas-1001aca0.md	1	docs/wave23/cas-1000c3a0.md	1	0
+cas	_fcreatecylinder	%CreateCylinder%segments=8%solid=1%parent=0	0x1010f648	0x1000c6f0	1001aca0.c:56	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fcreatedir	CreateDir$dir	0x1011112c	0x1002f820	1002fd20.c:16	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fcreateimage	%CreateImage%width%height%frames=1	0x1011075c	0x10026650	10029e60.c:78	docs/wave27/cas-10029e60.md	1	docs/wave40/cas-10026650.md	1	0
+cas	_fcreatelight	%CreateLight%type=1%parent=0	0x1010ee0c	0x10011480	1001aca0.c:131	docs/wave24/cas-1001aca0.md	1	docs/wave23/cas-10011480.md	1	0
+cas	_fcreatelistener	%CreateListener%parent#rolloff_factor=1#doppler_scale=1#distance_scale=1	0x1010e994	0x10014300	1001aca0.c:162	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcreatemesh	%CreateMesh%parent=0	0x1010f6b0	0x1000ba60	1001aca0.c:53	docs/wave24/cas-1001aca0.md	1	docs/wave23/cas-1000ba60.md	1	0
+cas	_fcreatemirror	%CreateMirror%parent=0	0x1010eba0	0x10012320	1001aca0.c:150	docs/wave24/cas-1001aca0.md	1	docs/wave23/cas-10012320.md	1	0
+cas	_fcreatenetplayer	%CreateNetPlayer$name	0x1010fce4	0x100208c0	1001fd60.c:9	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fcreatepivot	%CreatePivot%parent=0	0x1010ed8c	0x10011970	1001aca0.c:135	docs/wave24/cas-1001aca0.md	1	docs/wave23/cas-10011970.md	1	0
+cas	_fcreateplane	%CreatePlane%segments=1%parent=0	0x1010eb7c	0x100124c0	1001aca0.c:151	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcreatesphere	%CreateSphere%segments=8%parent=0	0x1010f674	0x1000c530	1001aca0.c:55	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fcreatesprite	%CreateSprite%parent=0	0x1010ed74	0x10011b10	1001aca0.c:136	docs/wave24/cas-1001aca0.md	1	docs/wave23/cas-10011b10.md	1	0
+cas	_fcreatesurface	%CreateSurface%mesh%brush=0	0x1010f444	0x1000e430	1001aca0.c:74	docs/wave24/cas-1001aca0.md	1	docs/wave40/cas-1000e430.md	1	0
+cas	_fcreatetcpserver	%CreateTCPServer%port	0x10111314	0x10032bf0	10033540.c:19	docs/wave52/cas-10033540.md	0		1	0
+cas	_fcreateterrain	%CreateTerrain%grid_size%parent=0	0x1010eb58	0x100130d0	1001aca0.c:152	docs/wave24/cas-1001aca0.md	1	docs/wave22/cas-100130d0.md	0	0
+cas	_fcreatetexture	%CreateTexture%width%height%flags=0%frames=1	0x1010fa48	0x1000a460	1001aca0.c:23	docs/wave24/cas-1001aca0.md	1	docs/wave16/cas-1000a460.md	1	0
+cas	_fcreatetimer	%CreateTimer%hertz	0x1010d614	0x10003900	10003a30.c:16	docs/wave52/cas-10003a30.md	0		0	0
+cas	_fcreateudpstream	%CreateUDPStream%port=0	0x10111458	0x10031c40	10033540.c:8	docs/wave52/cas-10033540.md	0		1	0
+cas	_fcurrentdate	$CurrentDate	0x1011169c	0x100384c0	10038600.c:21	docs/wave62/cas-10038600.md	1	docs/wave125/cas-100384c0.md	1	0
+cas	_fcurrentdir	$CurrentDir	0x1011114c	0x1002f740	1002fd20.c:14	docs/wave64/cas-1002fd20.md	1	docs/wave98/cas-1002f740.md	1	0
+cas	_fcurrenttime	$CurrentTime	0x1011168c	0x10038560	10038600.c:22	docs/wave62/cas-10038600.md	1	docs/wave125/cas-10038560.md	1	0
+cas	_fdebuglog	DebugLog$text	0x1010d5e0	0x10003980	10003a30.c:19	docs/wave52/cas-10003a30.md	1	docs/wave180/cas-10003980.md	1	0
+cas	_fdelay	Delay%millisecs	0x1010d688	0x100035c0	10003a30.c:10	docs/wave52/cas-10003a30.md	0		1	0
+cas	_fdeletedir	DeleteDir$dir	0x1011111c	0x1002f850	1002fd20.c:17	docs/wave64/cas-1002fd20.md	0		0	0
+cas	_fdeletefile	DeleteFile$file	0x101110d8	0x1002fb20	1002fd20.c:21	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fdeletenetplayer	DeleteNetPlayer%player	0x1010fccc	0x10020b70	1001fd60.c:10	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fdeltapitch	#DeltaPitch%src_entity%dest_entity	0x1010e79c	0x10017780	1001aca0.c:180	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fdeltayaw	#DeltaYaw%src_entity%dest_entity	0x1010e778	0x100176e0	1001aca0.c:181	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fdirectinputenabled	%DirectInputEnabled	0x1010ff4c	0x10023570	10023580.c:45	docs/wave40/cas-10023580.md	0		0	0
+cas	_fdither	Dither%enable	0x1010fba0	0x10009cc0	1001aca0.c:10	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fdottedip	$DottedIP%IP	0x1011149c	0x10032450	10033540.c:5	docs/wave52/cas-10033540.md	1	docs/wave35/cas-10032450.md	1	0
+cas	_fdrawblock	DrawBlock%image%x%y%frame=0	0x10110680	0x10027250	10029e60.c:85	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fdrawblockrect	DrawBlockRect%image%x%y%rect_x%rect_y%rect_width%rect_height%frame=0	0x101105b0	0x100277c0	10029e60.c:89	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fdrawimage	DrawImage%image%x%y%frame=0	0x1011069c	0x10027140	10029e60.c:84	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fdrawimagerect	DrawImageRect%image%x%y%rect_x%rect_y%rect_width%rect_height%frame=0	0x101105f8	0x100276b0	10029e60.c:88	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fdrawmovie	%DrawMovie%movie%x=0%y=0%w=-1%h=-1	0x101107f8	0x10026150	10029e60.c:71	docs/wave27/cas-10029e60.md	0		1	0
+cas	_femitsound	%EmitSound%sound%entity	0x1010e97c	0x100144d0	1001aca0.c:163	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fenabledirectinput	EnableDirectInput%enable	0x1010ff60	0x10023550	10023580.c:44	docs/wave40/cas-10023580.md	0		0	0
+cas	_fend	End	0x1010d6ec	0x10003340	10003a30.c:5	docs/wave52/cas-10003a30.md	0		1	0
+cas	_fendgraphics	EndGraphics	0x10110cc0	0x10025380	10029e60.c:22	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fentityalpha	EntityAlpha%entity#alpha	0x1010e148	0x10015f10	1001aca0.c:225	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityautofade	EntityAutoFade%entity#near#far	0x1010e0a4	0x100163f0	1001aca0.c:230	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fentityblend	EntityBlend%entity%blend	0x1010e0d8	0x10016230	1001aca0.c:228	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitybox	EntityBox%entity#x#y#z#width#height#depth	0x1010e684	0x10017e30	1001aca0.c:188	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityclass	$EntityClass%entity	0x1010e00c	0x10019fc0	1001aca0.c:237	docs/wave24/cas-1001aca0.md	1	docs/wave17/cas-10019fc0.md	1	0
+cas	_fentitycollided	%EntityCollided%entity%type	0x1010e634	0x10017fa0	1001aca0.c:190	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitycolor	EntityColor%entity#red#green#blue	0x1010e164	0x10015e10	1001aca0.c:224	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitydistance	#EntityDistance%source_entity%destination_entity	0x1010e650	0x10018b00	1001aca0.c:189	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityfx	EntityFX%entity%fx	0x1010e0c4	0x10016310	1001aca0.c:229	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityinview	%EntityInView%entity%camera	0x1010ef44	0x10010d80	1001aca0.c:116	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityname	$EntityName%entity	0x1010e020	0x10019e90	1001aca0.c:236	docs/wave24/cas-1001aca0.md	1	docs/wave50/cas-10019e90.md	1	0
+cas	_fentityorder	EntityOrder%entity%order	0x1010e088	0x100164d0	1001aca0.c:231	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityparent	EntityParent%entity%parent%global=1	0x1010e1ec	0x10014c20	1001aca0.c:219	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitypick	%EntityPick%entity#range	0x1010ef00	0x10010ac0	1001aca0.c:118	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fentitypickmode	EntityPickMode%entity%pick_geometry%obscurer=1	0x1010e704	0x10017ad0	1001aca0.c:184	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitypitch	#EntityPitch%entity%global=0	0x1010e8ec	0x100167d0	1001aca0.c:168	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityradius	EntityRadius%entity#x_radius#y_radius=0	0x1010e6b0	0x10017d30	1001aca0.c:187	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityroll	#EntityRoll%entity%global=0	0x1010e8b4	0x100169d0	1001aca0.c:170	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityshininess	EntityShininess%entity#shininess	0x1010e124	0x10015ff0	1001aca0.c:226	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitytexture	EntityTexture%entity%texture%frame=0%index=0	0x1010e0f4	0x100160d0	1001aca0.c:227	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentitytype	EntityType%entity%collision_type%recursive=0	0x1010e734	0x10017930	1001aca0.c:183	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityvisible	%EntityVisible%src_entity%dest_entity	0x1010ef1c	0x10010be0	1001aca0.c:117	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityx	#EntityX%entity%global=0	0x1010e944	0x100165c0	1001aca0.c:165	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityy	#EntityY%entity%global=0	0x1010e928	0x10016670	1001aca0.c:166	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityyaw	#EntityYaw%entity%global=0	0x1010e8d0	0x100168e0	1001aca0.c:169	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fentityz	#EntityZ%entity%global=0	0x1010e90c	0x10016720	1001aca0.c:167	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_feof	%Eof%stream	0x10111628	0x10035d50	10036aa0.c:5	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_fexecfile	ExecFile$command	0x1010d698	0x100034f0	10003a30.c:9	docs/wave52/cas-10003a30.md	1	docs/wave61/cas-100034f0.md	1	0
+cas	_fexp	#Exp#float	0x10111828	0x100389e0	10038b90.c:15	docs/wave90/cas-10038b90.md	0		0	0
+cas	_fextractanimseq	%ExtractAnimSeq%entity%first_frame%last_frame%anim_seq=0	0x1010e25c	0x100156e0	1001aca0.c:214	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ffilepos	%FilePos%file_stream	0x101111a8	0x1002f520	1002fd20.c:9	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_ffilesize	%FileSize$file	0x1011110c	0x1002f940	1002fd20.c:18	docs/wave64/cas-1002fd20.md	1	docs/wave94/cas-1002f940.md	1	0
+cas	_ffiletype	%FileType$file	0x101110fc	0x1002f880	1002fd20.c:19	docs/wave64/cas-1002fd20.md	1	docs/wave90/cas-1002f880.md	1	0
+cas	_ffindchild	%FindChild%entity$name	0x1010e1a4	0x10014f50	1001aca0.c:222	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ffindsurface	%FindSurface%mesh%brush	0x1010f3f8	0x1000e2e0	1001aca0.c:77	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_ffitmesh	FitMesh%mesh#x#y#z#width#height#depth%uniform=0	0x1010f578	0x1000d390	1001aca0.c:62	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fflip	Flip%vwait=1	0x10110be8	0x10025a60	10029e60.c:32	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fflipmesh	FlipMesh%mesh	0x1010f568	0x1000d700	1001aca0.c:63	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ffloor	#Floor#float	0x10111840	0x100389a0	10038b90.c:13	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fflushjoy	FlushJoy	0x1010ff7c	0x10023520	10023580.c:43	docs/wave40/cas-10023580.md	0		0	0
+cas	_fflushkeys	FlushKeys	0x1011018c	0x10022dc0	10023580.c:9	docs/wave40/cas-10023580.md	0		1	0
+cas	_fflushmouse	FlushMouse	0x101100ec	0x10022f70	10023580.c:21	docs/wave40/cas-10023580.md	0		1	0
+cas	_ffontheight	%FontHeight	0x10110858	0x10026030	10029e60.c:67	docs/wave27/cas-10029e60.md	0		1	0
+cas	_ffontwidth	%FontWidth	0x10110864	0x10026020	10029e60.c:66	docs/wave27/cas-10029e60.md	0		1	0
+cas	_ffreebank	FreeBank%bank	0x10111084	0x1002d410	1002e4a0.c:6	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_ffreebrush	FreeBrush%brush	0x1010f7e8	0x1000b300	1001aca0.c:42	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ffreeentity	FreeEntity%entity	0x1010e04c	0x100147d0	1001aca0.c:234	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ffreefont	FreeFont%font	0x10110870	0x10025f50	10029e60.c:65	docs/wave27/cas-10029e60.md	0		1	0
+cas	_ffreeimage	FreeImage%image	0x10110714	0x10026b80	10029e60.c:80	docs/wave27/cas-10029e60.md	1	docs/wave14/cas-10026b80.md	1	0
+cas	_ffreesound	FreeSound%sound	0x1010ff28	0x10022470	100228a0.c:6	docs/wave61/cas-100228a0.md	0		1	0
+cas	_ffreetexture	FreeTexture%texture	0x1010f9e0	0x1000a5d0	1001aca0.c:26	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ffreetimer	FreeTimer%timer	0x1010d5f0	0x10003960	10003a30.c:18	docs/wave52/cas-10003a30.md	0		0	0
+cas	_ffrontbuffer	%FrontBuffer	0x10110c20	0x10025730	10029e60.c:28	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fgammablue	#GammaBlue%blue	0x10110c30	0x10025700	10029e60.c:27	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgammagreen	#GammaGreen%green	0x10110c40	0x100256d0	10029e60.c:26	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgammared	#GammaRed%red	0x10110c54	0x100256a0	10029e60.c:25	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgetbrushtexture	%GetBrushTexture%brush%index=0	0x1010f744	0x1000b760	1001aca0.c:47	docs/wave24/cas-1001aca0.md	1	docs/wave17/cas-1000b760.md	1	0
+cas	_fgetchild	%GetChild%entity%index	0x1010e1bc	0x10014e90	1001aca0.c:221	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fgetcolor	GetColor%x%y	0x101109e4	0x10025bb0	10029e60.c:51	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgetentitybrush	%GetEntityBrush%entity	0x1010f410	0x1000e6e0	1001aca0.c:76	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fgetentitytype	%GetEntityType%entity	0x1010e6d8	0x10017c50	1001aca0.c:186	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fgetenv	$GetEnv$env_var	0x1010d640	0x10003770	10003a30.c:14	docs/wave52/cas-10003a30.md	0		0	0
+cas	_fgetjoy	%GetJoy%port=0	0x1011008c	0x10023050	10023580.c:26	docs/wave40/cas-10023580.md	0		0	0
+cas	_fgetkey	%GetKey	0x101101a4	0x10022d30	10023580.c:7	docs/wave40/cas-10023580.md	0		1	0
+cas	_fgetmatelement	#GetMatElement%entity%row%column	0x1010e890	0x10016b80	1001aca0.c:171	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fgetmouse	%GetMouse	0x10110158	0x10022e10	10023580.c:12	docs/wave40/cas-10023580.md	0		0	0
+cas	_fgetparent	%GetParent%entity	0x1010e6f0	0x10017bb0	1001aca0.c:185	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fgetsurface	%GetSurface%mesh%surface_index	0x1010f460	0x1000e1e0	1001aca0.c:73	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fgetsurfacebrush	%GetSurfaceBrush%surface	0x1010f428	0x1000e5e0	1001aca0.c:75	docs/wave24/cas-1001aca0.md	1	docs/wave56/cas-1000e5e0.md	1	0
+cas	_fgfxdriver3d	%GfxDriver3D%driver	0x10110d70	0x10023d80	10029e60.c:15	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgfxdrivercaps3d	%GfxDriverCaps3D	0x1010fbc0	0x10009bb0	1001aca0.c:8	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fgfxdrivername	$GfxDriverName%driver	0x10110e28	0x10023940	10029e60.c:6	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fgfxmode3d	%GfxMode3D%mode	0x10110d28	0x10023fc0	10029e60.c:18	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgfxmode3dexists	%GfxMode3DExists%width%height%depth	0x10110d38	0x10023f30	10029e60.c:17	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fgfxmodedepth	%GfxModeDepth%mode	0x10110da4	0x10023c80	10029e60.c:12	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgfxmodeexists	%GfxModeExists%width%height%depth	0x10110de0	0x10023cf0	10029e60.c:9	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgfxmodeheight	%GfxModeHeight%mode	0x10110db8	0x10023c10	10029e60.c:11	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgfxmodewidth	%GfxModeWidth%mode	0x10110dcc	0x10023ba0	10029e60.c:10	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgrabimage	GrabImage%image%x%y%frame=0	0x101106d4	0x10026f00	10029e60.c:82	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fgraphics	Graphics%width%height%depth=0%mode=0	0x10110cf4	0x10024ed0	10029e60.c:20	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fgraphics3d	Graphics3D%width%height%depth=0%mode=0	0x10110ccc	0x10025110	10029e60.c:21	docs/wave27/cas-10029e60.md	1	docs/wave11/cas-10025110.md	1	0
+cas	_fgraphicsbuffer	%GraphicsBuffer	0x10110b94	0x10024140	10029e60.c:37	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgraphicsdepth	%GraphicsDepth	0x10110bb8	0x10025b20	10029e60.c:35	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fgraphicsheight	%GraphicsHeight	0x10110bc8	0x10025b10	10029e60.c:34	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fgraphicswidth	%GraphicsWidth	0x10110bd8	0x10025b00	10029e60.c:33	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fhandleimage	HandleImage%image%x%y	0x10110578	0x100279b0	10029e60.c:91	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fhandlesprite	HandleSprite%sprite#x_handle#y_handle	0x1010ece0	0x10012100	1001aca0.c:140	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fhex	$Hex%value	0x101116b8	0x100382c0	10038600.c:19	docs/wave62/cas-10038600.md	0		1	0
+cas	_fhideentity	HideEntity%entity	0x1010e074	0x10014ad0	1001aca0.c:232	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fhidepointer	HidePointer	0x101102f8	0x10029a80	10029e60.c:113	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fhostip	%HostIP%host_index	0x10111470	0x10031bd0	10033540.c:7	docs/wave52/cas-10033540.md	0		1	0
+cas	_fhostnetgame	%HostNetGame$game_name	0x1010fd2c	0x10020460	1001fd60.c:6	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fhwmultitex	HWMultiTex%enable	0x1010fbe0	0x10009c00	1001aca0.c:6	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fhwtexunits	%HWTexUnits	0x1010fbd4	0x10009b60	1001aca0.c:7	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fimagebuffer	%ImageBuffer%image%frame=0	0x101106b8	0x10027060	10029e60.c:83	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fimageheight	%ImageHeight%image	0x10110528	0x10027c60	10029e60.c:95	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fimagerectcollide	%ImageRectCollide%image%x%y%frame%rect_x%rect_y%rect_width%rect_height	0x10110350	0x10028340	10029e60.c:107	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fimagerectoverlap	%ImageRectOverlap%image%x%y%rect_x%rect_y%rect_width%rect_height	0x10110398	0x10028240	10029e60.c:106	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fimagescollide	%ImagesCollide%image1%x1%y1%frame1%image2%x2%y2%frame2	0x10110414	0x10028060	10029e60.c:104	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fimagesoverlap	%ImagesOverlap%image1%x1%y1%image2%x2%y2	0x1011044c	0x10027f10	10029e60.c:103	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fimagewidth	%ImageWidth%image	0x1011053c	0x10027b80	10029e60.c:94	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fimagexhandle	%ImageXHandle%image	0x10110514	0x10027d50	10029e60.c:96	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fimageyhandle	%ImageYHandle%image	0x10110500	0x10027e30	10029e60.c:97	docs/wave27/cas-10029e60.md	1	docs/wave89/cas-10027e30.md	0	0
+cas	_finput	"$Input$prompt="""""	0x1011031c	0x10028e80	10029e60.c:110	docs/wave27/cas-10029e60.md	1	docs/wave10/cas-10028e80.md	0	0
+cas	_finstr	%Instr$string$find%from=1	0x1011175c	0x10037960	10038600.c:9	docs/wave62/cas-10038600.md	1	docs/wave23/cas-10037960.md	1	0
+cas	_fjoinnetgame	%JoinNetGame$game_name$ip_address	0x1010fd08	0x100205e0	1001fd60.c:7	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fjoydown	%JoyDown%button%port=0	0x101100b4	0x10022fd0	10023580.c:24	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyhat	%JoyHat%port=0	0x1010ffd8	0x10023300	10023580.c:37	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyhit	%JoyHit%button%port=0	0x1011009c	0x10023010	10023580.c:25	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoypitch	#JoyPitch%port=0	0x10110008	0x10023240	10023580.c:34	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyroll	#JoyRoll%port=0	0x1010ffe8	0x100232c0	10023580.c:36	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoytype	%JoyType%port=0	0x101100cc	0x10022fb0	10023580.c:23	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyu	#JoyU%port=0	0x1011002c	0x100231c0	10023580.c:32	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyudir	%JoyUDir%port=0	0x1010ff98	0x10023460	10023580.c:41	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyv	#JoyV%port=0	0x1011001c	0x10023200	10023580.c:33	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyvdir	%JoyVDir%port=0	0x1010ff88	0x100234c0	10023580.c:42	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoywait	%JoyWait%port=0	0x1011006c	0x10023080	10023580.c:28	docs/wave40/cas-10023580.md	1	docs/wave132/cas-10023080.md	0	0
+cas	_fjoyx	#JoyX%port=0	0x1011005c	0x10023100	10023580.c:29	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyxdir	%JoyXDir%port=0	0x1010ffc8	0x10023340	10023580.c:38	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyy	#JoyY%port=0	0x1011004c	0x10023140	10023580.c:30	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyyaw	#JoyYaw%port=0	0x1010fff8	0x10023280	10023580.c:35	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyydir	%JoyYDir%port=0	0x1010ffb8	0x100233a0	10023580.c:39	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyz	#JoyZ%port=0	0x1011003c	0x10023180	10023580.c:31	docs/wave40/cas-10023580.md	0		0	0
+cas	_fjoyzdir	%JoyZDir%port=0	0x1010ffa8	0x10023400	10023580.c:40	docs/wave40/cas-10023580.md	0		0	0
+cas	_fkeydown	%KeyDown%key	0x101101b8	0x10022cf0	10023580.c:5	docs/wave40/cas-10023580.md	0		1	0
+cas	_fkeyhit	%KeyHit%key	0x101101ac	0x10022d10	10023580.c:6	docs/wave40/cas-10023580.md	0		1	0
+cas	_fleft	$Left$string%count	0x101117a4	0x10037690	10038600.c:6	docs/wave62/cas-10038600.md	0		1	0
+cas	_flen	%Len$string	0x101116c4	0x10038490	10038600.c:18	docs/wave62/cas-10038600.md	1	docs/wave229/cas-10038490.md	1	0
+cas	_flightcolor	LightColor%light#red#green#blue	0x1010edec	0x10011620	1001aca0.c:132	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_flightconeangles	LightConeAngles%light#inner_angle#outer_angle	0x1010eda4	0x10011800	1001aca0.c:134	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_flightmesh	LightMesh%mesh#red#green#blue#range=0#x=0#y=0#z=0	0x1010f4e8	0x1000dbc0	1001aca0.c:67	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_flightrange	LightRange%light#range	0x1010edd4	0x10011720	1001aca0.c:133	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fline	Line%x1%y1%x2%y2	0x10110934	0x10025d00	10029e60.c:61	docs/wave27/cas-10029e60.md	0		1	0
+cas	_flinepick	%LinePick#x#y#z#dx#dy#dz#radius=0	0x1010eedc	0x10010a00	1001aca0.c:119	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fload3dsound	%Load3DSound$filename	0x1010fdc4	0x10022840	100228a0.c:21	docs/wave61/cas-100228a0.md	0		1	0
+cas	_floadanimimage	%LoadAnimImage$bmpfile%cellwidth%cellheight%first%count	0x10110724	0x100267f0	10029e60.c:79	docs/wave27/cas-10029e60.md	1	docs/wave21/cas-100267f0.md	1	0
+cas	_floadanimmesh	%LoadAnimMesh$file%parent=0	0x1010f6e4	0x1000c230	1001aca0.c:51	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_floadanimseq	%LoadAnimSeq%entity$file	0x1010f6c8	0x10015230	1001aca0.c:52	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_floadanimtexture	%LoadAnimTexture$file%flags%width%height%first%count	0x1010f9f4	0x1000a230	1001aca0.c:25	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_floadbrush	%LoadBrush$file%texture_flags=1#u_scale=1#v_scale=1	0x1010f7f8	0x1000b100	1001aca0.c:41	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_floadbsp	%LoadBSP$file#gamma_adj=0%parent=0	0x1010ebfc	0x10012c20	1001aca0.c:147	docs/wave24/cas-1001aca0.md	1	docs/wave19/cas-10012c20.md	0	0
+cas	_floadbuffer	%LoadBuffer%buffer$bmpfile	0x10110b78	0x10024150	10029e60.c:38	docs/wave27/cas-10029e60.md	0		0	0
+cas	_floadermatrix	LoaderMatrix$file_ext#xx#xy#xz#yx#yy#yz#zx#zy#zz	0x1010fbf4	0x10009a10	1001aca0.c:5	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_floadfont	%LoadFont$fontname%height=12%bold=0%italic=0%underline=0	0x10110880	0x10025ef0	10029e60.c:64	docs/wave27/cas-10029e60.md	0		1	0
+cas	_floadimage	%LoadImage$bmpfile	0x10110794	0x10026210	10029e60.c:76	docs/wave27/cas-10029e60.md	1	docs/wave40/cas-10026210.md	1	0
+cas	_floadmd2	%LoadMD2$file%parent=0	0x1010eca8	0x10012680	1001aca0.c:142	docs/wave24/cas-1001aca0.md	1	docs/wave22/cas-10012680.md	0	0
+cas	_floadmesh	%LoadMesh$file%parent=0	0x1010f700	0x1000bc70	1001aca0.c:50	docs/wave24/cas-1001aca0.md	1	docs/wave22/cas-1000bc70.md	1	0
+cas	_floadsound	%LoadSound$filename	0x1010ff38	0x100223a0	100228a0.c:5	docs/wave61/cas-100228a0.md	0		1	0
+cas	_floadsprite	%LoadSprite$file%texture_flags=1%parent=0	0x1010ed48	0x10011cb0	1001aca0.c:137	docs/wave24/cas-1001aca0.md	1	docs/wave22/cas-10011cb0.md	1	0
+cas	_floadterrain	%LoadTerrain$heightmap_file%parent=0	0x1010eb30	0x100132b0	1001aca0.c:153	docs/wave24/cas-1001aca0.md	1	docs/wave18/cas-100132b0.md	1	0
+cas	_floadtexture	%LoadTexture$file%flags=1	0x1010fa2c	0x1000a070	1001aca0.c:24	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_flocate	Locate%x%y	0x10110310	0x100299f0	10029e60.c:111	docs/wave27/cas-10029e60.md	0		0	0
+cas	_flockbuffer	LockBuffer%buffer=0	0x10110b48	0x10025750	10029e60.c:40	docs/wave27/cas-10029e60.md	1	docs/wave155/cas-10025750.md	1	0
+cas	_flog	#Log#float	0x1011181c	0x10038a00	10038b90.c:16	docs/wave90/cas-10038b90.md	0		0	0
+cas	_flog10	#Log10#float	0x1011180c	0x10038a10	10038b90.c:17	docs/wave90/cas-10038b90.md	0		0	0
+cas	_floopsound	LoopSound%sound	0x1010ff18	0x10022490	100228a0.c:7	docs/wave61/cas-100228a0.md	0		1	0
+cas	_flower	$Lower$string	0x10111720	0x10037d00	10038600.c:12	docs/wave62/cas-10038600.md	0		1	0
+cas	_flset	$LSet$string%size	0x101116fc	0x10037f80	10038600.c:14	docs/wave62/cas-10038600.md	0		0	0
+cas	_fmaskimage	MaskImage%image%red%green%blue	0x10110590	0x100278d0	10029e60.c:90	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fmd2animating	%MD2Animating%md2	0x1010ec20	0x10012b40	1001aca0.c:146	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fmd2animlength	%MD2AnimLength%md2	0x1010ec34	0x10012a40	1001aca0.c:145	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fmd2animtime	#MD2AnimTime%md2	0x1010ec48	0x10012970	1001aca0.c:144	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fmeshdepth	#MeshDepth%mesh	0x1010f4b4	0x1000de80	1001aca0.c:70	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fmeshesintersect	%MeshesIntersect%mesh_a%mesh_b	0x1010f494	0x1000df50	1001aca0.c:71	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fmeshheight	#MeshHeight%mesh	0x1010f4c4	0x1000ddb0	1001aca0.c:69	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fmeshwidth	#MeshWidth%mesh	0x1010f4d8	0x1000dce0	1001aca0.c:68	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fmid	$Mid$string%start%count=-1	0x10111740	0x10037a90	10038600.c:10	docs/wave62/cas-10038600.md	0		1	0
+cas	_fmidhandle	MidHandle%image	0x10110568	0x10027a80	10029e60.c:92	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fmillisecs	%MilliSecs	0x1010d67c	0x100035f0	10003a30.c:11	docs/wave52/cas-10003a30.md	0		1	0
+cas	_fmodifyterrain	ModifyTerrain%terrain%terrain_x%terrain_z#height%realtime=0	0x1010e9e0	0x100141e0	1001aca0.c:161	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fmousedown	%MouseDown%button	0x10110178	0x10022dd0	10023580.c:10	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmousehit	%MouseHit%button	0x10110164	0x10022df0	10023580.c:11	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmousewait	%MouseWait	0x10110140	0x10022e20	10023580.c:14	docs/wave40/cas-10023580.md	0		0	0
+cas	_fmousex	%MouseX	0x10110138	0x10022e80	10023580.c:15	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmousexspeed	%MouseXSpeed	0x10110118	0x10022ee0	10023580.c:18	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmousey	%MouseY	0x10110130	0x10022ea0	10023580.c:16	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmouseyspeed	%MouseYSpeed	0x10110108	0x10022f10	10023580.c:19	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmousez	%MouseZ	0x10110128	0x10022ec0	10023580.c:17	docs/wave40/cas-10023580.md	0		0	0
+cas	_fmousezspeed	%MouseZSpeed	0x101100f8	0x10022f40	10023580.c:20	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmoveentity	MoveEntity%entity#x#y#z	0x1010e484	0x10018c70	1001aca0.c:202	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fmovemouse	MoveMouse%x%y	0x101100dc	0x10022f80	10023580.c:22	docs/wave40/cas-10023580.md	0		1	0
+cas	_fmovieheight	%MovieHeight%movie	0x101107d0	0x100261d0	10029e60.c:73	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fmovieplaying	%MoviePlaying%movie	0x101107bc	0x100261e0	10029e60.c:74	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fmoviewidth	%MovieWidth%movie	0x101107e4	0x100261c0	10029e60.c:72	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fnameentity	NameEntity%entity$name	0x1010e034	0x10019dd0	1001aca0.c:235	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fnetmsgdata	$NetMsgData	0x1010fc28	0x10021330	1001fd60.c:18	docs/wave93/cas-1001fd60.md	1	docs/wave155/cas-10021330.md	0	0
+cas	_fnetmsgfrom	%NetMsgFrom	0x1010fc40	0x10021390	1001fd60.c:16	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fnetmsgto	%NetMsgTo	0x1010fc34	0x100213a0	1001fd60.c:17	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fnetmsgtype	%NetMsgType	0x1010fc4c	0x10021320	1001fd60.c:15	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fnetplayerlocal	%NetPlayerLocal%player	0x1010fc9c	0x10020d50	1001fd60.c:12	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fnetplayername	$NetPlayerName%player	0x1010fcb4	0x10020be0	1001fd60.c:11	docs/wave93/cas-1001fd60.md	1	docs/wave40/cas-10020be0.md	0	0
+cas	_fnextfile	$NextFile%dir	0x10111158	0x1002f650	1002fd20.c:13	docs/wave64/cas-1002fd20.md	1	docs/wave59/cas-1002f650.md	0	0
+cas	_fopenfile	%OpenFile$filename	0x10111200	0x1002f3b0	1002fd20.c:5	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fopenmovie	%OpenMovie$file	0x1011081c	0x10026120	10029e60.c:70	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fopentcpstream	%OpenTCPStream$server%server_port%local_port=0	0x10111348	0x100327d0	10033540.c:17	docs/wave52/cas-10033540.md	0		1	0
+cas	_forigin	Origin%x%y	0x10110a28	0x10025b30	10029e60.c:48	docs/wave27/cas-10029e60.md	0		1	0
+cas	_foval	Oval%x%y%width%height%solid=1	0x10110948	0x10025d60	10029e60.c:60	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fpaintentity	PaintEntity%entity%brush	0x1010e188	0x10015cc0	1001aca0.c:223	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fpaintmesh	PaintMesh%mesh%brush	0x1010f550	0x1000d7e0	1001aca0.c:64	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpaintsurface	PaintSurface%surface%brush	0x1010f3a4	0x1000e8f0	1001aca0.c:79	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fpausechannel	PauseChannel%channel	0x1010fe60	0x10022780	100228a0.c:15	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fpeekbyte	%PeekByte%bank%offset	0x10111008	0x1002d8b0	1002e4a0.c:10	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fpeekfloat	#PeekFloat%bank%offset	0x10110fc0	0x1002db50	1002e4a0.c:13	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fpeekint	%PeekInt%bank%offset	0x10110fd8	0x1002da70	1002e4a0.c:12	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fpeekshort	%PeekShort%bank%offset	0x10110ff0	0x1002d990	1002e4a0.c:11	docs/wave62/cas-1002e4a0.md	0		0	0
+cas	_fpickedentity	%PickedEntity	0x1010ee4c	0x10011450	1001aca0.c:128	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickednx	#PickedNX	0x1010ee80	0x10011410	1001aca0.c:124	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickedny	#PickedNY	0x1010ee74	0x10011420	1001aca0.c:125	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickednz	#PickedNZ	0x1010ee68	0x10011430	1001aca0.c:126	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickedsurface	%PickedSurface	0x1010ee3c	0x10011460	1001aca0.c:129	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickedtime	#PickedTime	0x1010ee5c	0x10011440	1001aca0.c:127	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fpickedtriangle	%PickedTriangle	0x1010ee2c	0x10011470	1001aca0.c:130	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickedx	#PickedX	0x1010eea4	0x100113e0	1001aca0.c:121	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickedy	#PickedY	0x1010ee98	0x100113f0	1001aca0.c:122	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpickedz	#PickedZ	0x1010ee8c	0x10011400	1001aca0.c:123	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fplaycdtrack	%PlayCDTrack%track%mode=1	0x1010fe8c	0x10022740	100228a0.c:13	docs/wave61/cas-100228a0.md	0		0	0
+cas	_fplaymusic	%PlayMusic$midifile	0x1010fea8	0x10022670	100228a0.c:12	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fplaysound	%PlaySound%sound	0x1010febc	0x10022610	100228a0.c:11	docs/wave61/cas-100228a0.md	1	docs/wave155/cas-10022610.md	1	0
+cas	_fplot	Plot%x%y	0x10110988	0x10025ce0	10029e60.c:58	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fpointentity	PointEntity%entity%target#roll=0	0x1010e384	0x10019720	1001aca0.c:208	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpokebyte	PokeByte%bank%offset%value	0x10110fa4	0x1002dc30	1002e4a0.c:14	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fpokefloat	PokeFloat%bank%offset#value	0x10110f50	0x1002ded0	1002e4a0.c:17	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fpokeint	PokeInt%bank%offset%value	0x10110f6c	0x1002ddf0	1002e4a0.c:16	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fpokeshort	PokeShort%bank%offset%value	0x10110f88	0x1002dd10	1002e4a0.c:15	docs/wave62/cas-1002e4a0.md	0		0	0
+cas	_fpositionentity	PositionEntity%entity#x#y#z%global=0	0x1010e408	0x10019430	1001aca0.c:205	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpositionmesh	PositionMesh%mesh#x#y#z	0x1010f5a8	0x1000d250	1001aca0.c:61	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fpositiontexture	PositionTexture%texture#u_offset#v_offset	0x1010f934	0x1000a980	1001aca0.c:31	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fprint	"Print$string="""""	0x10110330	0x10028d90	10029e60.c:109	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fprojectedx	#ProjectedX	0x1010ef78	0x10010580	1001aca0.c:113	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fprojectedy	#ProjectedY	0x1010ef6c	0x10010590	1001aca0.c:114	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fprojectedz	#ProjectedZ	0x1010ef60	0x100105a0	1001aca0.c:115	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_frand	%Rand%from%to=1	0x101117ec	0x10038ab0	10038b90.c:19	docs/wave90/cas-10038b90.md	1	docs/wave171/cas-10038ab0.md	1	0
+cas	_freadavail	%ReadAvail%stream	0x10111614	0x10035de0	10036aa0.c:6	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_freadbyte	%ReadByte%stream	0x10111600	0x10035e70	10036aa0.c:7	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_freadbytes	%ReadBytes%bank%file%offset%count	0x10110f2c	0x1002dfb0	1002e4a0.c:18	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_freaddir	%ReadDir$dirname	0x10111178	0x1002f580	1002fd20.c:11	docs/wave64/cas-1002fd20.md	1	docs/wave94/cas-1002f580.md	0	0
+cas	_freadfile	%ReadFile$filename	0x101111ec	0x1002f090	1002fd20.c:6	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_freadfloat	#ReadFloat%stream	0x101115c8	0x10036080	10036aa0.c:10	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_freadint	%ReadInt%stream	0x101115dc	0x10035fd0	10036aa0.c:9	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_freadline	$ReadLine%stream	0x101115a0	0x100362f0	10036aa0.c:12	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_freadpixel	%ReadPixel%x%y%buffer=0	0x10110b18	0x10025830	10029e60.c:42	docs/wave27/cas-10029e60.md	1	docs/wave138/cas-10025830.md	1	0
+cas	_freadpixelfast	%ReadPixelFast%x%y%buffer=0	0x10110adc	0x10025920	10029e60.c:44	docs/wave27/cas-10029e60.md	0		1	0
+cas	_freadshort	%ReadShort%stream	0x101115ec	0x10035f20	10036aa0.c:8	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_freadstring	$ReadString%stream	0x101115b4	0x10036130	10036aa0.c:11	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_frect	Rect%x%y%width%height%solid=1	0x10110968	0x10025d30	10029e60.c:59	docs/wave27/cas-10029e60.md	0		1	0
+cas	_frectsoverlap	%RectsOverlap%x1%y1%width1%height1%x2%y2%width2%height2	0x101103dc	0x100281f0	10029e60.c:105	docs/wave27/cas-10029e60.md	0		1	0
+cas	_frecvnetmsg	%RecvNetMsg	0x1010fc58	0x10020d80	1001fd60.c:14	docs/wave93/cas-1001fd60.md	1	docs/wave11/cas-10020d80.md	0	0
+cas	_frecvudpmsg	%RecvUDPMsg%udp_stream	0x101113f8	0x10031ff0	10033540.c:11	docs/wave52/cas-10033540.md	0		1	0
+cas	_frenderworld	RenderWorld#tween=1	0x1010fad4	0x10009fc0	1001aca0.c:18	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_freplace	$Replace$string$from$to	0x10111778	0x10037820	10038600.c:8	docs/wave62/cas-10038600.md	0		1	0
+cas	_fresetentity	ResetEntity%entity	0x1010e764	0x10017850	1001aca0.c:182	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fresizebank	ResizeBank%bank%size	0x1011105c	0x1002d5c0	1002e4a0.c:8	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fresizeimage	ResizeImage%image#width#height	0x101104c0	0x10028760	10029e60.c:99	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fresumechannel	ResumeChannel%channel	0x1010fe48	0x100227a0	100228a0.c:16	docs/wave61/cas-100228a0.md	0		0	0
+cas	_fright	$Right$string%count	0x10111790	0x10037750	10038600.c:7	docs/wave62/cas-10038600.md	0		1	0
+cas	_frnd	#Rnd#from#to=0	0x101117fc	0x10038a20	10038b90.c:18	docs/wave90/cas-10038b90.md	0		1	0
+cas	_frndseed	%RndSeed	0x101117d0	0x10038b70	10038b90.c:21	docs/wave90/cas-10038b90.md	0		0	0
+cas	_frotateentity	RotateEntity%entity#pitch#yaw#roll%global=0	0x1010e3a8	0x10019630	1001aca0.c:207	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_frotateimage	RotateImage%image#angle	0x101104a8	0x10028870	10029e60.c:100	docs/wave27/cas-10029e60.md	0		0	0
+cas	_frotatemesh	RotateMesh%mesh#pitch#yaw#roll	0x1010f5c0	0x1000ce50	1001aca0.c:60	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_frotatesprite	RotateSprite%sprite#angle	0x1010ed2c	0x10011ee0	1001aca0.c:138	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_frotatetexture	RotateTexture%texture#angle	0x1010f960	0x1000a8e0	1001aca0.c:30	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_frset	$RSet$string%size	0x101116e8	0x100380c0	10038600.c:15	docs/wave62/cas-10038600.md	0		1	0
+cas	_fruntimeerror	RuntimeError$message	0x1010d6ac	0x100033e0	10003a30.c:8	docs/wave52/cas-10003a30.md	1	docs/wave20/cas-100033e0.md	1	0
+cas	_fruntimestats	RuntimeStats	0x1010d90c	0x10006ac0	10006fa0.c:54	docs/wave19/cas-10006fa0.md	1	docs/wave19/cas-10006ac0.md	0	0
+cas	_fsavebuffer	%SaveBuffer%buffer$bmpfile	0x10110b5c	0x10024a30	10029e60.c:39	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fsaveimage	%SaveImage%image$bmpfile%frame=0	0x101106f0	0x10026db0	10029e60.c:81	docs/wave27/cas-10029e60.md	1	docs/wave46/cas-10026db0.md	1	0
+cas	_fscaleentity	ScaleEntity%entity#x_scale#y_scale#z_scale%global=0	0x1010e3d4	0x10019530	1001aca0.c:206	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fscaleimage	ScaleImage%image#xscale#yscale	0x101104e0	0x10028660	10029e60.c:98	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fscalemesh	ScaleMesh%mesh#x_scale#y_scale#z_scale	0x1010f5e0	0x1000ccc0	1001aca0.c:59	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fscalesprite	ScaleSprite%sprite#x_scale#y_scale	0x1010ed08	0x10011ff0	1001aca0.c:139	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fscaletexture	ScaleTexture%texture#u_scale#v_scale	0x1010f97c	0x1000a830	1001aca0.c:29	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fscanline	%ScanLine	0x10110c08	0x10025a10	10029e60.c:30	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fseedrnd	SeedRnd%seed	0x101117dc	0x10038b50	10038b90.c:20	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fseekfile	%SeekFile%file_stream%pos	0x1011118c	0x1002f550	1002fd20.c:10	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fsendnetmsg	%SendNetMsg%type$msg%from_player%to_player=0%reliable=1	0x1010fc64	0x100213b0	1001fd60.c:13	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fsendudpmsg	SendUDPMsg%udp_stream%dest_ip%dest_port=0	0x10111410	0x10032080	10033540.c:10	docs/wave52/cas-10033540.md	0		1	0
+cas	_fsetanimkey	SetAnimKey%entity%frame%pos_key=1%rot_key=1%scale_key=1	0x1010e2b4	0x10015540	1001aca0.c:212	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fsetanimtime	SetAnimTime%entity#time%anim_seq=0	0x1010e324	0x10015320	1001aca0.c:210	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fsetbuffer	SetBuffer%buffer	0x10110ba4	0x10024070	10029e60.c:36	docs/wave27/cas-10029e60.md	1	docs/wave115/cas-10024070.md	1	0
+cas	_fsetcubeface	SetCubeFace%texture%face	0x1010f8d0	0x1000acf0	1001aca0.c:35	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fsetcubemode	SetCubeMode%texture%mode	0x1010f8b4	0x1000ad90	1001aca0.c:36	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fsetenv	SetEnv$env_var$value	0x1010d628	0x10003800	10003a30.c:15	docs/wave52/cas-10003a30.md	1	docs/wave52/cas-10003800.md	0	0
+cas	_fsetfont	SetFont%font	0x10110998	0x10025c70	10029e60.c:56	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fsetgamma	SetGamma%src_red%src_green%src_blue#dest_red#dest_green#dest_blue	0x10110c7c	0x100255b0	10029e60.c:23	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fsetgfxdriver	SetGfxDriver%driver	0x10110e14	0x10023a40	10029e60.c:7	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fshowentity	ShowEntity%entity	0x1010e060	0x10014b70	1001aca0.c:233	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fshowpointer	ShowPointer	0x10110304	0x10029a70	10029e60.c:112	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fsin	#Sin#degrees	0x101118b8	0x100388d0	10038b90.c:5	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fsoundpan	SoundPan%sound#pan	0x1010fed0	0x100225b0	100228a0.c:10	docs/wave61/cas-100228a0.md	0		0	0
+cas	_fsoundpitch	SoundPitch%sound%pitch	0x1010ff00	0x100224f0	100228a0.c:8	docs/wave61/cas-100228a0.md	0		0	0
+cas	_fsoundvolume	SoundVolume%sound#volume	0x1010fee4	0x10022550	100228a0.c:9	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fspriteviewmode	SpriteViewMode%sprite%view_mode	0x1010ecc0	0x10012210	1001aca0.c:141	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fsqr	#Sqr#float	0x10111850	0x10038990	10038b90.c:12	docs/wave90/cas-10038b90.md	0		1	0
+cas	_fstartnetgame	%StartNetGame	0x1010fd44	0x100200a0	1001fd60.c:5	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fstats3d	#Stats3D%type	0x1010fa78	0x1000a060	1001aca0.c:22	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fstop	Stop	0x1010d6e4	0x10003360	10003a30.c:6	docs/wave52/cas-10003a30.md	0		0	0
+cas	_fstopchannel	StopChannel%channel	0x1010fe78	0x10022770	100228a0.c:14	docs/wave61/cas-100228a0.md	0		1	0
+cas	_fstopnetgame	StopNetGame	0x1010fcfc	0x100207c0	1001fd60.c:8	docs/wave93/cas-1001fd60.md	0		0	0
+cas	_fstring	$String$string%repeat	0x101117b8	0x10037550	10038600.c:5	docs/wave62/cas-10038600.md	1	docs/wave39/cas-10037550.md	1	0
+cas	_fstringheight	%StringHeight$string	0x1011082c	0x100260f0	10029e60.c:69	docs/wave27/cas-10029e60.md	1	docs/wave217/cas-100260f0.md	1	0
+cas	_fstringwidth	%StringWidth$string	0x10110844	0x10026040	10029e60.c:68	docs/wave27/cas-10029e60.md	1	docs/wave94/cas-10026040.md	1	0
+cas	_fsystemproperty	$SystemProperty$property	0x1010d650	0x100036b0	10003a30.c:13	docs/wave52/cas-10003a30.md	1	docs/wave93/cas-100036b0.md	0	0
+cas	_ftan	#Tan#degrees	0x10111898	0x100388f0	10038b90.c:7	docs/wave90/cas-10038b90.md	0		0	0
+cas	_ftcpstreamip	%TCPStreamIP%tcp_stream	0x101112c4	0x10033130	10033540.c:22	docs/wave52/cas-10033540.md	1	docs/wave116/cas-10033130.md	1	0
+cas	_ftcpstreamport	%TCPStreamPort%tcp_stream	0x101112a8	0x100331d0	10033540.c:23	docs/wave52/cas-10033540.md	0		1	0
+cas	_ftcptimeouts	TCPTimeouts%read_millis%accept_millis	0x10111280	0x10033270	10033540.c:24	docs/wave52/cas-10033540.md	0		1	0
+cas	_fterraindetail	TerrainDetail%terrain%detail_level%morph=0	0x1010eb04	0x100135d0	1001aca0.c:154	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fterrainheight	#TerrainHeight%terrain%terrain_x%terrain_z	0x1010ea1c	0x100140d0	1001aca0.c:160	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fterrainshading	TerrainShading%terrain%enable	0x1010eae4	0x100136e0	1001aca0.c:155	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fterrainsize	%TerrainSize%terrain	0x1010ea48	0x10013fd0	1001aca0.c:159	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fterrainx	#TerrainX%terrain#world_x#world_y#world_z	0x1010eab8	0x100137f0	1001aca0.c:156	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fterrainy	#TerrainY%terrain#world_x#world_y#world_z	0x1010ea8c	0x10013a90	1001aca0.c:157	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fterrainz	#TerrainZ%terrain#world_x#world_y#world_z	0x1010ea60	0x10013d30	1001aca0.c:158	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_ftext	Text%x%y$text%centre_x=0%centre_y=0	0x10110910	0x10025d90	10029e60.c:62	docs/wave27/cas-10029e60.md	0		1	0
+cas	_ftextureblend	TextureBlend%texture%blend	0x1010f9c4	0x1000a6f0	1001aca0.c:27	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftexturebuffer	%TextureBuffer%texture%frame=0	0x1010f894	0x1000ae30	1001aca0.c:37	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftexturecoords	TextureCoords%texture%coords	0x1010f9a4	0x1000a790	1001aca0.c:28	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftexturefilter	TextureFilter$match_text%texture_flags=0	0x1010f854	0x1000af20	1001aca0.c:39	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftextureheight	%TextureHeight%texture	0x1010f904	0x1000aad0	1001aca0.c:33	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftexturename	$TextureName%texture	0x1010f8ec	0x1000ab70	1001aca0.c:34	docs/wave24/cas-1001aca0.md	1	docs/wave20/cas-1000ab70.md	1	0
+cas	_ftexturewidth	%TextureWidth%texture	0x1010f91c	0x1000aa30	1001aca0.c:32	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftformedx	#TFormedX	0x1010e800	0x10017660	1001aca0.c:175	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftformedy	#TFormedY	0x1010e7f4	0x10017670	1001aca0.c:176	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftformedz	#TFormedZ	0x1010e7e8	0x10017680	1001aca0.c:177	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftformfilter	TFormFilter%enable	0x10110478	0x10028980	10029e60.c:102	docs/wave27/cas-10029e60.md	0		1	0
+cas	_ftformimage	TFormImage%image#a#b#c#d	0x1011048c	0x10028440	10029e60.c:101	docs/wave27/cas-10029e60.md	1	docs/wave14/cas-10028440.md	0	0
+cas	_ftformnormal	TFormNormal#x#y#z%source_entity%dest_entity	0x1010e80c	0x10017270	1001aca0.c:174	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftformpoint	TFormPoint#x#y#z%source_entity%dest_entity	0x1010e864	0x10016c50	1001aca0.c:172	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftformvector	TFormVector#x#y#z%source_entity%dest_entity	0x1010e838	0x10016f50	1001aca0.c:173	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftileblock	TileBlock%image%x=0%y=0%frame=0	0x10110640	0x100275b0	10029e60.c:87	docs/wave27/cas-10029e60.md	0		0	0
+cas	_ftileimage	TileImage%image%x=0%y=0%frame=0	0x10110660	0x10027360	10029e60.c:86	docs/wave27/cas-10029e60.md	0		1	0
+cas	_ftotalvidmem	%TotalVidMem	0x10110d84	0x10024050	10029e60.c:14	docs/wave27/cas-10029e60.md	0		0	0
+cas	_ftranslateentity	TranslateEntity%entity#x#y#z%global=0	0x1010e430	0x10019330	1001aca0.c:204	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftrianglevertex	%TriangleVertex%surface%index%vertex	0x1010f0e8	0x1000f680	1001aca0.c:101	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_ftrim	$Trim$string	0x10111710	0x10037e50	10038600.c:13	docs/wave62/cas-10038600.md	0		0	1
+cas	_ftrisrendered	%TrisRendered	0x1010fa88	0x1000a050	1001aca0.c:21	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fturnentity	TurnEntity%entity#pitch#yaw#roll%global=0	0x1010e458	0x10019000	1001aca0.c:203	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fudpmsgip	%UDPMsgIP%udp_stream	0x101113ac	0x100322f0	10033540.c:14	docs/wave52/cas-10033540.md	0		0	0
+cas	_fudpmsgport	%UDPMsgPort%udp_stream	0x10111394	0x10032390	10033540.c:15	docs/wave52/cas-10033540.md	0		1	0
+cas	_fudpstreamip	%UDPStreamIP%udp_stream	0x101113e0	0x100321a0	10033540.c:12	docs/wave52/cas-10033540.md	0		0	0
+cas	_fudpstreamport	%UDPStreamPort%udp_stream	0x101113c4	0x10032240	10033540.c:13	docs/wave52/cas-10033540.md	0		0	0
+cas	_fudptimeouts	UDPTimeouts%recv_timeout	0x10111378	0x10032440	10033540.c:16	docs/wave52/cas-10033540.md	0		0	0
+cas	_funlockbuffer	UnlockBuffer%buffer=0	0x10110b30	0x100257c0	10029e60.c:41	docs/wave27/cas-10029e60.md	1	docs/wave152/cas-100257c0.md	1	0
+cas	_fupdategamma	UpdateGamma%calibrate=0	0x10110c64	0x10025680	10029e60.c:24	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fupdatenormals	UpdateNormals%mesh	0x1010f51c	0x1000dae0	1001aca0.c:66	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fupdateworld	UpdateWorld#elapsed_time=1	0x1010faf8	0x10009f10	1001aca0.c:16	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fupper	$Upper$string	0x10111730	0x10037bb0	10038600.c:11	docs/wave62/cas-10038600.md	0		1	0
+cas	_fvectorpitch	#VectorPitch#x#y#z	0x1010e7c0	0x100176b0	1001aca0.c:179	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvectoryaw	#VectorYaw#x#y#z	0x1010e7d4	0x10017690	1001aca0.c:178	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertexalpha	#VertexAlpha%surface%index	0x1010f17c	0x1000f320	1001aca0.c:97	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertexblue	#VertexBlue%surface%index	0x1010f198	0x1000f260	1001aca0.c:96	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertexcolor	VertexColor%surface%index#red#green#blue#alpha=1	0x1010f2e0	0x1000eb70	1001aca0.c:84	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertexcoords	VertexCoords%surface%index#x#y#z	0x1010f338	0x1000eab0	1001aca0.c:82	docs/wave24/cas-1001aca0.md	1	docs/wave150/cas-1000eab0.md	1	0
+cas	_fvertexgreen	#VertexGreen%surface%index	0x1010f1b4	0x1000f1a0	1001aca0.c:95	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertexnormal	VertexNormal%surface%index#nx#ny#nz	0x1010f314	0x1000eb10	1001aca0.c:83	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertexnx	#VertexNX%surface%index	0x1010f21c	0x1000ef00	1001aca0.c:91	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexny	#VertexNY%surface%index	0x1010f204	0x1000efa0	1001aca0.c:92	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexnz	#VertexNZ%surface%index	0x1010f1ec	0x1000f040	1001aca0.c:93	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexred	#VertexRed%surface%index	0x1010f1d0	0x1000f0e0	1001aca0.c:94	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fvertextexcoords	VertexTexCoords%surface%index#u#v#w=1%coord_set=0	0x1010f2ac	0x1000ec90	1001aca0.c:85	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexu	#VertexU%surface%index%coord_set=0	0x1010f158	0x1000f3e0	1001aca0.c:98	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexv	#VertexV%surface%index%coord_set=0	0x1010f134	0x1000f4c0	1001aca0.c:99	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexw	#VertexW%surface%index%coord_set=0	0x1010f110	0x1000f5a0	1001aca0.c:100	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexx	#VertexX%surface%index	0x1010f264	0x1000ed20	1001aca0.c:88	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexy	#VertexY%surface%index	0x1010f24c	0x1000edc0	1001aca0.c:89	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fvertexz	#VertexZ%surface%index	0x1010f234	0x1000ee60	1001aca0.c:90	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fviewport	Viewport%x%y%width%height	0x10110a0c	0x10025b50	10029e60.c:49	docs/wave27/cas-10029e60.md	0		1	0
+cas	_fvwait	VWait%frames=1	0x10110bf8	0x10025a20	10029e60.c:31	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fwaitjoy	%WaitJoy%port=0	0x1011007c	0x10023080	10023580.c:27	docs/wave40/cas-10023580.md	1	docs/wave132/cas-10023080.md	0	0
+cas	_fwaitkey	%WaitKey	0x10110198	0x10022d50	10023580.c:8	docs/wave40/cas-10023580.md	0		1	0
+cas	_fwaitmouse	%WaitMouse	0x1011014c	0x10022e20	10023580.c:13	docs/wave40/cas-10023580.md	0		0	0
+cas	_fwaittimer	%WaitTimer%timer	0x1010d600	0x10003920	10003a30.c:17	docs/wave52/cas-10003a30.md	0		0	0
+cas	_fwbuffer	WBuffer%enable	0x1010fbb0	0x10009c60	1001aca0.c:9	docs/wave24/cas-1001aca0.md	0		0	0
+cas	_fwindowed3d	%Windowed3D	0x10110d1c	0x10024030	10029e60.c:19	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fwireframe	WireFrame%enable	0x1010fb78	0x10009d80	1001aca0.c:12	docs/wave24/cas-1001aca0.md	0		1	0
+cas	_fwrite	Write$string	0x10110340	0x100289a0	10029e60.c:108	docs/wave27/cas-10029e60.md	0		0	0
+cas	_fwritebyte	WriteByte%stream%byte	0x10111588	0x100364a0	10036aa0.c:13	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_fwritebytes	%WriteBytes%bank%file%offset%count	0x10110f08	0x1002e0b0	1002e4a0.c:19	docs/wave62/cas-1002e4a0.md	0		1	0
+cas	_fwritefile	%WriteFile$filename	0x101111d8	0x1002f3a0	1002fd20.c:7	docs/wave64/cas-1002fd20.md	0		1	0
+cas	_fwritefloat	WriteFloat%stream#float	0x10111544	0x10036680	10036aa0.c:16	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_fwriteint	WriteInt%stream%int	0x1011155c	0x100365e0	10036aa0.c:15	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_fwriteline	WriteLine%stream$string	0x10111510	0x100367f0	10036aa0.c:18	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_fwritepixel	WritePixel%x%y%argb%buffer=0	0x10110af8	0x100258b0	10029e60.c:43	docs/wave27/cas-10029e60.md	1	docs/wave149/cas-100258b0.md	0	0
+cas	_fwritepixelfast	WritePixelFast%x%y%argb%buffer=0	0x10110ab8	0x10025950	10029e60.c:45	docs/wave27/cas-10029e60.md	1	docs/wave185/cas-10025950.md	1	0
+cas	_fwriteshort	WriteShort%stream%short	0x10111570	0x10036540	10036aa0.c:14	docs/wave90/cas-10036aa0.md	0		1	0
+cas	_fwritestring	WriteString%stream$string	0x10111528	0x10036720	10036aa0.c:17	docs/wave90/cas-10036aa0.md	0		1	0

@@ -1,0 +1,126 @@
+{
+  "bbb": {
+    "sha256": "4aa74b885611b3162da1207cef99d1ac43e2770597dabe3b2a78a9af92fe01f1",
+    "image_base": "0x10000000",
+    "pe_entry": "0x1000147e",
+    "pe_exports": {
+      "_bbWinMain@0": "0x1000147e",
+      "runtimeGetRuntime": "0x100013d8"
+    },
+    "resource_rva": "0x131b98",
+    "resource_file": "0x130f98",
+    "resource_size": 1579227,
+    "module_size": 897012,
+    "storage_va": "0x10131b9c",
+    "module_file": "0x130f9c",
+    "tables": {
+      "def": {
+        "count": 11306,
+        "count_file": "0x20bf90"
+      },
+      "rel": {
+        "count": 26894,
+        "count_file": "0x22c923"
+      },
+      "abs": {
+        "count": 8588,
+        "count_file": "0x294a71"
+      }
+    },
+    "symbols": 11669,
+    "named": 1711,
+    "numeric_labels": 9958,
+    "definitions": 11306,
+    "undefined": 363,
+    "unresolved_imports": 0,
+    "families": {
+      "rotulo_numerico": 9958,
+      "outro": 179,
+      "_f": 1420,
+      "_tt": 112
+    },
+    "functions": 1420,
+    "module_functions": 1097,
+    "function_bodies_C": 170,
+    "function_without_body_C": 1250,
+    "named_bodies_C": 192,
+    "module_bodies_C": 0,
+    "all_bodies_C": 192,
+    "registrations": 575,
+    "exports_C": 4083,
+    "historical": {
+      "def": 500,
+      "fora_das_tabelas": 2,
+      "patch": 421
+    },
+    "historical_total": 923,
+    "function_prologues_verified": 1097,
+    "type_tags_5_verified": 112,
+    "historical_names_absent": [
+      "_child",
+      "_leave"
+    ]
+  },
+  "cas": {
+    "sha256": "1b691308edfc3ab1987a896437c68b81710a5acd925e934c93a49c8fc4f25f25",
+    "image_base": "0x10000000",
+    "pe_entry": "0x10001473",
+    "pe_exports": {
+      "_bbWinMain@0": "0x10001473",
+      "runtimeGetRuntime": "0x100013cd"
+    },
+    "resource_rva": "0x16d398",
+    "resource_file": "0x16c798",
+    "resource_size": 1751849,
+    "module_size": 962420,
+    "storage_va": "0x1016d39c",
+    "module_file": "0x16c79c",
+    "tables": {
+      "def": {
+        "count": 12967,
+        "count_file": "0x257710"
+      },
+      "rel": {
+        "count": 31689,
+        "count_file": "0x27cc31"
+      },
+      "abs": {
+        "count": 9674,
+        "count_file": "0x2f712f"
+      }
+    },
+    "symbols": 13356,
+    "named": 1813,
+    "numeric_labels": 11543,
+    "definitions": 12967,
+    "undefined": 389,
+    "unresolved_imports": 0,
+    "families": {
+      "rotulo_numerico": 11543,
+      "outro": 192,
+      "_f": 1506,
+      "_tt": 115
+    },
+    "functions": 1506,
+    "module_functions": 1159,
+    "function_bodies_C": 52,
+    "function_without_body_C": 1454,
+    "named_bodies_C": 66,
+    "module_bodies_C": 0,
+    "all_bodies_C": 66,
+    "registrations": 588,
+    "exports_C": 3716,
+    "historical": {
+      "def": 556,
+      "fora_das_tabelas": 2,
+      "patch": 452
+    },
+    "historical_total": 1010,
+    "function_prologues_verified": 1159,
+    "type_tags_5_verified": 115,
+    "historical_names_absent": [
+      "_child",
+      "_leave"
+    ]
+  }
+}
